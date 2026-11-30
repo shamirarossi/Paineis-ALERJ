@@ -1,0 +1,384 @@
+{
+ "data": "2026-11-30",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjExMzA%3D",
+ "lidoEm": "2026-11-30T11:10:48+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 218",
+ "resumos": {
+  "dani": "Há atos da deputada: parecer favorável ao PR 2835/2026 (Medalha Tiradentes à UNE, de autoria dela) e a pauta da CCJ de 1º/12, que inclui o PL 7772/2026 e o PL 7008/2026 (feriado de Iemanjá, com Renata Souza). Dani Balbi, como presidenta da Comissão de Trabalho, convoca a 7ª audiência pública de 14/12 sobre a crise da ECT e, como vice-presidenta, participa da reunião de encerramento da Comissão Especial das Favelas e Periferias em 1º/12. Em mulheres e maternidade, há o PL 7086/2026 (espaços para mulheres no metrô e nos trens), o PL 7821/2026 (cadastro de mães atípicas) e o PL 7853/2026 (estatuto dos cuidadores) na CCJ. Também há o PL 61/2023 e o PL 7834/2026 (Dia da Mãe Solo) na Ordem do Dia, a 5ª audiência da Comissão da Mulher em 3/12 e o parecer favorável ao Prêmio Marielle Franco para Fernanda Fialho. Não há tema LGBT claro, e em ciência e tecnologia só o PL 6149/2022 (pesquisa da ancestralidade)."
+ },
+ "pessoal": "9 atos de pessoal: 0 nomeações, 1 exoneração, 4 dispensas de função gratificada e 4 designações; nenhum em lotação ligada à deputada Dani Balbi.",
+ "itens": [
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "CCJ - 11ª Reunião Extraordinária",
+   "autor": "Comissão de Constituição e Justiça (Dep. Rodrigo Amorim, presidente)",
+   "ementa": "Reunião em 1º/12/2026, às 11h, na sala 1809 do Edifício Lúcio Costa, para discussão e votação de pareceres a 66 pautas, entre emendas e projetos. Não há audiência pública a deliberar.",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A pauta traz dois projetos de autoria da deputada (PL 7008/2026 e PL 7772/2026), que podem ser votados na CCJ. Vale acompanhar a reunião."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7008/2026",
+   "autor": "Dep. Renata Souza e Dep. Dani Balbi (relator: Dep. Luiz Paulo)",
+   "ementa": "Institui feriado estadual em 2 de fevereiro, Dia de Iemanjá. Está na pauta da CCJ de 1º/12 (item 52), junto com o PL 7054/2026, de Átila Nunes, sobre o mesmo tema.",
+   "situacao": "Parecer da CCJ em pauta",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de coautoria da deputada em pauta na CCJ. Vale acompanhar a votação e o resultado, inclusive a relação com o PL 7054/2026."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7772/2026",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui a política estadual de preservação, valorização e difusão do patrimônio histórico literário do Estado do Rio de Janeiro. Está na pauta da CCJ de 1º/12 (item 60).",
+   "situacao": "Parecer da CCJ em pauta",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de autoria da deputada em pauta na CCJ. Vale acompanhar a votação."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7086/2026",
+   "autor": "Dep. Jorge Felippe Neto (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Altera a Lei 4.733/2006 sobre espaços exclusivos para mulheres nos sistemas ferroviário e metroviário. Está na pauta da CCJ de 1º/12 (item 38).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de segurança e direitos das mulheres no transporte público. Vale acompanhar o parecer."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7821/2026",
+   "autor": "Dep. Rosenverg Reis (relatora: Dep. Elika Takimoto)",
+   "ementa": "Institui o Cadastro Estadual de Mães Atípicas. Está na pauta da CCJ de 1º/12 (item 65).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Trata de maternidade atípica, tema do gabinete. Vale acompanhar o parecer e avaliar apoio ou emendas."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7853/2026",
+   "autor": "Dep. Munir Neto (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui o Estatuto Estadual de Apoio, Proteção e Valorização dos Cuidadores. Está na pauta da CCJ de 1º/12 (item 61).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Marcado por dúvida: o texto do edital não diz se o estatuto trata de cuidadoras, e a maior parte do trabalho de cuidado é feita por mulheres. Verificar o texto do projeto."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 325/2019",
+   "autor": "Dep. Flávio Serafini (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui a Semana de Educação para Diversidade nas escolas de ensino médio da rede estadual e na Faetec. Está na pauta da CCJ de 1º/12 (item 31).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "lgbt"
+   ],
+   "notas": {
+    "dani": "Marcado por dúvida: o edital não detalha o conteúdo da diversidade, que pode incluir gênero e orientação sexual. Verificar o texto do projeto."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2835/2026",
+   "autor": "Dep. Dani Balbi (relator: Dep. Yuri Moura)",
+   "ementa": "Concede a Medalha Tiradentes e o diploma à União Nacional dos Estudantes (UNE). A Comissão de Normas Internas aprovou o parecer favorável na 6ª Reunião Ordinária, em 19/11.",
+   "situacao": "Aprovado na Comissão de Normas Internas",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de autoria da deputada com parecer favorável aprovado. Segue para o Plenário, e vale acompanhar a inclusão na Ordem do Dia."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2834/2026",
+   "autor": "Dep. Renata Souza (relator: Dep. Yuri Moura)",
+   "ementa": "Concede o Prêmio Marielle Franco post mortem a Fernanda Fialho, comunicadora que divulgava informações sobre autismo, saúde mental, inclusão e maternidade atípica. Aprovado na Comissão de Normas Internas em 19/11.",
+   "situacao": "Aprovado na Comissão de Normas Internas",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Marcado por dúvida: a homenageada atuava na pauta da maternidade atípica, tema do gabinete."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2833/2026",
+   "autor": "Dep. Renata Souza (relator: Dep. Yuri Moura)",
+   "ementa": "Concede o Prêmio Marielle Franco post mortem a Daniela Fichino, Dani Fi, advogada da Justiça Global e assistente de acusação no caso Marielle e Anderson. Aprovado na Comissão de Normas Internas em 19/11.",
+   "situacao": "Aprovado na Comissão de Normas Internas"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2819/2026",
+   "autor": "Dep. Lilian Behring (relator: Dep. Fred Pacheco)",
+   "ementa": "Concede a Medalha Tiradentes e o diploma a Leilton Alves Coelho, com parecer favorável da Comissão de Normas Internas.",
+   "situacao": "Parecer favorável"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Ata de reunião",
+   "ref": "Comissão de Defesa e Proteção dos Animais",
+   "autor": "Dep. Marcelo Dino (presidente)",
+   "ementa": "Ata da reunião remota de 29/10/2026. Seis pareceres de proteção animal e Calendário Oficial foram aprovados por unanimidade, entre eles os PLs 5435/2025, 5637/2025, 7145/2026, 1530/2019, 6006/2025 e 7051/2026.",
+   "situacao": "Aprovados por unanimidade"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "5ª Audiência Pública - Comissão de Defesa dos Direitos da Mulher",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Em 3/12/2026, às 13h30, na sala 1801 do Edifício Lúcio Costa, com o tema Apresentação do Relatório da Comissão de Defesa dos Direitos da Mulher - 2023-2026.",
+   "situacao": "Convocada",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Balanço de fim de legislatura da comissão da mulher. Vale acompanhar o relatório e as recomendações."
+   },
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "3ª Audiência Pública - Comissão de Defesa do Meio Ambiente",
+   "autor": "Dep. Jorge Felippe Neto (presidente)",
+   "ementa": "Em 2/12/2026, às 10h, no Plenário do Edifício Lúcio Costa, debate sobre alterações nas resoluções CONEMA 92/2021 e 95/2022 e seus impactos no Estado.",
+   "situacao": "Convocada",
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "7ª Audiência Pública - Comissão de Trabalho, Legislação Social e Seguridade Social",
+   "autor": "Dep. Dani Balbi (presidenta)",
+   "ementa": "Em 14/12/2026, às 11h, no Auditório do 21º andar do Edifício Lúcio Costa, com o tema Crise e reestruturação da ECT: trabalhadores em luta contra a precarização e a perda de direitos, pela qualidade do serviço postal público.",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada preside a comissão que convocou a audiência. O gabinete deve organizar a mobilização e a divulgação."
+   },
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de encerramento",
+   "ref": "Comissão Especial das Favelas e Periferias (Requerimento 70/2025)",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Em 1º/12/2026, às 13h, na sala 1808 do Edifício Lúcio Costa, discussão e votação do Relatório Final da Comissão. Dani Balbi é a vice-presidenta e Flávio Serafini é o relator.",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada é vice-presidenta da comissão. Vale confirmar a presença e acompanhar a votação do relatório final."
+   }
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Convocação de sessões",
+   "ref": "Edital de sessões",
+   "autor": "Dep. Douglas Ruas (presidente)",
+   "ementa": "Convoca sessões ordinárias em 1º e 2/12 às 15h, extraordinária em 2/12 às 18h35 e ordinária em 3/12 às 10h30, no Plenário do Edifício Lúcio Costa, com a Ordem do Dia de cada sessão.",
+   "situacao": "Convocadas"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 7834/2026",
+   "autor": "Dep. Giselle Monteiro (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Inclui o Dia da Mãe Solo no Calendário Oficial do Estado. Parecer da CCJ pela legalidade, na sessão ordinária de 2/12.",
+   "situacao": "Em 1ª discussão",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de maternidade e mães solo. Vale acompanhar a votação."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 61/2023",
+   "autor": "Dep. Martha Rocha (relator do vencido: Dep. Dr. Serginho)",
+   "ementa": "Cria campos nos registros de ocorrência da Polícia Civil sobre o tipo de transporte em que ocorreram crimes de violência contra a mulher. Na sessão de 3/12, tem pareceres favoráveis, com substitutivo da CCJ e voto em separado de Guilherme Delaroli.",
+   "situacao": "Na Ordem do Dia de 3/12",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Projeto sobre dados de violência contra a mulher, tema do gabinete. Vale acompanhar a votação e o substitutivo."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 6149/2022",
+   "autor": "Dep. Carlos Minc",
+   "ementa": "Cria o Programa Estadual de Incentivo à Pesquisa da Ancestralidade Africana e Indígena. Tem pareceres favoráveis, inclusive da Comissão de Ciência e Tecnologia, e está na sessão de 3/12.",
+   "situacao": "Em 1ª discussão",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Marcado por dúvida: é programa de incentivo à pesquisa e passou pela Comissão de Ciência e Tecnologia."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 4411/2024; PL 8535/2026; PLs 8553, 8550 e 8551/2026; PL 54/2023",
+   "autor": "Poder Executivo (Mensagem 19/2024); Dep. Douglas Ruas; Comissão de Orçamento; Dep. Rodrigo Amorim",
+   "ementa": "Destaques da pauta: PL 4411/2024 do Executivo, que altera a Lei 8.445/2019, e PL 8535/2026, com R$ 250 milhões de saldos do duodécimo aos 92 municípios para a saúde. Também os PLs 8553, 8550 e 8551/2026, de ICMS, e o PL 54/2023, Lei Geral do Concurso Público.",
+   "situacao": "Na Ordem do Dia de 2 e 3/12"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "Projetos de resolução honoríficos",
+   "autor": "Vários deputados",
+   "ementa": "Diversos projetos de resolução de medalhas, diplomas e prêmios (entre eles os PRs 2781, 2810, 2827 e 2858/2026, em 1º/12; 2758, 2793, 2800, 2805 e 2814/2026, em 2/12; 2815, 2816, 2821, 2826 e 2841/2026, em 3/12), com pareceres favoráveis da Comissão de Normas Internas.",
+   "situacao": "Discussão única"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Recurso ao Plenário",
+   "ref": "PL 7196/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Recurso contra o parecer da CCJ que anexou o projeto, sobre transferência escolar imediata e acompanhamento psicossocial de vítimas de violência sexual, ao PL 6254/2025, de Sarah Poncio. O autor pede que o projeto mantenha autonomia.",
+   "situacao": "Recurso deferido para impressão (27/11)"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Portaria do Diretor-Geral",
+   "ref": "Portaria E/DG 462/2026",
+   "ementa": "Faz cessar o efeito de cinco portarias de 2024 (E/DG 293, 127, 128, 129 e 178/2024), a pedido da Presidência.",
+   "situacao": "Publicada em 27/11/2026"
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "exoneracao",
+   "nome": "ANDRÉ SILVA FERNANDEZ Y FERNANDEZ",
+   "cargo": "Assessor Parlamentar I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Gabinete do Deputado Luiz Paulo",
+   "deputado": "Luiz Paulo",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4528/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "JORGE LUIS DA SILVA MENDES",
+   "cargo": "Especialista Legislativo (função gratificada)",
+   "simbolo": "CAI-16",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 296/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "ALEXANDRE ROCHA SANTOS",
+   "cargo": "Auxiliar II (função gratificada)",
+   "simbolo": "CAI-17",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 297/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "ALEXANDRE ROCHA SANTOS",
+   "cargo": "Auxiliar I (função gratificada)",
+   "simbolo": "CAI-16",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Jorge Luis da Silva Mendes",
+   "ato": "Ato E/GS 298/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "THALLES DAYAN GRACHET",
+   "cargo": "Auxiliar V (função gratificada)",
+   "simbolo": "CAI-20",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 299/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "THALLES DAYAN GRACHET",
+   "cargo": "Auxiliar II (função gratificada)",
+   "simbolo": "CAI-17",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Alexandre Rocha Santos",
+   "ato": "Ato E/GS 300/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "DICKSON HENRIQUE JUSTINO DANIEL",
+   "cargo": "Auxiliar V (função gratificada)",
+   "simbolo": "CAI-20",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Thalles Dayan Grachet",
+   "ato": "Ato E/GS 301/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "SERGIO SCOFIELD LAUAR",
+   "cargo": "Auxiliar IV (função gratificada)",
+   "simbolo": "CAI-19",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 302/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "JORGE LUIZ MACHADO",
+   "cargo": "Auxiliar IV (função gratificada)",
+   "simbolo": "CAI-19",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Sergio Scofield Lauar",
+   "ato": "Ato E/GS 303/2026"
+  }
+ ]
+}

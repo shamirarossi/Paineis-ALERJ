@@ -1,6 +1,106 @@
 {
- "atualizado": "2026-11-27T18:39:00+00:00",
+ "atualizado": "2026-11-30T11:12:28+00:00",
  "atos": [
+  {
+   "acao": "exoneracao",
+   "nome": "ANDRÉ SILVA FERNANDEZ Y FERNANDEZ",
+   "cargo": "Assessor Parlamentar I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Gabinete do Deputado Luiz Paulo",
+   "deputado": "Luiz Paulo",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4528/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "JORGE LUIS DA SILVA MENDES",
+   "cargo": "Especialista Legislativo (função gratificada)",
+   "simbolo": "CAI-16",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 296/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "ALEXANDRE ROCHA SANTOS",
+   "cargo": "Auxiliar II (função gratificada)",
+   "simbolo": "CAI-17",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 297/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "designacao",
+   "nome": "ALEXANDRE ROCHA SANTOS",
+   "cargo": "Auxiliar I (função gratificada)",
+   "simbolo": "CAI-16",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Jorge Luis da Silva Mendes",
+   "ato": "Ato E/GS 298/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "THALLES DAYAN GRACHET",
+   "cargo": "Auxiliar V (função gratificada)",
+   "simbolo": "CAI-20",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 299/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "designacao",
+   "nome": "THALLES DAYAN GRACHET",
+   "cargo": "Auxiliar II (função gratificada)",
+   "simbolo": "CAI-17",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Alexandre Rocha Santos",
+   "ato": "Ato E/GS 300/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "designacao",
+   "nome": "DICKSON HENRIQUE JUSTINO DANIEL",
+   "cargo": "Auxiliar V (função gratificada)",
+   "simbolo": "CAI-20",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Thalles Dayan Grachet",
+   "ato": "Ato E/GS 301/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "SERGIO SCOFIELD LAUAR",
+   "cargo": "Auxiliar IV (função gratificada)",
+   "simbolo": "CAI-19",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "a_pedido": true,
+   "ato": "Ato E/GS 302/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "acao": "designacao",
+   "nome": "JORGE LUIZ MACHADO",
+   "cargo": "Auxiliar IV (função gratificada)",
+   "simbolo": "CAI-19",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Sergio Scofield Lauar",
+   "ato": "Ato E/GS 303/2026",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
   {
    "acao": "designacao",
    "nome": "FERNANDA DANTAS CARRANO",

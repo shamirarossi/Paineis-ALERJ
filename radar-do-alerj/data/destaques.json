@@ -1,6 +1,206 @@
 {
- "atualizado": "2026-11-27T18:39:00+00:00",
+ "atualizado": "2026-11-30T11:12:28+00:00",
  "itens": [
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "CCJ - 11ª Reunião Extraordinária",
+   "autor": "Comissão de Constituição e Justiça (Dep. Rodrigo Amorim, presidente)",
+   "ementa": "Reunião em 1º/12/2026, às 11h, na sala 1809 do Edifício Lúcio Costa, para discussão e votação de pareceres a 66 pautas, entre emendas e projetos. Não há audiência pública a deliberar.",
+   "situacao": "Convocada",
+   "gabinete": true,
+   "nota": "A pauta traz dois projetos de autoria da deputada (PL 7008/2026 e PL 7772/2026), que podem ser votados na CCJ. Vale acompanhar a reunião.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7008/2026",
+   "autor": "Dep. Renata Souza e Dep. Dani Balbi (relator: Dep. Luiz Paulo)",
+   "ementa": "Institui feriado estadual em 2 de fevereiro, Dia de Iemanjá. Está na pauta da CCJ de 1º/12 (item 52), junto com o PL 7054/2026, de Átila Nunes, sobre o mesmo tema.",
+   "situacao": "Parecer da CCJ em pauta",
+   "gabinete": true,
+   "nota": "Projeto de coautoria da deputada em pauta na CCJ. Vale acompanhar a votação e o resultado, inclusive a relação com o PL 7054/2026.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7772/2026",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui a política estadual de preservação, valorização e difusão do patrimônio histórico literário do Estado do Rio de Janeiro. Está na pauta da CCJ de 1º/12 (item 60).",
+   "situacao": "Parecer da CCJ em pauta",
+   "gabinete": true,
+   "nota": "Projeto de autoria da deputada em pauta na CCJ. Vale acompanhar a votação.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7086/2026",
+   "autor": "Dep. Jorge Felippe Neto (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Altera a Lei 4.733/2006 sobre espaços exclusivos para mulheres nos sistemas ferroviário e metroviário. Está na pauta da CCJ de 1º/12 (item 38).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Tema de segurança e direitos das mulheres no transporte público. Vale acompanhar o parecer.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7821/2026",
+   "autor": "Dep. Rosenverg Reis (relatora: Dep. Elika Takimoto)",
+   "ementa": "Institui o Cadastro Estadual de Mães Atípicas. Está na pauta da CCJ de 1º/12 (item 65).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Trata de maternidade atípica, tema do gabinete. Vale acompanhar o parecer e avaliar apoio ou emendas.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 7853/2026",
+   "autor": "Dep. Munir Neto (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui o Estatuto Estadual de Apoio, Proteção e Valorização dos Cuidadores. Está na pauta da CCJ de 1º/12 (item 61).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Marcado por dúvida: o texto do edital não diz se o estatuto trata de cuidadoras, e a maior parte do trabalho de cuidado é feita por mulheres. Verificar o texto do projeto.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 325/2019",
+   "autor": "Dep. Flávio Serafini (relatora: Dep. Sarah Poncio)",
+   "ementa": "Institui a Semana de Educação para Diversidade nas escolas de ensino médio da rede estadual e na Faetec. Está na pauta da CCJ de 1º/12 (item 31).",
+   "situacao": "Parecer da CCJ em pauta",
+   "temas": [
+    "lgbt"
+   ],
+   "nota": "Marcado por dúvida: o edital não detalha o conteúdo da diversidade, que pode incluir gênero e orientação sexual. Verificar o texto do projeto.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2835/2026",
+   "autor": "Dep. Dani Balbi (relator: Dep. Yuri Moura)",
+   "ementa": "Concede a Medalha Tiradentes e o diploma à União Nacional dos Estudantes (UNE). A Comissão de Normas Internas aprovou o parecer favorável na 6ª Reunião Ordinária, em 19/11.",
+   "situacao": "Aprovado na Comissão de Normas Internas",
+   "gabinete": true,
+   "nota": "Projeto de autoria da deputada com parecer favorável aprovado. Segue para o Plenário, e vale acompanhar a inclusão na Ordem do Dia.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PR 2834/2026",
+   "autor": "Dep. Renata Souza (relator: Dep. Yuri Moura)",
+   "ementa": "Concede o Prêmio Marielle Franco post mortem a Fernanda Fialho, comunicadora que divulgava informações sobre autismo, saúde mental, inclusão e maternidade atípica. Aprovado na Comissão de Normas Internas em 19/11.",
+   "situacao": "Aprovado na Comissão de Normas Internas",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Marcado por dúvida: a homenageada atuava na pauta da maternidade atípica, tema do gabinete.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "5ª Audiência Pública - Comissão de Defesa dos Direitos da Mulher",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Em 3/12/2026, às 13h30, na sala 1801 do Edifício Lúcio Costa, com o tema Apresentação do Relatório da Comissão de Defesa dos Direitos da Mulher - 2023-2026.",
+   "situacao": "Convocada",
+   "audiencia_publica": true,
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Balanço de fim de legislatura da comissão da mulher. Vale acompanhar o relatório e as recomendações.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "7ª Audiência Pública - Comissão de Trabalho, Legislação Social e Seguridade Social",
+   "autor": "Dep. Dani Balbi (presidenta)",
+   "ementa": "Em 14/12/2026, às 11h, no Auditório do 21º andar do Edifício Lúcio Costa, com o tema Crise e reestruturação da ECT: trabalhadores em luta contra a precarização e a perda de direitos, pela qualidade do serviço postal público.",
+   "situacao": "Convocada",
+   "audiencia_publica": true,
+   "gabinete": true,
+   "nota": "A deputada preside a comissão que convocou a audiência. O gabinete deve organizar a mobilização e a divulgação.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de encerramento",
+   "ref": "Comissão Especial das Favelas e Periferias (Requerimento 70/2025)",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Em 1º/12/2026, às 13h, na sala 1808 do Edifício Lúcio Costa, discussão e votação do Relatório Final da Comissão. Dani Balbi é a vice-presidenta e Flávio Serafini é o relator.",
+   "situacao": "Convocada",
+   "gabinete": true,
+   "nota": "A deputada é vice-presidenta da comissão. Vale confirmar a presença e acompanhar a votação do relatório final.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 7834/2026",
+   "autor": "Dep. Giselle Monteiro (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Inclui o Dia da Mãe Solo no Calendário Oficial do Estado. Parecer da CCJ pela legalidade, na sessão ordinária de 2/12.",
+   "situacao": "Em 1ª discussão",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Tema de maternidade e mães solo. Vale acompanhar a votação.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 61/2023",
+   "autor": "Dep. Martha Rocha (relator do vencido: Dep. Dr. Serginho)",
+   "ementa": "Cria campos nos registros de ocorrência da Polícia Civil sobre o tipo de transporte em que ocorreram crimes de violência contra a mulher. Na sessão de 3/12, tem pareceres favoráveis, com substitutivo da CCJ e voto em separado de Guilherme Delaroli.",
+   "situacao": "Na Ordem do Dia de 3/12",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Projeto sobre dados de violência contra a mulher, tema do gabinete. Vale acompanhar a votação e o substitutivo.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do dia",
+   "ref": "PL 6149/2022",
+   "autor": "Dep. Carlos Minc",
+   "ementa": "Cria o Programa Estadual de Incentivo à Pesquisa da Ancestralidade Africana e Indígena. Tem pareceres favoráveis, inclusive da Comissão de Ciência e Tecnologia, e está na sessão de 3/12.",
+   "situacao": "Em 1ª discussão",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Marcado por dúvida: é programa de incentivo à pesquisa e passou pela Comissão de Ciência e Tecnologia.",
+   "edicaoId": "2026-11-30",
+   "data": "2026-11-30"
+  },
   {
    "grupo": "Projetos de lei",
    "tipo": "Projeto de lei apresentado",
