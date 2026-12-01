@@ -47,4 +47,6 @@ O automático lê só para o painel da Dani. O painel do [Vinicius Cozzolino](..
 - `data/indice.json`, `data/destaques.json` e `data/pessoal.json` são a lista de edições, os atos por tema e os atos de pessoal; o robô os refaz a cada leitura.
 - O agendamento fica em `../.github/workflows/radar-do-alerj.yml`.
 
-Os resumos são gerados automaticamente. Antes de citar, confira sempre o texto original pelo link "Abrir o Diário Oficial".
+Cada edição do painel tem o botão **Diário Oficial do dia (Parte II)**, que abre direto o PDF publicado pela IOERJ naquela data (campo `linkPdf`; as edições lidas antes desse campo existir são completadas automaticamente na execução seguinte do robô).
+
+Os resumos são gerados automaticamente. Antes de citar, confira sempre o texto original pelo botão "Diário Oficial do dia".

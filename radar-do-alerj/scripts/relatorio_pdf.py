@@ -213,7 +213,7 @@ table.pes tr {{ break-inside: avoid; }}
   <div class="pride"><span style="background:#c00a0a"></span><span style="background:#ec6000"></span><span style="background:#ffc200"></span><span style="background:#068b0f"></span><span style="background:#1648b6"></span><span style="background:#590f93"></span><span style="background:#63caea"></span><span style="background:#f277b4"></span></div>
 </header>
 
-<p class="fonte">Fonte: Diário Oficial do RJ, Parte II{(' · ' + e(ed['edicao'])) if ed.get('edicao') else ''} (<a href="{e(ed.get('link'))}">abrir o original</a>). Resumos e destaques gerados automaticamente com o Claude{(' em ' + e(lido)) if lido else ''}; confira o texto original antes de citar. Painel completo: <a href="https://shamirarossi.github.io/Paineis-ALERJ/radar-do-alerj/">shamirarossi.github.io/Paineis-ALERJ/radar-do-alerj</a></p>
+<p class="fonte">Fonte: Diário Oficial do RJ, Parte II{(' · ' + e(ed['edicao'])) if ed.get('edicao') else ''} (<a href="{e(ed.get('linkPdf') or ed.get('link'))}">abrir o original</a>). Resumos e destaques gerados automaticamente com o Claude{(' em ' + e(lido)) if lido else ''}; confira o texto original antes de citar. Painel completo: <a href="https://shamirarossi.github.io/Paineis-ALERJ/radar-do-alerj/">shamirarossi.github.io/Paineis-ALERJ/radar-do-alerj</a></p>
 
 <section class="sec">
   <h2>Resumo do dia</h2>
@@ -296,7 +296,7 @@ def main() -> int:
     for f in sorted(EDICOES.glob("*.json")):
         eid = f.stem
         ed = json.loads(f.read_text("utf-8"))
-        chave = f"{VERSAO}|{ed.get('lidoEm')}"
+        chave = f"{VERSAO}|{ed.get('lidoEm')}" + (f"|{ed['linkPdf']}" if ed.get("linkPdf") else "")
         pdf = SAIDA / f"{eid}.pdf"
         if not a.todos and pdf.exists() and manif.get(eid) == chave:
             continue

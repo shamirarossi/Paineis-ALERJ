@@ -485,7 +485,7 @@ def exportar(eid: str, leitura: dict) -> None:
         itens.sort(key=lambda it: 0 if (it.get("temas") or it.get("gabinete")) else 1)
         gravar_json(RAIZ / p["pasta"] / "data" / "edicoes" / f"{eid}.json", {
             "data": leitura["data"], "edicao": leitura.get("edicao"), "extra": leitura.get("extra", False),
-            "link": leitura.get("link"), "lidoEm": leitura.get("lidoEm"),
+            "link": leitura.get("link"), "linkPdf": leitura.get("linkPdf"), "lidoEm": leitura.get("lidoEm"),
             "resumo": (leitura.get("resumos") or {}).get(pid),
             "pessoal": leitura.get("pessoal"),
             "itens": itens,
@@ -558,6 +558,33 @@ def ja_lida(eid: str, pid: str) -> bool:
     return (RAIZ / PERFIS[pid]["pasta"] / "data" / "edicoes" / f"{eid}.json").exists()
 
 
+def completar_links_pdf(s: requests.Session, limite: int = 40) -> None:
+    """Grava o link direto do PDF da Parte II nas edições lidas antes de existir o campo linkPdf.
+    Só mexe no campo linkPdf (das edições dos painéis e das leituras); falhas não atrapalham a leitura do dia."""
+    faltam: dict[str, list[Path]] = {}
+    for p in PERFIS.values():
+        for f in (RAIZ / p["pasta"] / "data" / "edicoes").glob("*.json"):
+            if not ler_json(f, {}).get("linkPdf"):
+                faltam.setdefault(f.stem, []).append(f)
+    datas = sorted({eid[:10] for eid in faltam}, reverse=True)[:limite]
+    for iso in datas:
+        try:
+            cadernos = cadernos_parte_ii(dt.date.fromisoformat(iso), s)
+        except Exception as e:
+            print(f"Não consegui buscar o link do PDF de {iso}: {e}", file=sys.stderr)
+            continue
+        for c in cadernos:
+            alvos = faltam.get(c["id"], []) + [f for f in LEITURAS.glob(f"{c['id']}.*json")
+                                               if f.name.split(".")[0] == c["id"]]
+            for f in alvos:
+                obj = ler_json(f, None)
+                if isinstance(obj, dict) and not obj.get("linkPdf"):
+                    obj["linkPdf"] = c["pdf"]
+                    gravar_json(f, obj)
+            if c["id"] in faltam:
+                print(f"Link do PDF gravado em {c['id']}.")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", help="AAAA-MM-DD (padrão: hoje, horário de Brasília)")
@@ -584,6 +611,10 @@ def main() -> int:
     s = requests.Session()
     s.headers.update(UA)
     try:
+        completar_links_pdf(s)
+    except Exception as e:  # nunca derruba a leitura do dia
+        print(f"Não consegui completar os links dos PDFs: {e}", file=sys.stderr)
+    try:
         cadernos = cadernos_parte_ii(dia, s)
         if not cadernos:
             print(f"Sem Parte II em {dia} (ainda não saiu, ou não há edição hoje).")
@@ -601,7 +632,8 @@ def main() -> int:
             if sum(len(p.strip()) for p in paginas) < 500:
                 raise RuntimeError("o PDF veio sem texto legível")
             leitura = ler_edicao(paginas, dia, c["extra"], faltam)
-            leitura = {"data": dia.isoformat(), "extra": c["extra"], "link": url_indice(dia), "lidoEm": agora,
+            leitura = {"data": dia.isoformat(), "extra": c["extra"], "link": url_indice(dia), "linkPdf": c["pdf"],
+                       "lidoEm": agora,
                        "gabinetes": faltam,
                        **{k: leitura.get(k) for k in ("edicao", "resumos", "pessoal", "itens", "atos_pessoal")}}
             gravar_json(arquivo_leitura(c["id"], faltam), leitura)

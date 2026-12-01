@@ -110,6 +110,11 @@ main { padding-block: 10px 56px; }
 .ed-sub { color: var(--muted); font-size: 15px; }
 .ed-sub a { color: var(--accent); font-weight: 600; }
 .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; border-radius: 6px; padding: 2px 8px; background: var(--warn-bg); color: var(--warn-fg); }
+.btn-do { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; font: 700 15px var(--font); color: var(--accent); background: transparent; border: 2px solid currentColor; border-radius: 999px; padding: 7px 16px 7px 13px; text-decoration: none; }
+.btn-do:hover { background: var(--soft); }
+.btn-do svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.ed-acoes { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+.ed-acoes > a { margin-top: 0; }
 .resumo { margin: 14px 0 0; font-size: 18px; line-height: 1.55; max-width: 68ch; }
 .tally { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
 .tally button { font: 600 14px var(--font); color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
@@ -365,9 +370,17 @@ window.PERFIL = {
     if (ed.extra) head.appendChild(el("span", "badge", "Edição extra"));
     col.appendChild(head);
     var sub = el("div", "ed-sub");
-    if (ed.edicao) sub.appendChild(document.createTextNode(ed.edicao + " · "));
-    if (ed.link) { var a = el("a", null, "Abrir o Diário Oficial"); a.href = ed.link; a.target = "_blank"; a.rel = "noopener"; sub.appendChild(a); }
-    col.appendChild(sub);
+    if (ed.edicao) { sub.appendChild(document.createTextNode(ed.edicao)); col.appendChild(sub); }
+    var acoes = el("div", "ed-acoes");
+    var linkDO = ed.linkPdf || ed.link;
+    if (linkDO) {
+      var dob = el("a", "btn-do"); dob.href = linkDO; dob.target = "_blank"; dob.rel = "noopener";
+      dob.title = ed.linkPdf ? "Abre o PDF da Parte II do Diário Oficial deste dia, no site da IOERJ" : "Abre a edição deste dia no site da IOERJ";
+      dob.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+      dob.appendChild(document.createTextNode(ed.linkPdf ? "Diário Oficial do dia (Parte II)" : "Diário Oficial do dia"));
+      acoes.appendChild(dob);
+    }
+    if (acoes.firstChild) col.appendChild(acoes);
     if (ed.resumo) col.appendChild(el("p", "resumo", ed.resumo));
 
     var itens = ed.itens || [], hits = zeros();
