@@ -1,0 +1,345 @@
+{
+ "data": "2026-12-01",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMDE%3D",
+ "lidoEm": "2026-12-01T11:10:06+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 219",
+ "resumos": {
+  "dani": "Destaque para a deputada: a Comissão Especial das Favelas e Periferias, em que Dani Balbi é vice-presidenta, se reúne hoje (1/12), às 13h, por meios digitais, para votar o Relatório Final e deliberar sobre a reunião de encerramento. Não há atos nos temas LGBT, mulheres ou ciência e tecnologia nesta edição. No restante do dia, a Comissão de Emendas Constitucionais e Vetos aprovou a admissibilidade da PEC 35/2026 (PROPAG), com prazo de emendas até 09/12/2026, e houve 28 atos de pessoal."
+ },
+ "pessoal": "28 atos de pessoal: 11 nomeações, 16 exonerações, 0 designações e 1 dispensa de função gratificada.",
+ "itens": [
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de convocação (republicado)",
+   "ref": "Comissão Especial das Favelas e Periferias – 5ª Reunião Ordinária",
+   "autor": "Dep. Renata Souza (Presidenta)",
+   "ementa": "Reunião em 01/12/2026 (terça), às 13h, por meios digitais (grupo de WhatsApp da Comissão). Pauta: discussão e votação do Relatório Final e deliberação sobre reunião de encerramento e apresentação do Relatório Final.",
+   "situacao": "Convocada; republicada por ter saído com incorreções",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi é vice-presidenta e membro efetiva da comissão, e a reunião é hoje às 13h. Confirmar a participação e acompanhar o texto do Relatório Final."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer pela admissibilidade",
+   "ref": "PEC 35/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle (relator: Dep. Chico Machado)",
+   "ementa": "A Comissão de Emendas Constitucionais e Vetos aprovou por unanimidade, em 30/11, o parecer pela admissibilidade da PEC, que ajusta a eficácia das ECs 73/2019 e 95/2023 e outros dispositivos à adesão ao PROPAG. Prazo para emendas até 09/12/2026, com apoiamento de 24 parlamentares.",
+   "situacao": "Admissibilidade aprovada na 5ª Reunião Extraordinária"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Baixa em diligência",
+   "ref": "PLs 7216, 7628, 8066, 8068 e 8115/2026",
+   "autor": "Dep. Verônica Lima (Presidente da Comissão de Cultura)",
+   "ementa": "Ofício encaminha cinco projetos de bens culturais aos autores, para cumprirem as exigências do art. 3º da Resolução 1.317/2025 (identificação, documentação e declaração de patrimônio). Autores: Dani Monteiro, Bruno Dauaire, Carlos Minc, Dionísio Lins e Munir Neto.",
+   "situacao": "Despacho: a imprimir; oficie-se"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Resposta a diligência",
+   "ref": "PL 5.199/2025",
+   "autor": "Dep. Fred Pacheco",
+   "ementa": "A Secretaria de Estado de Saúde manifesta-se favoravelmente ao projeto que declara o TDAH como deficiência. Recomenda apenas revisão de redação para evitar conflito com a definição da Lei 13.146/2015 (LBI).",
+   "situacao": "Despacho: anexe-se à proposição para retomar a tramitação"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Ato tornado sem efeito",
+   "ref": "Ato E/MD 4540/2026",
+   "autor": "Mesa Diretora",
+   "ementa": "Torna sem efeito o Ato E/MD/4437/2026.",
+   "situacao": "Publicado em 30/11/2026"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Designação em comissão",
+   "ref": "Atos E/GP 26 e 27/2026",
+   "autor": "Presidente Douglas Ruas",
+   "ementa": "Na Comissão de Minas e Energia, Anderson Moraes (PL) passa a suplente no lugar de Chico Machado (PL), e Chico Machado passa a titular no lugar de Anderson Moraes.",
+   "situacao": "Publicados em 30/11/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Portarias do Diretor-Geral",
+   "ref": "Portarias E/DG 463 e 464/2026",
+   "autor": "Diretor-Geral",
+   "ementa": "A Portaria 463 cessa o efeito de seis portarias de 2024. A Portaria 464 redistribui, sem aumento de despesa, dois cargos em comissão (Assistente V e Assistente VIII) a partir de 01/12/2026.",
+   "situacao": "Publicadas"
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "nomeacao",
+   "nome": "VANESSA AGUIAR DE SOUZA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "vaga_de": "Gilsilene da Silva",
+   "ato": "Ato E/MD 4529/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "KASSIUS DE AZEVEDO PINTO ARAÚJO",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado André Corrêa",
+   "deputado": "André Corrêa",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4530/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JULIANA COSTA DE SOUZA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado André Corrêa",
+   "deputado": "André Corrêa",
+   "vaga_de": "Kassius de Azevedo Pinto",
+   "ato": "Ato E/MD 4531/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "CHRISTIANE ROSE MARIA AFONSO PEREIRA",
+   "cargo": "Assessor Parlamentar V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4532/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ALINE FREITAS DE ANDRADE",
+   "cargo": "Assessor Parlamentar V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Comissão de Normas Internas e Preposições Externas - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4533/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "LUIZ CARLOS DA ROCHA GUIMARÃES JUNIOR",
+   "cargo": "Assessor Parlamentar III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Gabinete do Deputado Carlinhos BNH",
+   "deputado": "Carlinhos BNH",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4534/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "JACQUELINE DAS NEVES SOUZA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4535/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "BRUNO HENRIQUE ALVES DE MEDEIROS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4536/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RENATA ALCOFORADO DE ALMEIDA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "vaga_de": "Bruno Henrique Alves de Medeiros",
+   "ato": "Ato E/MD 4537/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GILSILENE DA SILVA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4538/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "KAMILLA COSTA DOS SANTOS",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Comissão de Defesa do Meio Ambiente - Deputado Jorge Felippe Neto",
+   "deputado": "Jorge Felippe Neto",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4539/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "VIVIAN CAMPOS DA COSTA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral de Finanças",
+   "ato": "Ato E/MD 4541/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RENATA ALCOFORADO DE ALMEIDA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "ato": "Ato E/MD 4542/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "BRUNO HENRIQUE ALVES DE MEDEIROS",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "vaga_de": "Renata Alcoforado de Almeida",
+   "ato": "Ato E/MD 4543/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "EDNEY SILVA DE OLIVEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria da Presidência",
+   "ato": "Ato E/MD 4544/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JACQUELINE DAS NEVES SOUZA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria da Presidência",
+   "vaga_de": "Edney Silva de Oliveira",
+   "ato": "Ato E/MD 4545/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ROBERTO CARLOS SILVA DA COSTA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Expediente e Comunicações",
+   "ato": "Ato E/MD 4546/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "MARIA DE FATIMA ANJOS DE OLIVEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Expediente e Comunicações",
+   "vaga_de": "Roberto Carlos Silva da Costa",
+   "ato": "Ato E/MD 4547/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MALCOM JUNIOR ASSIS SIQUEIRA DA SILVA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Arquivo",
+   "ato": "Ato E/MD 4548/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "WELLINGTON GOMES CARDOSO",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Arquivo",
+   "vaga_de": "Malcom Junior Assis Siqueira da Silva",
+   "ato": "Ato E/MD 4549/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "VIVIAN CAMPOS DA COSTA",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Jorge Felippe Neto",
+   "deputado": "Jorge Felippe Neto",
+   "vaga_de": "Carine Pereira do Amaral",
+   "ato": "Ato E/MD 4550/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "TATIANE FRANÇA MARTINS COUTINHO",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "vaga_de": "Jacqueline das Neves Souza",
+   "ato": "Ato E/MD 4551/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCELLA ROSA DE SOUZA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete da Deputada Martha Rocha",
+   "deputado": "Martha Rocha",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4552/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "MARCELLA ROSA DE SOUZA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete da Deputada Martha Rocha",
+   "deputado": "Martha Rocha",
+   "vaga_de": "Felipe de Barros Silva",
+   "ato": "Ato E/MD 4553/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "FELIPE DE BARROS SILVA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete da Deputada Martha Rocha",
+   "deputado": "Martha Rocha",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4554/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JOSUÉ DA SILVA LOURENÇO MOREIRA",
+   "cargo": "Assessor Parlamentar V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Comissão de Normas Internas e Preposições Externas - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "vaga_de": "Aline Ferreira de Andrade",
+   "ato": "Ato E/MD 4555/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "SUELEN DA SILVA SOUZA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Defesa dos Direitos da Mulher - Deputada Renata Souza",
+   "deputado": "Renata Souza",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4556/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "SUZETTE ÂNGELA CAMPOS DE FARIAS KIFER MOREIRA RIBEIRO",
+   "cargo": "Auxiliar I",
+   "simbolo": "CAI-16",
+   "lotacao": "Secretaria-Geral da Mesa Diretora",
+   "a_pedido": true,
+   "ato": "Ato E/GS 304/2026"
+  }
+ ]
+}
