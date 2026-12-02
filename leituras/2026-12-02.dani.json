@@ -1,0 +1,610 @@
+{
+ "data": "2026-12-02",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMDI%3D",
+ "linkPdf": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=449CC38F-A22P2-4723-99D0-F645EF853B49",
+ "lidoEm": "2026-12-02T11:10:39+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 220",
+ "resumos": {
+  "dani": "Neste diário, o ato que atinge diretamente o gabinete é o parecer da CCJ que declarou prejudicado o PL 7772/2026, de autoria de Dani Balbi (política de patrimônio histórico-literário), por causa da Lei 4.077/2003. A CCJ também anexou ao PL 6994/2026 o PL 7008/2026, do feriado de Iemanjá, que Dani assina com Renata Souza. Dani consta como suplente na audiência pública de 04/12, às 14h, sobre o PL 7937/2026 (Gerenciamento Costeiro). Em mulheres, destacam-se o projeto de resolução que mantém a Sala Lilás em caráter permanente, o Prêmio Marielle Franco a Jacklline de Oliveira, os PLs 8572 e 8577 (saúde da mulher) e os pareceres de prejudicabilidade sobre mães atípicas e cuidadores. Em LGBT, a CCJ aprovou substitutivo ao PL 4250/2021, que inclui orientação sexual e identidade de gênero nas estatísticas de discriminação; em ciência e tecnologia, apareceram o PL 8581 (assistentes virtuais com IA) e o PL 7290 (PROFEX-RJ)."
+ },
+ "pessoal": "14 nomeações, 17 exonerações, 1 designação de função gratificada e nenhuma dispensa.",
+ "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de Resolução (Sala Lilás)",
+   "autor": "Dep. Renata Souza",
+   "ementa": "Mantém em caráter permanente a Sala Lilás da Alerj, vinculada à Comissão de Defesa dos Direitos da Mulher e voltada ao acolhimento e ao encaminhamento de mulheres em situação de violência. Garante sigilo dos registros e funcionamento contínuo, que não se interrompe com recesso, fim de legislatura ou troca na comissão.",
+   "situacao": "Despachado em 01/12/2026 à Comissão de Defesa dos Direitos da Mulher e à Mesa Diretora",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Dá continuidade institucional a um serviço de enfrentamento à violência contra a mulher, tema central do mandato. Vale avaliar apoio ou coautoria."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de Resolução (Prêmio Marielle Franco)",
+   "ref": "PR 2873/2026",
+   "autor": "Dep. Renata Souza",
+   "ementa": "Concede o Prêmio Marielle Franco a Jacklline de Oliveira Lopes, mãe de Kathlen Romeu, jovem grávida morta por disparo de fuzil em ação policial em 2021. A homenagem reconhece sua luta contra a violência de Estado e o racismo institucional.",
+   "situacao": "Despachado em 01/12/2026 à Comissão de Normas Internas e Proposições Externas",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Homenagem ligada à violência contra mulheres negras e periféricas e à luta de mães de vítimas. Pode interessar ao mandato como apoio ou coautoria."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei",
+   "ref": "PL 8572/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Amplia a campanha estadual de combate ao câncer de ovário para instituir o Setembro em Flor, de conscientização sobre tumores ginecológicos. Inclui a campanha no Calendário Oficial do Estado e se alinha à lei federal de 27/11/2026.",
+   "situacao": "Despachado em 01/12/2026 às Comissões de Constituição e Justiça e de Saúde",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Trata de saúde da mulher (prevenção e diagnóstico de tumores ginecológicos). Pode ser pauta de apoio."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei",
+   "ref": "PL 8577/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Altera a Lei 3.877/2002 para incluir ações de conscientização, identificação precoce e acolhimento de adolescentes com sinais de endometriose. Prevê campanhas em escolas e unidades de saúde e orientação a famílias e profissionais.",
+   "situacao": "Despachado em 01/12/2026 às Comissões de Constituição e Justiça, de Assuntos da Criança, do Adolescente e do Idoso, de Saúde, de Educação e de Orçamento",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de saúde da mulher: endometriose e diagnóstico tardio em adolescentes."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei",
+   "ref": "PL 8581/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Institui a Política Estadual de Atendimento Digital Inteligente ao Cidadão, com assistentes virtuais de inteligência artificial para orientar o acesso a serviços estaduais, a exemplo do Portal RJ Digital. Exige transparência no uso de IA, proteção de dados pela LGPD e manutenção do atendimento humano.",
+   "situacao": "Despachado em 01/12/2026 às Comissões de Constituição e Justiça, de Ciência e Tecnologia e de Orçamento",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Envolve inteligência artificial, inclusão digital e LGPD na administração estadual. Merece acompanhamento na Comissão de Ciência e Tecnologia."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos de lei sem tema do gabinete",
+   "ref": "PLC 60/2026; PL 8573 a 8576, 8578 a 8580/2026",
+   "autor": "Deps. Carlos Minc e Luiz Paulo (PLC 60); Índia Armelau; Anderson Moraes; Gustavo Tutuca; Rosenverg Reis",
+   "ementa": "Entre os despachados: PLC 60/2026 (republicado), que inclui o controle da tuberculose entre as ações financiáveis pelo FECP; PL 8573 (primeiros socorros em maternidades); PL 8574 (gratuidade mínima de 2h em estacionamentos para pessoas com deficiência); PL 8575 (base aeropolicial Felipe Marques Monteiro); PL 8576 (prorrogação de contratos temporários do Theatro Municipal); PL 8578 e PL 8580 (acessibilidade em cerimonial e selo Cultura Sem Barreiras); PL 8579 (monóxido de carbono em viaturas).",
+   "situacao": "Despachados às comissões competentes"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2875/2026",
+   "autor": "Dep. Renata Souza",
+   "ementa": "Altera o Regimento Interno para criar a Comissão Permanente de Favelas e Periferias, com cinco membros, para acompanhar políticas, recursos e ações de segurança nesses territórios.",
+   "situacao": "Despachado em 01/12/2026 às Comissões de Constituição e Justiça e de Normas Internas e à Mesa Diretora"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Resoluções promulgadas",
+   "ref": "Resoluções 2578 a 2582/2026",
+   "autor": "Presidente Douglas Ruas",
+   "ementa": "Promulgadas honrarias aprovadas em 01/12: Medalha Tiradentes ao delegado Pedro Henriques Neves Coutinho da Silva, a Fernanda Louback e a Leilton Alves Coelho; Prêmio Chico Xavier ao PM Leonardo Siqueira Lima; Diploma Russell Philip Shedd ao Pastor José Eduardo de Jesus Maria.",
+   "situacao": "Promulgadas em 01/12/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Ordem do Dia (Plenário, 107ª Sessão)",
+   "ref": "PL 1850/2023; PL 4965/2025; PL 4065/2024; PL 4537/2024",
+   "autor": "Deps. Guilherme Schleder; Val Ceasa; Danniel Librelon; Elika Takimoto",
+   "ementa": "Aprovados em 2ª discussão (redação do vencido) o PL 1850-A/2023, com desconto de 50% na inscrição de atletas com deficiência e atletas-guia, e o PL 4965-A/2025, sobre campos públicos de futebol amador. Aprovados em 1ª discussão os PLs 4065/2024 (Dia do Universal Socioeducativo) e 4537/2024 (dia de combate à poliomielite).",
+   "situacao": "PLs 1850 e 4965 seguem a autógrafo; PLs 4065 e 4537 retornam em 2ª discussão"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Pronunciamento em Plenário",
+   "autor": "Dep. Vinícius Cozzolino",
+   "ementa": "Denunciou atraso nos repasses trimestrais às Pestalozzis, que atendem crianças atípicas, e pediu orçamento para a Secretaria de Mulheres e Políticas Inclusivas. Citou a Pestalozzi de Magé, sem repasse desde o 3º trimestre.",
+   "situacao": "Ata da 107ª Sessão Ordinária, 01/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Toca em mães e crianças atípicas e em recursos da secretaria que cuida de políticas para mulheres. Pode servir de base para cobrança ao Executivo."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: legalidade com emendas, concluindo por substitutivo",
+   "ref": "PL 4250/2021",
+   "autor": "Dep. Martha Rocha (relator: Dep. Fred Pacheco)",
+   "ementa": "Altera a Lei 9.276/2021 sobre estatísticas de discriminação, com dados da Polícia Civil publicados pelo ISP de forma agregada. O substitutivo prevê categorias como orientação sexual, identidade de gênero, religião e raça, sem criar tipo penal, com coleta por autodeclaração e opção de informação não fornecida.",
+   "situacao": "Aprovado na CCJ em 01/12/2026; vigência 90 dias após publicação",
+   "temas": [
+    "lgbt"
+   ],
+   "notas": {
+    "dani": "Dados oficiais sobre LGBTfobia dependem da inclusão de orientação sexual e identidade de gênero nos registros. Acompanhar a votação em Plenário."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7772/2026",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Sarah Poncio)",
+   "ementa": "Política Estadual de Preservação, Valorização e Difusão do Patrimônio Histórico-Literário do RJ, de autoria de Dani Balbi. A CCJ entendeu que o objeto já está coberto pela Lei 4.077/2003 (Política Estadual do Livro) e por outras leis de cultura e arquivos.",
+   "situacao": "Prejudicabilidade aprovada na CCJ em 01/12/2026",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de autoria da deputada, declarado prejudicado. O parecer sugere alterações pontuais na legislação vigente; avaliar essa via ou outro encaminhamento."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: anexação",
+   "ref": "PL 7008/2026 e PL 7054/2026",
+   "autor": "Deps. Renata Souza e Dani Balbi (PL 7008); Átila Nunes (PL 7054); relator: Dep. Luiz Paulo",
+   "ementa": "A CCJ aprovou a anexação dos PLs 7008/2026 e 7054/2026, que instituem feriado estadual em 2 de fevereiro (Dia de Iemanjá), ao PL 6994/2026, da Dep. Elika Takimoto, sobre o mesmo tema.",
+   "situacao": "Anexação aprovada na CCJ em 01/12/2026",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "O PL 7008 é coautoria de Dani Balbi. Passa a tramitar junto ao PL 6994/2026, de Elika Takimoto; acompanhar essa tramitação."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7821/2026",
+   "autor": "Dep. Rosenverg Reis (relatora: Dep. Elika Takimoto)",
+   "ementa": "Cadastro estadual de mães atípicas, declarado prejudicado pela Lei 6.576/2013 (Censo e Cadastro Inclusão-RJ).",
+   "situacao": "Prejudicabilidade aprovada na CCJ em 01/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Atinge a pauta de mães atípicas e cuidadoras. Pode-se discutir aperfeiçoamento da lei existente."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7853/2026",
+   "autor": "Dep. Munir Neto (relatora: Dep. Sarah Poncio)",
+   "ementa": "Estatuto Estadual de Apoio, Proteção e Valorização dos Cuidadores, declarado prejudicado pela Lei 10.958/2025 (economia do cuidado). O parecer cita também a Política Nacional de Cuidados e a Lei 9.902/2022.",
+   "situacao": "Prejudicabilidade aprovada na CCJ em 01/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Cuidadores, em sua maioria mulheres, é tema de interesse. O parecer indica que melhorias devem vir por alterações pontuais em leis existentes."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade",
+   "ref": "PL 7290/2026",
+   "autor": "Dep. Fred Pacheco (relatora: Dep. Sarah Poncio)",
+   "ementa": "Cria o PROFEX-RJ, programa de fomento à exportação de micro e pequenas empresas, com ênfase em inovação tecnológica, startups e negócios liderados por mulheres e jovens.",
+   "situacao": "Aprovado na CCJ em 01/12/2026",
+   "temas": [
+    "ct",
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Menciona startups, empresas de base tecnológica e empreendedorismo feminino. Marcado por dúvida razoável, pois o foco é o comércio exterior."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: legalidade com emendas, concluindo por substitutivo",
+   "ref": "PL 7109/2026",
+   "autor": "Dep. Rodrigo Amorim (relator: Dep. Fred Pacheco)",
+   "ementa": "Diretrizes complementares à Lei 5.562/2009 para preservar, digitalizar e dar acesso a registros históricos eclesiásticos, cartorários e cemiteriais. O substitutivo reforça a proteção de dados pessoais (LGPD) e retira a plataforma e o apoio financeiro obrigatórios.",
+   "situacao": "Aprovado na CCJ em 01/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Envolve digitalização de acervos e proteção de dados pessoais. Marcado por dúvida razoável, pois o foco é patrimônio documental."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade",
+   "ref": "PL 8232/2026",
+   "autor": "Dep. Fred Pacheco (relator: Dep. Rodrigo Amorim)",
+   "ementa": "Medidas de acolhimento para viabilizar o atendimento de saúde de pessoa responsável por criança ou por pessoa com deficiência quando não há outro adulto disponível.",
+   "situacao": "Aprovado na CCJ em 01/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Pode beneficiar cuidadoras e mães que acompanham filhos; marcado por dúvida razoável, pois o texto não fala de gênero."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Demais pareceres da CCJ (11ª Reunião Extraordinária, 01/12)",
+   "ref": "Diversos PLs",
+   "ementa": "Prejudicabilidade: PLs 2861/2014, 940/2023, 1330/2023, 5220/2025, 7663/2026. Inconstitucionalidade: PL 4426/2018; PLs 5401/2022 e 5408/2025 com transformação em indicação simples. Outros: PL 36/2023 (CIPTEA, substitutivo), PL 2945/2024, PL 3095/2024, PL 6690/2025, PL 7332/2026 e PL 8010/2026 (substitutivos), além de pareceres favoráveis, muitos com emendas, sobre patrimônio cultural, calendário e utilidade pública. O PL 7758/2026 (persona non grata) foi considerado jurídico.",
+   "situacao": "Aprovados na CCJ em 01/12/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Ato da CCJ",
+   "ref": "Ato CCJ 001/2026",
+   "autor": "Comissão de Constituição e Justiça",
+   "ementa": "Institui o Diploma de Mérito Constitucional, para homenagear operadores do Direito. Cada membro da CCJ pode propor até dois diplomas por sessão legislativa, com entrega preferencialmente em agosto.",
+   "situacao": "Aprovado na 11ª Reunião Extraordinária da CCJ, 01/12/2026"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão (Servidores Públicos)",
+   "ref": "2ª Reunião Extraordinária",
+   "autor": "Dep. Flávio Serafini (presidente)",
+   "ementa": "Dia 03/12/2026 (quinta), 12h, por meios digitais, com 11 projetos na pauta de pareceres, entre eles os PLs 737/2023 e 1675/2023 e a Emenda de Plenário ao PL 1192/2023. Também serão deliberadas audiências públicas sobre Piso e Financiamento da Educação, Propag e ADF das carreiras do Estado.",
+   "situacao": "Convocada",
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 737/2023",
+   "autor": "Dep. Elika Takimoto (relator: Dep. Luiz Paulo)",
+   "ementa": "Modifica a Lei 5.402/2009 para ampliar a possibilidade de retirar o acesso à posse ou ao porte de armas de agressores de mulheres. Está na pauta da Comissão de Servidores Públicos de 03/12.",
+   "situacao": "Pauta da 2ª Reunião Extraordinária, 03/12/2026; o relator foi inferido pela disposição do edital",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Prevenção da violência contra a mulher, ligada à Lei Maria da Penha. Acompanhar o resultado."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão (Saúde)",
+   "ref": "9ª Reunião Extraordinária",
+   "autor": "Dep. Dr. Pedro Ricardo (presidente)",
+   "ementa": "Dia 02/12/2026, 11h, por meios digitais. A pauta legível inclui a deliberação de audiência pública para apresentação dos Relatórios Quadrimestrais de 2025 e 2026 pela Secretaria Estadual de Saúde.",
+   "situacao": "Convocada",
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão (Minas e Energia)",
+   "ref": "5ª Reunião Extraordinária",
+   "ementa": "Dia 04/12/2026, 10h, por meios digitais, com pauta única: eleição do presidente da Comissão de Minas e Energia.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública",
+   "ref": "PL 7937/2026",
+   "autor": "Comissão de Representação para Acompanhar o Cumprimento das Leis da Alerj",
+   "ementa": "40ª Audiência Pública no dia 04/12/2026 (sexta), 14h, por meios digitais, para debater o PL 7937/2026, que institui o Sistema Estadual de Gerenciamento Costeiro (SEGERCO).",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi está na convocação como membro suplente da comissão. Verificar se participará, já que a audiência é virtual."
+   },
+   "audiencia_publica": true
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "exoneracao",
+   "nome": "ALEXANDRE LUIZ BARBOSA",
+   "cargo": "Assessor Parlamentar III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Gabinete do Deputado Marcelo Dino",
+   "deputado": "Marcelo Dino",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4557/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JOÃO GABRIEL CAVALCANTI BARBOSA SILVA",
+   "cargo": "Assessor Parlamentar III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Gabinete do Deputado Marcelo Dino",
+   "deputado": "Marcelo Dino",
+   "vaga_de": "Alexandre Luiz Barbosa",
+   "ato": "Ato E/MD 4558/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ANGÉLICA CRISTINA MONTEIRO DOS SANTOS DE OLIVEIRA GONÇALVES",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Anderson Moraes",
+   "deputado": "Anderson Moraes",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4559/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "KEILA GOMES PRADO",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Anderson Moraes",
+   "deputado": "Anderson Moraes",
+   "vaga_de": "Angelica Cristina Monteiro dos Santos de Oliveira Gonçalves",
+   "ato": "Ato E/MD 4560/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RAISSA BARRETO NEVES",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Sergio Fernandes",
+   "deputado": "Sergio Fernandes",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4561/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARIA CRISTINA BEZERRA",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Comissão de Política Urbana, Habitação e Assuntos Fundiários - Deputado Claudio Caiado",
+   "deputado": "Claudio Caiado",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4562/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ROSSELE DOS ANJOS BRASILEIRO",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Comissão de Política Urbana, Habitação e Assuntos Fundiários - Deputado Claudio Caiado",
+   "deputado": "Claudio Caiado",
+   "vaga_de": "Maria Cristina Bezerra",
+   "ato": "Ato E/MD 4563/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JANAINA DE AZEVEDO ALVES",
+   "cargo": "Assessor Parlamentar V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Christiane Rose Maia Afonso Pereira",
+   "ato": "Ato E/MD 4564/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GILMAR MARCELINO DE SOUZA",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renato Machado",
+   "deputado": "Renato Machado",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4565/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCUS VINICIUS SORIANO",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Renato Machado",
+   "deputado": "Renato Machado",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4566/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "LUIZ ROGÉLIO LOPES CORREA ROBEIRO OLIVIERI",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renato Machado",
+   "deputado": "Renato Machado",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4567/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RAQUEL SENRA VIEIRA MOREIRA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Anderson Moraes",
+   "deputado": "Anderson Moraes",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4568/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ROSELANE DA SILVA OLIVEIRA",
+   "cargo": "Assistente IV",
+   "simbolo": "CCDAL-4",
+   "lotacao": "1ª Vice-Presidência",
+   "deputado": "Guilherme Delaroli",
+   "vaga_de": "Anna Carolina Alvador Valladão Salvador",
+   "ato": "Ato E/MD 4569/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RAQUEL SENRA VIEIRA MOREIRA",
+   "cargo": "Diretor de Departamento",
+   "simbolo": "A1",
+   "lotacao": "Departamento de Administração de Pessoal",
+   "vaga_de": "Roselane da Silva Oliveira",
+   "ato": "Ato E/MD 4570/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "NILCE VELLOSO DOS SANTOS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete da Deputada Tia Ju",
+   "deputado": "Tia Ju",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4571/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "JOZUELI RODRIGUES DE MIRANDA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral para Assuntos de Cerimonial",
+   "ato": "Ato E/MD 4572/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ALEXANDRE LUIZ BARBOSA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral para Assuntos de Cerimonial",
+   "vaga_de": "Jozueli Rodrigues de Miranda",
+   "ato": "Ato E/MD 4573/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LEONARDO MORAES DRUMMOND PINHO",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Douglas Souza Pinto",
+   "ato": "Ato E/MD 4574/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MAYARA NICOLITT ABDALA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Presidência",
+   "ato": "Ato E/MD 4575/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ALINE PINHEIRO ROCHA SILVEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Presidência",
+   "vaga_de": "Mayara Nicolitt Abdala",
+   "ato": "Ato E/MD 4576/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ADELAIDE CAROLINA SILVA DE MAGALHÃES",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete da Deputada Tia Ju",
+   "deputado": "Tia Ju",
+   "vaga_de": "Nilce Velloso dos Santos",
+   "ato": "Ato E/MD 4577/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ROSELANE DA SILVA OLIVEIRA",
+   "cargo": "Diretor de Departamento",
+   "simbolo": "A1",
+   "lotacao": "Departamento de Administração de Pessoal",
+   "ato": "Ato E/MD 4578/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GISELE DA CUNHA FARIAS",
+   "cargo": "Assistente I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "ato": "Ato E/MD 4579/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RAFAEL DE OLIVEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral da TV Alerj",
+   "ato": "Ato E/MD 4580/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JAQUELINE SANTOS DA ROCHA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral da TV Alerj",
+   "vaga_de": "Rafael de Oliveira",
+   "ato": "Ato E/MD 4581/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "DANIELLE LACERDA DOS SANTOS COSTA",
+   "cargo": "Chefe de Gabinete do Diretor-Geral",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "ato": "Ato E/MD 4582/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ALMIR AZEVEDO LOPES",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral do Fórum Permanente",
+   "ato": "Ato E/MD 4583/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RENATO RODRIGUES DO NASCIMENTO JUNIOR",
+   "cargo": "Assistente I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Subdiretoria-Geral de Engenharia e Arquitetura",
+   "ato": "Ato E/MD 4584/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DANIELLE LACERDA DOS SANTOS COSTA",
+   "cargo": "Assessor",
+   "simbolo": "A1",
+   "lotacao": "Subdiretoria-Geral de Controle Interno",
+   "vaga_de": "Maria Aparecida Gomes Pereira Fontes",
+   "ato": "Ato E/MD 4585/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "NILCE VELLOSO DOS SANTOS",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral do Fórum Permanente",
+   "vaga_de": "Almir Azevedo Lopes",
+   "ato": "Ato E/MD 4586/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "SAULO DE OLIVEIRA MONTES",
+   "cargo": "Assistente I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Subdiretoria-Geral de Engenharia e Arquitetura",
+   "vaga_de": "Renato Rodrigues do Nascimento Junior",
+   "ato": "Ato E/MD 4587/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "EVANDRO LOUBACK RODRIGUES CORREIA",
+   "cargo": "Auxiliar I (função gratificada)",
+   "simbolo": "CAI-16",
+   "lotacao": "Secretaria-Geral da Mesa Diretora",
+   "vaga_de": "Suzette Angela Campos de Farias Kifer Moreira Ribeiro",
+   "ato": "Ato E/GS 305/2026"
+  }
+ ]
+}
