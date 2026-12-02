@@ -5,17 +5,17 @@
   "Sessão Extraordinária · 18h35"
  ],
  "atualizadaSite": "27/11/2026 às 14h47",
- "lidoEm": "2026-11-27T21:43:19+00:00",
- "hash": "5e16b68fdcfc54b9",
+ "lidoEm": "2026-12-02T08:14:53+00:00",
+ "hash": "e585d175db1a4f2f",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/pauta/?op=D&data=2026;12;2",
  "itens": [
   {
    "ordem": "1º",
    "sessao": "Sessão Ordinária · 15h",
    "tipo": "Projeto de Lei",
-   "ref": "PL 4411/2024",
-   "autor": "Poder Executivo (Mensagem 19/2024)",
-   "ementa": "Altera a Lei nº 8.445, de 3 de julho de 2019, e dá outras providências (a pauta não detalha o conteúdo).",
+   "ref": "PL 4411/2024 (Mensagem 19/2024)",
+   "autor": "Poder Executivo",
+   "ementa": "Altera a Lei nº 8.445/2019 e dá outras providências.",
    "fase": "discussão única · regime de urgência",
    "pareceres": "CCJ: constitucionalidade, com emendas, concluindo por substitutivo; Economia: favorável; Tributação: favorável, com o substitutivo da CCJ; Orçamento: favorável",
    "pendente_de": [
@@ -25,7 +25,7 @@
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
    "executivo": true,
-   "nota": "Projeto do Executivo em urgência, com parecer da Comissão de Economia pendente sobre as emendas de plenário. Verificar o conteúdo do substitutivo da CCJ e orientar o voto da bancada.",
+   "nota": "Projeto do Executivo em urgência, com pareceres pendentes às emendas de plenário, entre eles o da Comissão de Economia. Verificar o conteúdo do substitutivo e definir a orientação de voto da bancada.",
    "categorias": [
     "executivo",
     "comissoes"
@@ -41,9 +41,8 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8535/2026",
    "autor": "Deputado Douglas Ruas",
-   "ementa": "Destina R$ 250 milhões de saldos financeiros dos duodécimos repassados à Alerj aos 92 municípios fluminenses, para ações e serviços públicos de saúde.",
+   "ementa": "Destina R$ 250 milhões de saldos financeiros dos duodécimos da Alerj aos 92 municípios fluminenses para ações e serviços públicos de saúde.",
    "fase": "discussão única · regime de urgência",
-   "pareceres": "nenhum parecer registrado",
    "pendente_de": [
     "Constituição e Justiça",
     "Saúde",
@@ -59,8 +58,8 @@
    "sessao": "Sessão Ordinária · 15h",
    "tipo": "Projeto de Lei",
    "ref": "PL 19-A/2023",
-   "autor": "Deputados Alan Lopes e Claudio Caiado",
-   "ementa": "Altera a Lei nº 4.359/2004, que trata da matrícula em escolas estaduais de filhos de policiais e bombeiros militares, policiais civis e agentes penitenciários mortos em serviço.",
+   "autor": "Deputado Alan Lopes",
+   "ementa": "Altera a Lei nº 4.359/2004, sobre a matrícula em escolas estaduais de filhos de policiais e bombeiros militares, policiais civis e agentes penitenciários mortos em serviço.",
    "fase": "2ª discussão · redação do vencido, assim emendada · tramitação ordinária",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNDAxMjlkN2E1NWEyMGZlNDAzMjU4ZWJhMDA1ZDVlZjc/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwMDE5&"
@@ -82,9 +81,9 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 448/2023",
    "autor": "Deputado Sérgio Fernandes",
-   "ementa": "Dispõe sobre a priorização de transferência de alunos da rede estadual de ensino quando houver incapacidade temporária ou definitiva das unidades escolares.",
+   "ementa": "Dispõe sobre a priorização da transferência de alunos da rede estadual de ensino quando a unidade escolar estiver temporária ou definitivamente incapacitada.",
    "fase": "em votação · 1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: inconstitucionalidade, concluindo por transformação em indicação legislativa; Educação, Defesa Civil e Orçamento: transformação em indicação legislativa. Novos pareceres às emendas de plenário (CCJ, Educação, Defesa Civil e Orçamento): favoráveis às emendas 01, 02 e 03 e contrários às emendas 04, 05 e 06",
+   "pareceres": "CCJ, Educação, Defesa Civil e Orçamento: pela transformação em indicação legislativa (CCJ: inconstitucionalidade). Novos pareceres às emendas de plenário, nas quatro comissões: favorável às emendas 01, 02 e 03 e contrário às 04, 05 e 06",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZDJiZDY2NDlhNTgwMjI5ZDAzMjU4OTczMDA2OTM0NDk/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNDQ4&"
   },
@@ -96,7 +95,7 @@
    "autor": "Deputado Luiz Claudio Ribeiro",
    "ementa": "Altera a Lei nº 5.547/2009 para obrigar os serviços de atendimento ao cliente com prefixo 0300 a informar o tempo estimado de espera no Estado do Rio de Janeiro.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: juridicidade; Defesa do Consumidor: favorável; Economia: favorável; Orçamento: favorável",
+   "pareceres": "CCJ: juridicidade; Defesa do Consumidor, Economia e Orçamento: favoráveis",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNWZjMDcyNjk1NGNjMmU3NTAzMjU4OTc5MDA1YzM2MWY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNDk0&"
   },
@@ -112,7 +111,7 @@
    "temas": [
     "mulheres"
    ],
-   "nota": "Trata de maternidade e do reconhecimento das mães solo, tema do gabinete. Avaliar apoio à aprovação e orientar voto favorável da bancada.",
+   "nota": "Trata de maternidade e de mães solo, tema de interesse do gabinete. Avaliar apoio da bancada à votação.",
    "categorias": [
     "pautas"
    ],
@@ -189,15 +188,14 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8553/2026",
    "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
-   "ementa": "Exige a antecipação parcial do ICMS na entrada no território fluminense de mercadorias de outros estados, com penalidades por desvio de fiscalização, rito sumário de perdimento de bens, salvaguardas ao pequeno produtor e tratamento diferenciado ao Simples Nacional, conforme o Tema 456 e a ADC 49 do STF.",
+   "ementa": "Exige a antecipação parcial do ICMS na entrada de mercadorias de outras unidades da federação, com penalidades para desvio de fiscalização, rito sumário de perdimento de bens, salvaguardas ao pequeno produtor e tratamento diferenciado ao Simples Nacional, conforme o Tema 456 e a ADC 49 do STF.",
    "fase": "discussão única · regime de urgência",
-   "pareceres": "nenhum parecer registrado",
    "pendente_de": [
     "Constituição e Justiça",
     "Economia, Indústria e Comércio",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
    ],
-   "nota": "Projeto de tema tributário em urgência, sem pareceres de CCJ, Economia e Tributação. Acompanhar a votação e avaliar o impacto sobre pequenos produtores e o Simples Nacional para orientar a bancada.",
+   "nota": "Está pendente o parecer da Comissão de Economia, em regime de urgência. Analisar o impacto sobre pequenos produtores e o Simples Nacional e preparar posicionamento em plenário.",
    "categorias": [
     "comissoes"
    ],
@@ -214,11 +212,11 @@
    "autor": "Deputado Carlos Minc",
    "ementa": "Cria o Programa Estadual de Incentivo à Pesquisa da Ancestralidade Africana e Indígena.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: constitucionalidade; Combate às Discriminações e Preconceitos: favorável, com emenda; Saúde: favorável, com a emenda da comissão anterior; Cultura: favorável; Ciência e Tecnologia: favorável; Orçamento: favorável",
+   "pareceres": "CCJ: constitucionalidade; Combate às Discriminações: favorável, com emenda; Saúde: favorável, com a emenda; Cultura, Ciência e Tecnologia e Orçamento: favoráveis",
    "temas": [
     "ct"
    ],
-   "nota": "Cria programa de incentivo à pesquisa, tema de ciência do gabinete, e já tem parecer favorável das comissões de Cultura e de Ciência e Tecnologia. Recomenda-se apoiar e orientar voto favorável.",
+   "nota": "Cria programa de incentivo à pesquisa, com pareceres favoráveis de Cultura e de Ciência e Tecnologia. Acompanhar a votação e considerar apoio.",
    "categorias": [
     "pautas"
    ],
@@ -230,13 +228,13 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 61/2023",
    "autor": "Deputada Martha Rocha",
-   "ementa": "Cria campos nos registros de ocorrência da Polícia Civil sobre os tipos de transporte em que ocorreram crimes de violência contra a mulher no Estado do Rio de Janeiro.",
+   "ementa": "Cria campos nos registros de ocorrência da Polícia Civil para indicar o tipo de transporte em que ocorreram crimes de violência contra a mulher no Estado do Rio de Janeiro.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: constitucionalidade, com emendas, concluindo por substitutivo, com voto em separado pela constitucionalidade do Dep. Guilherme Delaroli (relator original); Defesa dos Direitos da Mulher: favorável; Transportes: favorável; Segurança Pública: favorável, com as emendas da CCJ; Orçamento: favorável, com as emendas da CCJ",
+   "pareceres": "CCJ: constitucionalidade, com emendas, concluindo por substitutivo, com voto em separado pela constitucionalidade; Direitos da Mulher e Transportes: favoráveis; Segurança Pública e Orçamento: favoráveis, com as emendas da CCJ",
    "temas": [
     "mulheres"
    ],
-   "nota": "Trata de violência contra a mulher e de qualificação dos dados sobre esses crimes. Recomenda-se apoiar e orientar voto favorável da bancada.",
+   "nota": "Qualifica os dados sobre violência contra a mulher no transporte, pauta do gabinete. Orientar voto favorável da bancada.",
    "categorias": [
     "pautas"
    ],
@@ -248,9 +246,9 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 1470/2023",
    "autor": "Deputado Yuri Moura",
-   "ementa": "Dispõe sobre o Programa de Publicidade e Propaganda dos Polos de Moda e Gastronômicos do Município de Petrópolis.",
+   "ementa": "Institui o Programa de Publicidade e Propaganda dos Polos de Moda e Gastronômicos do Município de Petrópolis.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: constitucionalidade, com emendas; Economia: favorável, com as emendas da CCJ; Assuntos Municipais: favorável, com as emendas da CCJ; Orçamento: favorável, com as emendas da CCJ",
+   "pareceres": "CCJ: constitucionalidade, com emendas; Economia, Assuntos Municipais e Orçamento: favoráveis, com as emendas da CCJ",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNGI2Njg0NTIwNjcyNzRkOTAzMjU4OWRjMDA2OWVkZjE/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAxNDcw&"
   },
@@ -259,10 +257,10 @@
    "sessao": "Sessão Extraordinária · 18h35",
    "tipo": "Projeto de Lei",
    "ref": "PL 3226/2024",
-   "autor": "Deputados India Armelau e Felipinho Ravis",
-   "ementa": "Altera a Lei nº 3.499/2000 (programa \"Um Lar para Mim\") para instituir auxílio-adoção ao servidor público estadual que acolher criança ou adolescente órfão ou abandonado.",
+   "autor": "Deputados Índia Armelau e Felipinho Ravis",
+   "ementa": "Altera a Lei nº 3.499/2000, que cria o programa \"Um Lar para Mim\", instituindo o auxílio-adoção ao servidor público estadual que acolher criança ou adolescente órfão ou abandonado.",
    "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme o § 3º do art. 47 do Regimento Interno",
-   "pareceres": "CCJ: constitucionalidade; Criança, Adolescente e Idoso: favorável; Pessoa com Deficiência: favorável; Saúde: favorável; Orçamento: favorável",
+   "pareceres": "CCJ: constitucionalidade; Criança, Adolescente e Idoso, Pessoa com Deficiência, Saúde e Orçamento: favoráveis",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYWU5OGE2YjBiNDkzMTAwODAzMjU4YWU1MDA2YWNlNzA/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzAzMjI2&"
   },
@@ -290,16 +288,15 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 4293/2024",
    "autor": "Deputada Índia Armelau",
-   "ementa": "Dispõe sobre o direito dos estudantes de formar grupos sociais, de estudos ou de interesse para praticar atividades afins nos intervalos escolares e no contraturno.",
+   "ementa": "Dispõe sobre o direito dos estudantes de formar grupos sociais, de estudos ou de interesse para atividades afins nos intervalos escolares e no contraturno.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "nenhum parecer registrado",
    "pendente_de": [
     "Constituição e Justiça",
     "Educação",
     "Ciência e Tecnologia",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Está pendente de parecer da Comissão de Ciência e Tecnologia, além de CCJ, Educação e Orçamento. Verificar se há pedido de parecer em plenário e se o tema exige posição do gabinete.",
+   "nota": "Está pendente o parecer da Comissão de Ciência e Tecnologia. Verificar se o gabinete terá posição sobre o projeto.",
    "categorias": [
     "comissoes"
    ],
