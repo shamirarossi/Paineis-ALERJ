@@ -3,9 +3,9 @@
  "sessoes": [
   "Sessão Ordinária · 10h30"
  ],
- "atualizadaSite": "27/11/2026 às 14h30",
- "lidoEm": "2026-11-27T21:43:40+00:00",
- "hash": "84c567e52497e2d4",
+ "atualizadaSite": "02/12/2026 às 18h35",
+ "lidoEm": "2026-12-03T11:14:56+00:00",
+ "hash": "c45c4af0810ba905",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/pauta/?op=D&data=2026;12;3",
  "itens": [
   {
@@ -14,14 +14,14 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8550/2026",
    "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
-   "ementa": "Altera a Lei nº 2.657/1996, apenas quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária.",
+   "ementa": "Altera a Lei nº 2.657/1996, exclusivamente quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária.",
    "fase": "discussão única · regime de urgência",
    "pendente_de": [
     "Constituição e Justiça",
     "Economia, Indústria e Comércio",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
    ],
-   "nota": "Está em urgência e ainda sem parecer da Comissão de Economia, Indústria e Comércio, o que pode exigir parecer em plenário. Verificar o impacto das penalidades do ICMS sobre empresas e empregos e definir a orientação de voto.",
+   "nota": "Está em urgência e aguarda parecer da Comissão de Economia, Indústria e Comércio. Vale a equipe acompanhar o texto e preparar o posicionamento da bancada sobre as penalidades do ICMS.",
    "categorias": [
     "comissoes"
    ],
@@ -36,14 +36,14 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8551/2026",
    "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
-   "ementa": "Altera a Lei nº 2.657/1996 para reintegrar e incluir mercadorias no regime de substituição tributária do ICMS (ICMS-ST), define critérios para a base de cálculo, preserva benefícios fiscais e regimes especiais vigentes e institui regras de transição.",
+   "ementa": "Altera a Lei nº 2.657/1996 para reintegrar e incluir mercadorias no regime de substituição tributária do ICMS (ICMS-ST), define os critérios de fixação da base de cálculo, preserva benefícios fiscais e regimes especiais vigentes e institui regras de transição.",
    "fase": "discussão única · regime de urgência",
    "pendente_de": [
     "Constituição e Justiça",
     "Economia, Indústria e Comércio",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
    ],
-   "nota": "Está em urgência e ainda sem parecer da Comissão de Economia, Indústria e Comércio, o que pode exigir parecer em plenário. Analisar o efeito da inclusão de mercadorias no ICMS-ST e orientar o voto da bancada.",
+   "nota": "Está em urgência e aguarda parecer da Comissão de Economia, Indústria e Comércio. Convém analisar o impacto das mudanças no ICMS-ST e das regras de transição antes de orientar o voto.",
    "categorias": [
     "comissoes"
    ],
@@ -59,7 +59,7 @@
    "ref": "PL 2415-A/2023",
    "autor": "Deputado Renato Miranda",
    "ementa": "Institui a Política de Prevenção do Câncer de Cabeça e Pescoço no âmbito do Estado do Rio de Janeiro.",
-   "fase": "2ª discussão · redação do vencido · tramitação ordinária",
+   "fase": "2ª discussão (redação do vencido) · tramitação ordinária",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNDE4MmFhZDVjZDMxNjdlOTAzMjU4ZWI5MDA2Zjc2ZjY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAyNDE1&"
   },
@@ -81,9 +81,9 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 6423/2025",
    "autor": "Deputado Fred Pacheco",
-   "ementa": "Altera a Lei nº 5.645/2010 para incluir no calendário oficial do Estado o Dia Estadual de Conscientização da Síndrome de Pitt Hopkins.",
+   "ementa": "Altera a Lei nº 5.645/2010 para incluir no calendário oficial do estado o Dia Estadual de Conscientização da Síndrome de Pitt Hopkins.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: juridicidade; Saúde: favorável",
+   "pareceres": "CCJ: pela juridicidade; Saúde: favorável",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZDU3NjQxZjA5NTIyYTZhNDAzMjU4ZDE1MDA1ZjgxNGQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2NDIz&"
   },
@@ -94,7 +94,7 @@
    "ref": "PR 2815/2026",
    "autor": "Deputado Rosenverg Reis",
    "ementa": "Concede o Diploma Russell Philip Shedd ao Pastor Israel dos Santos Couto.",
-   "fase": "discussão única",
+   "fase": "discussão única · tramitação ordinária",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
    "categorias": [],
@@ -107,7 +107,7 @@
    "ref": "PR 2816/2026",
    "autor": "Deputado Alan Lopes",
    "ementa": "Concede o Diploma Russel Philip Shedd ao Sr. Igor André França da Costa.",
-   "fase": "discussão única",
+   "fase": "discussão única · tramitação ordinária",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
    "categorias": [],
@@ -120,7 +120,7 @@
    "ref": "PR 2821/2026",
    "autor": "Deputado Bruno Dauaire",
    "ementa": "Concede a Medalha Tiradentes e o respectivo diploma à assistente social e pedagoga Fátima Castro, pelos relevantes serviços prestados ao Estado do Rio de Janeiro.",
-   "fase": "discussão única",
+   "fase": "discussão única · tramitação ordinária",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
    "categorias": [],
@@ -133,7 +133,7 @@
    "ref": "PR 2826/2026",
    "autor": "Deputado Vinicius Cozzolino",
    "ementa": "Concede a Medalha Tiradentes e o respectivo diploma ao Pastor Erodião Francisco das Chagas.",
-   "fase": "discussão única",
+   "fase": "discussão única · tramitação ordinária",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
    "categorias": [],
@@ -146,7 +146,7 @@
    "ref": "PR 2841/2026",
    "autor": "Deputada Lucinha",
    "ementa": "Concede a Medalha Tiradentes ao Sargento da Polícia Militar Silvio de Sousa Correa.",
-   "fase": "discussão única",
+   "fase": "discussão única · tramitação ordinária (incluído na Ordem do Dia conforme § 3º do art. 47 do Regimento Interno)",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
    "categorias": [],
@@ -158,14 +158,29 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 5463/2022",
    "autor": "Deputada Tia Ju",
-   "ementa": "Altera a Lei nº 5.645/2010 para incluir no calendário oficial do Estado o Dia Estadual de Lembrança do Tráfico de Escravos e sua Abolição, comemorado anualmente em 23 de agosto.",
-   "fase": "em votação · 1ª discussão · incluído na Ordem do Dia conforme o § 3º do art. 47 do Regimento Interno",
-   "pareceres": "CCJ: juridicidade, com emendas; Combate às Discriminações e Preconceitos de Raça, Cor, Etnia, Religião e Procedência Nacional: favorável; novo parecer da CCJ às emendas de plenário: favorável",
+   "ementa": "Altera a Lei nº 5.645/2010 para incluir no calendário oficial do estado o Dia Estadual de Lembrança do Tráfico de Escravos e sua Abolição, comemorado em 23 de agosto.",
+   "fase": "em votação, 1ª discussão · tramitação ordinária (incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno)",
+   "pareceres": "CCJ: pela juridicidade, com emendas; Combate às Discriminações e Preconceitos de Raça, Cor, Etnia, Religião e Procedência Nacional: favorável; novo parecer da CCJ às emendas de plenário: favorável",
    "pendente_de": [
     "Combate às Discriminações e Preconceitos de Raça, Cor, Etnia, Religião e Procedência Nacional (às emendas de plenário)"
    ],
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=144&URL=L3NjcHJvMTkyMy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMjc1MzRmYTQ1YTlkZmFkNTAzMjU4N2YxMDA1ZDdhZWY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjIwMzA1NDYz&"
+  },
+  {
+   "ordem": "12º",
+   "sessao": "Sessão Ordinária · 10h30",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2782/2026",
+   "autor": "Deputado Samuel Malafaia",
+   "ementa": "Concede o título de Cidadão do Estado do Rio de Janeiro ao Cônsul Honorário da Finlândia no Rio de Janeiro, Sr. Sérgio Chamone.",
+   "fase": "discussão única · tramitação ordinária",
+   "pendente_de": [
+    "Normas Internas e Proposições Externas"
+   ],
+   "premio": true,
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZWE3N2E0ZjUyNzAyMTI1YTAzMjU4ZTY2MDA2OGNkYTA/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyNzgy&"
   }
  ]
 }
