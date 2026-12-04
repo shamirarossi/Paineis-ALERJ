@@ -1,0 +1,334 @@
+{
+ "data": "2026-12-08",
+ "sessoes": [
+  "Sessão Ordinária · 15h",
+  "Sessão Extraordinária · 18h35"
+ ],
+ "atualizadaSite": "04/12/2026 às 16h22",
+ "lidoEm": "2026-12-04T22:04:56+00:00",
+ "hash": "b4cd6928ab47884c",
+ "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/pauta/?op=D&data=2026;12;8",
+ "itens": [
+  {
+   "ordem": "1º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 8550/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
+   "ementa": "Altera a Lei nº 2.657/1996, exclusivamente quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária.",
+   "fase": "discussão única · regime de urgência",
+   "pareceres": "CCJ: constitucionalidade; Economia: favorável; Tributação: favorável",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Economia, Indústria e Comércio",
+    "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
+   ],
+   "nota": "Está em votação em regime de urgência, e o parecer da Comissão de Economia às emendas de plenário ainda está pendente. Acompanhar a votação e verificar o impacto das emendas.",
+   "categorias": [
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Economia"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvODRjNjlkMTZhYTU0OGM2YjAzMjU4ZWJhMDA1MjYyZDU/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTUw&"
+  },
+  {
+   "ordem": "2º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 8551/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
+   "ementa": "Altera a Lei nº 2.657/1996 para reintegrar e incluir mercadorias no regime de substituição tributária do ICMS (ICMS-ST), define critérios de base de cálculo, preserva benefícios fiscais e regimes especiais vigentes e institui regras de transição.",
+   "fase": "discussão única · regime de urgência",
+   "pareceres": "CCJ: constitucionalidade, com emendas; Economia: favorável, com as emendas da CCJ; Tributação: favorável",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Economia, Indústria e Comércio",
+    "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
+   ],
+   "nota": "Está em votação em regime de urgência, e o parecer da Comissão de Economia às emendas de plenário ainda está pendente. Acompanhar a votação e as emendas.",
+   "categorias": [
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Economia"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNzhiZGFkMTMzM2QxNTA3ZTAzMjU4ZWJhMDA0ZjlkMzc/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTUx&"
+  },
+  {
+   "ordem": "3º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 4657-A/2025",
+   "autor": "Deputados Alexandre Knoploch e Tia Ju",
+   "ementa": "Cria o Programa de Avanço do Ensino da Língua Inglesa no Estado do Rio de Janeiro.",
+   "fase": "2ª discussão · redação do vencido, assim emendada · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZTdlYWNiNmVjYzExZWRkYTAzMjU4ZWJiMDA2NDNkZmQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA0NjU3&"
+  },
+  {
+   "ordem": "4º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 494/2023",
+   "autor": "Deputado Luiz Claudio Ribeiro",
+   "ementa": "Altera a Lei 5.547/2009 para obrigar os serviços telefônicos de atendimento ao cliente com prefixo 0300 a informar o tempo estimado de espera no Estado do Rio de Janeiro.",
+   "fase": "2ª discussão · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNWZjMDcyNjk1NGNjMmU3NTAzMjU4OTc5MDA1YzM2MWY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNDk0&"
+  },
+  {
+   "ordem": "5º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 4065/2024",
+   "autor": "Deputados Danniel Librelon, Tia Ju e Carlos Macedo",
+   "ementa": "Altera o anexo da Lei nº 5.645/2010 para incluir no calendário oficial do Estado o \"Dia do Universal Socioeducativo\".",
+   "fase": "2ª discussão · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMjUwMTNiMjA5OGUwYzBjYTAzMjU4Yjg2MDA1ODJmY2Q/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0MDY1&"
+  },
+  {
+   "ordem": "6º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 8434/2026",
+   "autor": "Deputado Fred Pacheco",
+   "ementa": "Declara de utilidade pública o Instituto Fabio Ferreira Neto.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 3º do art. 47 do Regimento Interno",
+   "pareceres": "CCJ: juridicidade; Normas Internas: favorável",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMTQ2OTc3NGIzZTZhNWNjMjAzMjU4ZTk3MDA1ZDE3NTg/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NDM0&"
+  },
+  {
+   "ordem": "7º",
+   "sessao": "Sessão Ordinária · 15h",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 1059/2023",
+   "autor": "Deputados Felipinho Ravis e Giselle Monteiro",
+   "ementa": "Dispõe sobre a gratuidade de ingressos esportivos para pessoa com Transtorno do Espectro Autista (TEA), na forma que menciona.",
+   "fase": "votação em 1ª discussão · tramitação ordinária",
+   "pareceres": "CCJ: constitucionalidade, com emendas, concluindo por substitutivo; Pessoa com Deficiência, Saúde, Esporte e Lazer e Cultura: favorável ao substitutivo da CCJ; Economia: favorável; Orçamento: favorável",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Pessoa com Deficiência",
+    "Saúde",
+    "Esporte e Lazer",
+    "Cultura",
+    "Economia, Indústria e Comércio",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "nota": "Faltam os pareceres às emendas de plenário, incluindo os das Comissões de Cultura e de Economia. Acompanhar a votação e verificar se o substitutivo preserva a gratuidade.",
+   "categorias": [
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Cultura",
+    "Economia"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYzQ2NTk3NWFjMmEzNjc4MzAzMjU4OWFkMDA2MTMwMTg/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAxMDU5&"
+  },
+  {
+   "ordem": "1º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 54-A/2023",
+   "autor": "Deputados Rodrigo Amorim, Douglas Ruas, Bruno Dauaire, Giovani Ratinho, Felipinho Ravis, Val Ceasa, Júlio Rocha, Luiz Paulo, Munir Neto, Renato Miranda, Sarah Poncio, Brazão e Tia Ju",
+   "ementa": "Dispõe sobre a Lei Geral do Concurso Público no âmbito do Estado do Rio de Janeiro.",
+   "fase": "2ª discussão · redação do vencido, assim emendada · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYjU0ZDYwZDEyN2FkZGM0YzAzMjU4ZWMyMDA2OTBjZDQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwMDU0&"
+  },
+  {
+   "ordem": "2º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 3226/2024",
+   "autor": "Deputados India Armelau e Felipinho Ravis",
+   "ementa": "Altera a Lei nº 3.499/2000, que cria o programa \"Um Lar para Mim\", e institui o auxílio-adoção para o servidor público estadual que acolher criança ou adolescente órfão ou abandonado.",
+   "fase": "2ª discussão · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYWU5OGE2YjBiNDkzMTAwODAzMjU4YWU1MDA2YWNlNzA/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzAzMjI2&"
+  },
+  {
+   "ordem": "3º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2791/2026",
+   "autor": "Deputado Rosenverg Reis",
+   "ementa": "Concede a Medalha Tiradentes e o respectivo diploma ao policial civil Luiz Eduardo Nunes de Oliveira.",
+   "fase": "discussão única",
+   "pareceres": "Normas Internas: favorável",
+   "premio": true,
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYTNmZTZiNDk3YjFhMTgxYzAzMjU4ZTdhMDA1MTBjYTY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyNzkx&"
+  },
+  {
+   "ordem": "4º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2822/2026",
+   "autor": "Deputado Carlos Minc",
+   "ementa": "Concede o Prêmio Baobá à Coalizão Negra por Direitos.",
+   "fase": "discussão única",
+   "pareceres": "Normas Internas: favorável",
+   "premio": true,
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMDQ5MGI1YjYyMzRiNGFhMTAzMjU4ZTk2MDA1ZmY3YTM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODIy&"
+  },
+  {
+   "ordem": "5º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2830/2026",
+   "autor": "Deputada Martha Rocha",
+   "ementa": "Concede o Diploma José Alencar a Wilians Bittencourt Valente.",
+   "fase": "discussão única",
+   "pareceres": "Normas Internas: favorável",
+   "premio": true,
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNzNiNmRlZWQyYTAwYTgyNTAzMjU4ZTljMDA2MWVkNDg/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODMw&"
+  },
+  {
+   "ordem": "6º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Resolução",
+   "ref": "PR 2839/2026",
+   "autor": "Deputada Lucinha",
+   "ementa": "Concede a Medalha Tiradentes ao 3º sargento da Polícia Militar Michael Jefferson Moraes Paiva.",
+   "fase": "discussão única",
+   "pareceres": "Normas Internas: favorável",
+   "premio": true,
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMTE4YzEyMzhjZDk0N2U5YjAzMjU4ZTlkMDA1YjllNzE/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODM5&"
+  },
+  {
+   "ordem": "7º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 4361/2024",
+   "autor": "Deputados Luiz Paulo, Claudio Caiado, India Armelau, Carla Machado, Marcelo Dino, Munir Neto, Lilian Behring, Elika Takimoto, Samuel Malafaia, Jari Oliveira, Dionisio Lins, Yuri Moura, Douglas Gomes e Sarah Poncio",
+   "ementa": "Altera o inciso V do art. 5º da Lei nº 2.877/1997, que dispõe sobre o IPVA.",
+   "fase": "votação em 1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 3º do art. 47 do Regimento Interno",
+   "pareceres": "CCJ: legalidade, com emendas, concluindo por substitutivo; Transportes: favorável ao substitutivo; Pessoa com Deficiência, Tributação e Orçamento: favorável; novos pareceres às emendas de plenário: CCJ contrária às emendas 1 e 2, favorável às 3 e 4, emendas 5, 6 e 7 prejudicadas, concluindo por substitutivo; Transportes: favorável ao substitutivo da CCJ",
+   "pendente_de": [
+    "Pessoa com Deficiência",
+    "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNTA4Zjg4ZWNjOWZjZmYwMjAzMjU4YmM1MDA1NTQxMmY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0MzYx&"
+  },
+  {
+   "ordem": "8º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 500/2023",
+   "autor": "Deputado Renato Machado",
+   "ementa": "Dispõe sobre a destinação do material fresado proveniente de rodovias sob gestão direta ou indireta do Estado do Rio de Janeiro.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
+   "pareceres": "CCJ: constitucionalidade, com emendas",
+   "pendente_de": [
+    "Defesa do Meio Ambiente",
+    "Assuntos Municipais e de Desenvolvimento Regional",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZTllNjI3MzkzMWVjMGVmZjAzMjU4OTc5MDA0NDI0NDY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNTAw&"
+  },
+  {
+   "ordem": "9º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 4256/2024",
+   "autor": "Deputada Célia Jordão",
+   "ementa": "Cria a Política Estadual de Incentivo à Descarbonização da Frota Marítima e Portos do Estado do Rio de Janeiro, no âmbito da economia do mar.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Defesa do Meio Ambiente",
+    "Saneamento Ambiental",
+    "Educação",
+    "Ciência e Tecnologia",
+    "Economia, Indústria e Comércio",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "nota": "Faltam os pareceres das Comissões de Ciência e Tecnologia e de Economia. Acompanhar e verificar se haverá pedido de parecer em plenário.",
+   "categorias": [
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Economia",
+    "Ciência e Tecnologia"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMDg4YjIxNTk3YTk2OGFhZjAzMjU4YmIyMDA0NmJmMDI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0MjU2&"
+  },
+  {
+   "ordem": "10º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 5962/2025",
+   "autor": "Deputado Dionísio Lins",
+   "ementa": "Dispõe sobre a suspensão do direito de dirigir de motoristas que usarem veículos para abandonar ou praticar maus-tratos contra animais no Estado do Rio de Janeiro.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Defesa e Proteção dos Animais",
+    "Segurança Pública e Assuntos de Polícia",
+    "Transportes",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZmJmM2M0ODYwODY1Yzc2YzAzMjU4Y2U0MDA0OTgyMjU/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA1OTYy&"
+  },
+  {
+   "ordem": "11º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 6804/2025",
+   "autor": "Deputada Sarah Poncio",
+   "ementa": "Cria a Carteira de Identificação do Paciente Oncológico no âmbito do Estado do Rio de Janeiro.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
+   "pareceres": "CCJ: constitucionalidade, com emendas; Saúde: favorável, com emenda e com as emendas da CCJ",
+   "pendente_de": [
+    "Constituição e Justiça (à emenda da Comissão de Saúde)",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvOTIxZDJkYzM2OGRlY2U5ZjAzMjU4ZDRlMDA2YjgyNDI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2ODA0&"
+  },
+  {
+   "ordem": "12º",
+   "sessao": "Sessão Extraordinária · 18h35",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 8080/2026",
+   "autor": "Deputados Vitor Junior e Carla Machado",
+   "ementa": "Institui o Estatuto Estadual de Apoio e Proteção das Mães, Famílias Atípicas e Pessoas Neurodivergentes no Estado do Rio de Janeiro, na forma que menciona.",
+   "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Defesa dos Direitos da Mulher",
+    "Pessoa com Deficiência",
+    "Saúde",
+    "Educação",
+    "Defesa dos Direitos Humanos e Cidadania",
+    "Combate às Discriminações e Preconceitos de Raça, Cor, Etnia, Religião e Procedência Nacional",
+    "Segurança Alimentar",
+    "Trabalho, Legislação Social e Seguridade Social",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Trata de mães atípicas e cuidadoras, tema do gabinete, e o parecer da Comissão de Trabalho, presidida pela deputada, está pendente. Preparar o parecer da comissão e avaliar o apoio da bancada.",
+   "categorias": [
+    "pautas",
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Trabalho"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMTUyM2I1OTFlNzcyZGM5NDAzMjU4ZTRiMDA0YWIxMTI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4MDgw&"
+  }
+ ]
+}

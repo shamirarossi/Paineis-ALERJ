@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T11:13:07+00:00",
+ "atualizado": "2026-12-04T22:06:15+00:00",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/",
  "pautas": [
   {
@@ -134,6 +134,54 @@
     "executivo": 0,
     "pautas": 0,
     "comissoes": 2,
+    "premio": 0,
+    "gabinete": 0
+   }
+  },
+  {
+   "data": "2026-12-08",
+   "sessoes": [
+    "Sessão Ordinária · 15h",
+    "Sessão Extraordinária · 18h35"
+   ],
+   "atualizadaSite": "04/12/2026 às 16h22",
+   "contagem": {
+    "total": 19,
+    "executivo": 0,
+    "pautas": 1,
+    "comissoes": 5,
+    "premio": 0,
+    "gabinete": 0
+   }
+  },
+  {
+   "data": "2026-12-09",
+   "sessoes": [
+    "Sessão Ordinária · 15h",
+    "Sessão Extraordinária · 18h35"
+   ],
+   "atualizadaSite": "04/12/2026 às 16h57",
+   "contagem": {
+    "total": 21,
+    "executivo": 0,
+    "pautas": 2,
+    "comissoes": 4,
+    "premio": 0,
+    "gabinete": 1
+   }
+  },
+  {
+   "data": "2026-12-10",
+   "sessoes": [
+    "Sessão Ordinária · 10h30",
+    "Sessão Extraordinária · 14h05"
+   ],
+   "atualizadaSite": "04/12/2026 às 17h26",
+   "contagem": {
+    "total": 20,
+    "executivo": 0,
+    "pautas": 4,
+    "comissoes": 6,
     "premio": 0,
     "gabinete": 0
    }
