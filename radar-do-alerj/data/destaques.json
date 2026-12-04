@@ -1,6 +1,104 @@
 {
- "atualizado": "2026-12-03T11:14:23+00:00",
+ "atualizado": "2026-12-04T11:12:00+00:00",
  "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto apresentado",
+   "ref": "PL 8595/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Altera a Lei 5.796/2010 para tratar do BRAT (Boletim de Registro de Acidente de Trânsito) em meio eletrônico, apenas para acidentes sem vítimas. Garante o atendimento presencial e dá ao BRAT eletrônico a mesma validade do presencial.",
+   "situacao": "A imprimir; CCJ, Segurança Pública e Orçamento",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Serviço público digital com garantia de atendimento presencial, citando inclusão digital na justificativa. É tema só de passagem na área de tecnologia.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Medalha Tiradentes",
+   "ref": "Resolução 2592/2026 (PR 2821/2026)",
+   "autor": "Dep. Bruno Dauaire (relator: Dep. Poubel)",
+   "ementa": "Concede a Medalha Tiradentes à assistente social Fátima Castro, fundadora da Associação Irmãos da Solidariedade. A homenagem reconhece o acolhimento de pessoas que vivem com HIV/Aids e o combate ao preconceito e à exclusão social.",
+   "situacao": "Promulgada",
+   "temas": [
+    "lgbt"
+   ],
+   "nota": "O texto não menciona a população LGBTQIA+, mas HIV/Aids e combate ao preconceito dialogam com a pauta de saúde e direitos. Pode valer registrar a homenagem.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Prejudicabilidade",
+   "ref": "PL 3819/2021",
+   "autor": "Dep. Martha Rocha (relator: Dep. Marcelo Dino)",
+   "ementa": "A CCJ declarou o PL prejudicado por causa da Lei Federal 11.340/2006 (Maria da Penha) e da Lei estadual 7.538/2017. O texto publicado não descreve o objeto do projeto. Despacho do Presidente: deferido.",
+   "situacao": "Prejudicado; deferido em 03/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "A menção à Lei Maria da Penha indica projeto ligado à proteção de mulheres que perdeu o objeto por já haver norma. Vale conferir o conteúdo do PL, caso haja interesse em retomá-lo em outra forma.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Pronunciamento em Plenário",
+   "ref": "Sala Lilás / Comissão de Defesa dos Direitos da Mulher",
+   "autor": "Dep. Renata Souza (presidenta da Comissão)",
+   "ementa": "Anunciou o relatório de atividades da Comissão da Mulher e da Sala Lilás, que já atendeu mais de 800 mulheres vítimas de violência. Informou um projeto de resolução para tornar a Sala Lilás estrutura permanente da Casa e pediu votação ainda nesta gestão.",
+   "situacao": "Anúncio; projeto de resolução a ser apresentado",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Pauta central de enfrentamento à violência contra a mulher. Pode ser oportuno acompanhar o projeto de resolução e avaliar apoio ou coautoria.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5606/2025",
+   "autor": "Dep. Sarah Poncio (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Dispõe sobre o sepultamento digno de nascituros e natimortos. Parecer favorável, com o substitutivo da CCJ, aprovado na 3ª Reunião Extraordinária de 26/11/2026.",
+   "situacao": "Aprovado na comissão",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Toca a maternidade e o luto gestacional, mas o uso de \"nascituros\" pode trazer enquadramento antiabortivo. Convém ler o substitutivo da CCJ antes de se posicionar.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 2741/2023",
+   "autor": "Dep. Índia Armelau (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Altera a Lei 6.878/2014, sobre a reserva de 5% das mesas e cadeiras para idosos, pessoas com deficiência e gestantes em praças de alimentação e restaurantes. Parecer favorável, com as emendas da CCJ.",
+   "situacao": "Aprovado em 26/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Beneficia mulheres gestantes, tema de passagem na pauta de maternidade.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Projeto da pauta",
+   "ref": "PL 5952/2025",
+   "autor": "Dep. Carlos Minc (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Assegura o direito à atribuição de nome próprio nas declarações e certidões de natimorto, nos termos da Lei Federal 15.139/2025.",
+   "situacao": "Pauta da reunião de 08/12/2026, às 14h",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Diz respeito ao reconhecimento do luto de mães e famílias em perda gestacional, ligado à saúde da mulher e à maternidade. Pode ser acompanhado na votação de 08/12.",
+   "edicaoId": "2026-12-04",
+   "data": "2026-12-04"
+  },
   {
    "grupo": "Projetos de lei",
    "tipo": "Aprovado em 1ª discussão e emenda de redação",

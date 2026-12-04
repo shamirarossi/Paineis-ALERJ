@@ -1,0 +1,523 @@
+{
+ "data": "2026-12-04",
+ "edicao": "Ano LII · Nº 222",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMDQ%3D",
+ "linkPdf": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=0CD447C5-8F3P6-49B1-B904-0789E6CA7A0E",
+ "lidoEm": "2026-12-04T11:09:48+00:00",
+ "resumo": "Nos temas do gabinete, o dia traz pouco movimento direto. Em mulheres, a CCJ declarou prejudicado o PL 3819/2021 (Martha Rocha), por causa da Lei Maria da Penha e da Lei 7.538/2017. A Comissão de Direitos Humanos teve parecer favorável ao PL 5606/2025 (sepultamento digno de natimortos) e pautou, para 08/12, o PL 5952/2025 (nome próprio em certidão de natimorto). Em plenário, Renata Souza apresentou o balanço da Comissão da Mulher e anunciou um projeto de resolução para tornar permanente a Sala Lilás. Em LGBT e ciência e tecnologia não há matéria relevante, só a Medalha Tiradentes a Fátima Castro, que acolhe pessoas com HIV/Aids, e o PL 8595/2026 sobre BRAT eletrônico. O restante do dia foi dominado pelos PLs 8550 e 8551 (ICMS), que receberam 43 e 39 emendas e voltaram às comissões, e pela redação do vencido da Lei Geral do Concurso Público (PL 54/2023).",
+ "pessoal": "Foram publicados 30 atos de pessoal: 14 nomeações e 16 exonerações, sem designações nem dispensas. Um deles é a republicação do Ato E/MD 4520/2026.",
+ "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto apresentado",
+   "ref": "PL 8595/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Altera a Lei 5.796/2010 para tratar do BRAT (Boletim de Registro de Acidente de Trânsito) em meio eletrônico, apenas para acidentes sem vítimas. Garante o atendimento presencial e dá ao BRAT eletrônico a mesma validade do presencial.",
+   "situacao": "A imprimir; CCJ, Segurança Pública e Orçamento",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Serviço público digital com garantia de atendimento presencial, citando inclusão digital na justificativa. É tema só de passagem na área de tecnologia."
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Medalha Tiradentes",
+   "ref": "Resolução 2592/2026 (PR 2821/2026)",
+   "autor": "Dep. Bruno Dauaire (relator: Dep. Poubel)",
+   "ementa": "Concede a Medalha Tiradentes à assistente social Fátima Castro, fundadora da Associação Irmãos da Solidariedade. A homenagem reconhece o acolhimento de pessoas que vivem com HIV/Aids e o combate ao preconceito e à exclusão social.",
+   "situacao": "Promulgada",
+   "temas": [
+    "lgbt"
+   ],
+   "nota": "O texto não menciona a população LGBTQIA+, mas HIV/Aids e combate ao preconceito dialogam com a pauta de saúde e direitos. Pode valer registrar a homenagem."
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Prejudicabilidade",
+   "ref": "PL 3819/2021",
+   "autor": "Dep. Martha Rocha (relator: Dep. Marcelo Dino)",
+   "ementa": "A CCJ declarou o PL prejudicado por causa da Lei Federal 11.340/2006 (Maria da Penha) e da Lei estadual 7.538/2017. O texto publicado não descreve o objeto do projeto. Despacho do Presidente: deferido.",
+   "situacao": "Prejudicado; deferido em 03/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "A menção à Lei Maria da Penha indica projeto ligado à proteção de mulheres que perdeu o objeto por já haver norma. Vale conferir o conteúdo do PL, caso haja interesse em retomá-lo em outra forma."
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Pronunciamento em Plenário",
+   "ref": "Sala Lilás / Comissão de Defesa dos Direitos da Mulher",
+   "autor": "Dep. Renata Souza (presidenta da Comissão)",
+   "ementa": "Anunciou o relatório de atividades da Comissão da Mulher e da Sala Lilás, que já atendeu mais de 800 mulheres vítimas de violência. Informou um projeto de resolução para tornar a Sala Lilás estrutura permanente da Casa e pediu votação ainda nesta gestão.",
+   "situacao": "Anúncio; projeto de resolução a ser apresentado",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Pauta central de enfrentamento à violência contra a mulher. Pode ser oportuno acompanhar o projeto de resolução e avaliar apoio ou coautoria."
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5606/2025",
+   "autor": "Dep. Sarah Poncio (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Dispõe sobre o sepultamento digno de nascituros e natimortos. Parecer favorável, com o substitutivo da CCJ, aprovado na 3ª Reunião Extraordinária de 26/11/2026.",
+   "situacao": "Aprovado na comissão",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Toca a maternidade e o luto gestacional, mas o uso de \"nascituros\" pode trazer enquadramento antiabortivo. Convém ler o substitutivo da CCJ antes de se posicionar."
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 2741/2023",
+   "autor": "Dep. Índia Armelau (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Altera a Lei 6.878/2014, sobre a reserva de 5% das mesas e cadeiras para idosos, pessoas com deficiência e gestantes em praças de alimentação e restaurantes. Parecer favorável, com as emendas da CCJ.",
+   "situacao": "Aprovado em 26/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Beneficia mulheres gestantes, tema de passagem na pauta de maternidade."
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Projeto da pauta",
+   "ref": "PL 5952/2025",
+   "autor": "Dep. Carlos Minc (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Assegura o direito à atribuição de nome próprio nas declarações e certidões de natimorto, nos termos da Lei Federal 15.139/2025.",
+   "situacao": "Pauta da reunião de 08/12/2026, às 14h",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Diz respeito ao reconhecimento do luto de mães e famílias em perda gestacional, ligado à saúde da mulher e à maternidade. Pode ser acompanhado na votação de 08/12."
+  },
+  {
+   "grupo": "Leis e vetos",
+   "tipo": "Leis sancionadas",
+   "ref": "Leis 11.365, 11.366, 11.368, 11.369, 11.370 e 11.371/2026",
+   "autor": "Dep. Chico Machado, Elika Takimoto, Vinicius Cozzolino, Índia Armelau, Verônica Lima e Giovani Ratinho",
+   "ementa": "Ofícios do Governador em exercício restituem os autógrafos das leis sancionadas. Instituem o Dia da Distrofia Muscular de Duchenne (10/03), o Dia de Nossa Senhora de Fátima e o Dia de Conscientização sobre Experiências Adversas na Infância. Declaram patrimônio a Feira Nacional do Podrão e o Estádio Nilton Santos e dão utilidade pública ao Instituto João Gonçalves da Silva.",
+   "situacao": "Sancionadas em 16 e 18/11/2026"
+  },
+  {
+   "grupo": "Leis e vetos",
+   "tipo": "Leis sancionadas (Executivo, tributárias)",
+   "ref": "Lei 11.363/2026, Lei 11.364/2026 e LC 233/2026",
+   "autor": "Poder Executivo",
+   "ementa": "Regime especial de ICMS para querosene de aviação (Lei 11.363), tratamento do devedor contumaz (Lei 11.364) e transação de créditos tributários e não tributários com melhorias na cobrança da dívida ativa (LC 233).",
+   "situacao": "Sancionadas em 13 e 16/11/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Discussão única, urgência (emendas de Plenário)",
+   "ref": "PL 8550/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
+   "ementa": "Altera a Lei 2.657/1996 apenas quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária. Os pareceres orais foram favoráveis quanto ao mérito.",
+   "situacao": "Recebeu 43 emendas e voltou às comissões técnicas"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Discussão única, urgência (parecer da CCJ com emendas)",
+   "ref": "PL 8551/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
+   "ementa": "Reintegra e inclui mercadorias no ICMS-ST e define a base de cálculo (PMPF e MVA). A CCJ (relator Luiz Paulo) opinou pela constitucionalidade com 6 emendas. Vinhos entraram no texto contra o acordado no Colégio de Líderes, e as emendas de Plenário tentam excluí-los.",
+   "situacao": "Recebeu 39 emendas e voltou às comissões técnicas"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Redação do vencido (2ª discussão)",
+   "ref": "PL 54-A/2023",
+   "autor": "Dep. Rodrigo Amorim e outros",
+   "ementa": "Lei Geral do Concurso Público do Estado. A Comissão de Redação (presidente Carlos Macedo) apresentou 11 emendas modificativas, apenas de redação, e o texto da redação do vencido foi publicado. Inclui reserva mínima de 20% das vagas para PCD.",
+   "situacao": "Redação do vencido publicada para 2ª discussão"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 2ª discussão",
+   "ref": "PL 2415-A/2023",
+   "autor": "Dep. Renato Miranda",
+   "ementa": "Institui a política de prevenção do câncer de cabeça e pescoço no Estado.",
+   "situacao": "Aprovado; vai a Autógrafo"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em discussão",
+   "ref": "PL 6119/2022",
+   "autor": "Dep. Célia Jordão",
+   "ementa": "Declara de utilidade pública a Associação de Pais e Amigos Deficientes Visuais (APADEV).",
+   "situacao": "Aprovado; vai a Autógrafo"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão",
+   "ref": "PL 6423/2025",
+   "autor": "Dep. Fred Pacheco",
+   "ementa": "Inclui no calendário oficial o Dia Estadual de Conscientização da Síndrome de Pitt Hopkins.",
+   "situacao": "Aprovado em 1ª discussão; volta em 2ª"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão",
+   "ref": "PL 5463/2022",
+   "autor": "Dep. Tia Ju (coautores: Douglas Ruas, Rodrigo Amorim, Carlos Minc, Renata Souza, Lucinha)",
+   "ementa": "Inclui no calendário oficial o Dia Estadual de Lembrança do Tráfico de Escravos e sua Abolição, em 23 de agosto. Aprovadas as emendas da CCJ e as de Plenário; houve várias declarações de voto e novos coautores. O projeto foi republicado por incorreções.",
+   "situacao": "Vai à Redação do Vencido para 2ª discussão"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos apresentados",
+   "ref": "PLs 8596 a 8603/2026",
+   "autor": "Dep. Felipinho Ravis (8596 a 8601); Dep. Rodrigo Amorim (8602 e 8603)",
+   "ementa": "Felipinho Ravis: crianças e adolescentes com permanência escolar prejudicada por responsabilidades de cuidado familiar (8596), acompanhamento em saúde após acidentes com produtos perigosos (8597), Programa Estadual de Circuitos Culturais (8598), transparência da responsabilização por incêndios florestais (8599), relevância da Maçonaria (8600) e da Casa do Menor São Miguel Arcanjo, em Nova Iguaçu (8601). Rodrigo Amorim: patrimônio imaterial do vendedor ambulante de mate (8602) e utilidade pública do Atlético Clube Tijuca (8603).",
+   "situacao": "A imprimir; seguem às comissões"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Resoluções promulgadas",
+   "ref": "Resoluções 2588 a 2593/2026",
+   "autor": "Dep. Douglas Ruas (promulgação); autores: Rosenverg Reis, Alan Lopes, Bruno Dauaire, Vinicius Cozzolino, Lucinha e Samuel Malafaia",
+   "ementa": "Promulgam os Diplomas Russell Philip Shedd (Pastor Israel dos Santos Couto e Igor André França da Costa), as Medalhas Tiradentes (Pastor Erodião Francisco das Chagas, Sgt. PM Silvio de Sousa Corrêa e Fátima Castro) e o título de Cidadão do Estado ao Cônsul Honorário da Finlândia, Sérgio Chamone. Aprovadas na sessão de 03/12/2026.",
+   "situacao": "Promulgadas em 03/12/2026"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Projetos de resolução apresentados",
+   "ref": "PRs 2886 a 2894/2026",
+   "autor": "Dep. Carla Machado, Giselle Monteiro, Rosenverg Reis e Rodrigo Amorim",
+   "ementa": "Prêmio Anna Nery da Saúde (Dra. Arleny Valdés Arias e Dr. Nilson Nonato da Silva Júnior), Medalha Tiradentes (Pastor Elissandro Parreiras, Fernanda Vieira Rangel e os deputados Sarah Poncio, Renan Jordy e Fábio Silva) e Diploma Barbosa Lima Sobrinho (jornalistas Diane Sun e Gustavo de Almeida).",
+   "situacao": "A imprimir; Comissão de Normas Internas e Proposições Externas"
+  },
+  {
+   "grupo": "Indicações e requerimentos",
+   "tipo": "Requerimentos de inclusão na Ordem do Dia",
+   "ref": "Art. 47, §1º do Regimento",
+   "autor": "Deputados Júlio Rocha, Célia Jordão, Carla Machado, Dionísio Lins, Yuri Moura, Felipinho Ravis, Alexandre Knoploch, Marina do MST, André Corrêa, Zeidan, Renato Machado, Professor Josemar, Verônica Lima, Sarah Poncio e Elika Takimoto",
+   "ementa": "Foram aprovados 24 requerimentos de inclusão na Ordem do Dia: PLs 2971/2024, 5141/2025, 4256/2024, 8080/2026, 4290/2024, 5962/2025, 7953/2026, 3528/2024, 7872/2026, 8089/2026, 8036/2026, 8225/2026, 8087/2026, 1701/2023, 500/2023, 4995/2025, 6804/2025 e 7279/2026, além dos PRs 2872/2026 e 2804/2026. Os textos dos projetos não são reproduzidos.",
+   "situacao": "Aprovados em Plenário"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Ofícios da CCJ: anexações e prejudicabilidades",
+   "ref": "Ofícios 368 a 371, 373 a 378/2026/CCJ",
+   "autor": "Dep. Rodrigo Amorim (presidente da CCJ)",
+   "ementa": "Anexações aprovadas: PL 5165/2025 ao 4601/2024; PL 7861/2026 ao 100/2023; PL 7752/2026 ao 6593/2025; PL 8061/2026 ao 363/2015. Prejudicados: PLs 7787/2026, 5940/2022, 1962/2020, 7871/2026 e 7412/2026, por leis já existentes. Aprovados na 24ª Reunião Ordinária da CCJ.",
+   "situacao": "Despachados em 03/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres favoráveis (Direitos Humanos)",
+   "ref": "PLs 4440/2021, 150/2019, 1177/2019, 5922/2022, 1140/2023, 2191/2023, 2357/2023, 4805/2025, 5591/2025, 5853/2025 e 7047/2026",
+   "autor": "Relator: Dep. Alexandre Knoploch; autores diversos",
+   "ementa": "A Comissão de Defesa dos Direitos Humanos e Cidadania aprovou pareceres favoráveis, com substitutivo ou emendas da CCJ, na 3ª Reunião Extraordinária de 26/11/2026. Os temas: gratuidade da 2ª via do documento de identidade (Poubel), serviços essenciais a desempregados (Canella), prevenção à tortura (Minc), CONSPERJ, prioridade em escola integral para baixa renda (Rosenverg Reis), SISREG para abrigados (Munir Neto), eficiência energética em comunidades, Dia do Desapego (Carla Machado), educação para populações itinerantes (Marina do MST), jaca na merenda (Prof. Josemar) e assédio moral no serviço público (Verônica Lima).",
+   "situacao": "Aprovados em 26/11/2026"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão de Defesa dos Direitos Humanos e Cidadania – 4ª Reunião Extraordinária",
+   "autor": "Dep. Alexandre Knoploch (presidente)",
+   "ementa": "Em 08/12/2026, às 14h, por meios remotos. Pauta de 5 pareceres, todos com relatoria do Dep. Alexandre Knoploch: PLs 3280/2024 (Semana Estadual pela Humanização), 3894/2024 (erradicação do sub-registro civil), 2266/2023 (Cultura Viva), 5952/2025 e 7058/2026 (trabalhadores da economia informal em grandes eventos). Não há audiência pública a deliberar.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Licença parlamentar",
+   "ref": "Ofício GDIA 234/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Licença autorizada de 04 a 18/12/2026, por viagem ao exterior, com participação remota nas votações (art. 252, III, do Regimento).",
+   "situacao": "Concedida em 03/12/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Aviso de licitação",
+   "ref": "Pregão Eletrônico 012/2026",
+   "ementa": "A Alerj contrata serviços continuados de vigilância patrimonial desarmada. Sessão em 22/12/2026, às 11h, no Portal de Compras do Governo Federal (UASG 926410).",
+   "situacao": "Aviso publicado"
+  }
+ ],
+ "atosPessoal": [
+  {
+   "acao": "nomeacao",
+   "nome": "PAULO AMORA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Sergio Fernandes",
+   "deputado": "Sergio Fernandes",
+   "vaga_de": "Georja Daniela Ramos",
+   "ato": "Ato E/MD 4611/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JAILSON GUIMARÃES GONÇALVES",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete da Deputada Giselle Monteiro",
+   "deputado": "Giselle Monteiro",
+   "vaga_de": "Marcos Vinicius Leiroz de Andrade",
+   "ato": "Ato E/MD 4612/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "JUAREZ PAIVA ZANIBONI",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Carlinhos BNH",
+   "deputado": "Carlinhos BNH",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4613/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "NATALIA FERREIRA DE SOUZA SANTOS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Carlinhos BNH",
+   "deputado": "Carlinhos BNH",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4614/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "NATALIA FERREIRA DE SOUZA SANTOS",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Carlinhos BNH",
+   "deputado": "Carlinhos BNH",
+   "vaga_de": "Juarez Paiva Zaniboni",
+   "ato": "Ato E/MD 4615/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ERICA CARDOSO DA SILVA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Carlinhos BNH",
+   "deputado": "Carlinhos BNH",
+   "vaga_de": "Natalia Ferreira de Souza Santos",
+   "ato": "Ato E/MD 4616/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "DANIANE DOS SANTOS SILVA",
+   "cargo": "Chefe de Gabinete Parlamentar A1",
+   "simbolo": "A1",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4617/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ANNA REBECA SANTANA RODRIGUES",
+   "cargo": "Assessor Parlamentar IV",
+   "simbolo": "CCDAL-4",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4618/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DANIANE DOS SANTOS SILVA",
+   "cargo": "Assessor Parlamentar IV",
+   "simbolo": "CCDAL-4",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Anna Rebeca Santana Rodrigues",
+   "ato": "Ato E/MD 4619/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ANNA REBECA SANTANA RODRIGUES",
+   "cargo": "Chefe de Gabinete Parlamentar",
+   "simbolo": "A1",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Daniane dos Santos Silva",
+   "ato": "Ato E/MD 4620/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ANA FLAVIA BARBOSA PEREIRA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4621/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MONIQUE SURIANO DE LIMA ALMEIDA KOSHIYMA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4622/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "WILLIAM DE ARAÚJO MATIAS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4623/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARILZA MACHADO DO PINHO",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4624/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "PAULO VICTOR GERALDO DE JESUS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Yuri Moura",
+   "deputado": "Yuri Moura",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4625/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RAFAEL ESTEVES DIAS",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Yuri Moura",
+   "deputado": "Yuri Moura",
+   "vaga_de": "Paulo Victor Geraldo de Jesus",
+   "ato": "Ato E/MD 4626/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RÔMULO THADEU LIMA AZEREDO",
+   "cargo": "Assistente V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Liderança do Podemos - Deputada Franciane Motta",
+   "deputado": "Franciane Motta",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4627/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "BIANCA DE FREITAS FERREIRA",
+   "cargo": "Assistente V",
+   "simbolo": "CCDAL-5",
+   "lotacao": "Liderança do Podemos - Deputada Franciane Motta",
+   "deputado": "Franciane Motta",
+   "vaga_de": "Rômulo Tadeu Lima Azeredo",
+   "ato": "Ato E/MD 4628/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "IOLANDA COELHO DE OLIVEIRA",
+   "cargo": "Assessor Especial Adjunto",
+   "simbolo": "AE-2",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "ato": "Ato E/MD 4632/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "DANIELLE LACERDA DOS SANTOS COSTA",
+   "cargo": "Chefe de Gabinete do Diretor-Geral",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "ato": "Ato E/MD 4633/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DANIELLE LACERDA DOS SANTOS COSTA",
+   "cargo": "Assessor Especial Adjunto",
+   "simbolo": "AE-2",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "vaga_de": "Iolanda Coelho de Oliveira",
+   "ato": "Ato E/MD 4634/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LEONARDO BARROS RIBEIRO",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Transportes",
+   "vaga_de": "Djanine Nascimento dos Reis",
+   "ato": "Ato E/MD 4635/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "SUZAN DE LIMA PINHEIRO",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Diretoria-Geral da Alerj",
+   "ato": "Ato E/MD 4636/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GABRIELA FRANTZ DE SOUZA RODRIGUES",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria da Presidência",
+   "ato": "Ato E/MD 4637/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JEFFERSON CAMPOS DE OLIVEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria da Presidência",
+   "vaga_de": "Gabriela Frantz de Souza Rodrigues",
+   "ato": "Ato E/MD 4638/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GABRIELA SALES CARDOSO",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Assessoria Especial de Plenário",
+   "ato": "Ato E/MD 4639/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "GREIZE SALES CARDOSO",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Gabriela Sales Cardoso",
+   "ato": "Ato E/MD 4640/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "GLAUCIA PEREIRA DA SILVA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento Gráfico",
+   "ato": "Ato E/MD 4641/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DEBORAH BELARMINO DE FREITAS",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento Gráfico",
+   "vaga_de": "Glaucia Pereira da Silva",
+   "ato": "Ato E/MD 4642/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JEFFERSON FERREIRA DE OLIVEIRA",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Anderson da Silva Monteiro",
+   "ato": "Ato E/MD 4520/2026"
+  }
+ ]
+}
