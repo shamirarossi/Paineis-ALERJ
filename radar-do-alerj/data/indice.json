@@ -1,12 +1,26 @@
 {
- "atualizado": "2026-12-04T11:12:00+00:00",
+ "atualizado": "2026-12-07T11:14:14+00:00",
  "status": {
   "ok": true,
-  "ultimaExecucao": "2026-12-04T11:09:48+00:00",
-  "edicaoLida": "2026-12-04",
+  "ultimaExecucao": "2026-12-07T11:10:01+00:00",
+  "edicaoLida": "2026-12-07",
   "mensagem": null
  },
  "edicoes": [
+  {
+   "id": "2026-12-07",
+   "data": "2026-12-07",
+   "edicao": "Ano LII · Nº 223",
+   "extra": false,
+   "contagem": {
+    "total": 40,
+    "gabinete": 18,
+    "lgbt": 3,
+    "mulheres": 13,
+    "ct": 13
+   },
+   "relatorio": "relatorios/2026-12-07.pdf"
+  },
   {
    "id": "2026-12-04",
    "data": "2026-12-04",
