@@ -1,0 +1,324 @@
+{
+ "data": "2026-12-08",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMDg%3D",
+ "linkPdf": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=BCF3D8B3-6DEP4-42DE-8018-82C9718D49E1",
+ "lidoEm": "2026-12-08T11:09:32+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 224",
+ "resumos": {
+  "dani": "O principal destaque é o parecer oral da CCJ às emendas de Plenário ao PL 54/2023 (Lei Geral do Concurso Público): das emendas 20 a 30, de Dani Balbi, a nº 24 foi acolhida em subemenda aglutinativa com a nº 42, as nºs 27 e 28 foram declaradas prejudicadas e as demais receberam parecer contrário. Também foi publicado o parecer da Comissão de Ciência e Tecnologia, relatado por Dani, favorável ao PL 2839/2020 (política de conscientização e pesquisa sobre a doença de Crohn). Dani foi convocada como suplente para a reunião da Comissão da Pessoa com Deficiência de 10/12, às 13h30. A Comissão de Assuntos Municipais se reúne hoje, às 13h, com dois projetos de saúde e apoio às mulheres na pauta (PL 5021/2021 e PL 5395/2025), e a Comissão de Defesa do Meio Ambiente tem em pauta, em 09/12, o programa de pesquisa HIDRO-RJ (PL 1246/2023). Não há nada sobre temas LGBTQIA+ no dia."
+ },
+ "pessoal": "14 atos de pessoal: 10 nomeações, 3 exonerações, 1 designação e 0 dispensas.",
+ "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Redação do vencido para 2ª discussão",
+   "ref": "PL 5463-A/2022",
+   "autor": "Deps. Tia Ju, Douglas Ruas, Rodrigo Amorim, Carlos Minc, Renata Souza e Lucinha",
+   "ementa": "Inclui no Calendário Oficial do Estado o Dia Estadual de Memória do Tráfico de Pessoas Escravizadas e sua Abolição Inconclusa, em 23 de agosto. Redação aprovada com as emendas da CCJ e de Plenário.",
+   "situacao": "Redação do vencido assinada pela Comissão de Redação em 07/12/2026, para 2ª discussão"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer oral da CCJ às emendas de Plenário, com substitutivo",
+   "ref": "PL 54/2023",
+   "autor": "Dep. Rodrigo Amorim (relator: Dep. Luiz Paulo)",
+   "ementa": "Lei Geral do Concurso Público do Estado. O relator deu parecer favorável a várias emendas e subemendas, concluiu por um substitutivo e considerou prejudicadas as emendas 27, 28, 39 e 41. As emendas 20 a 30, de Dani Balbi: a nº 24 foi acolhida em subemenda aglutinativa com a nº 42 (eliminação por falsidade de autodeclaração em vagas reservadas), as nºs 27 e 28 ficaram prejudicadas e as demais receberam parecer contrário.",
+   "situacao": "Parecer republicado por incorreções; substitutivo segue para deliberação",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Das 11 emendas da deputada (nºs 20 a 30), só a nº 24 foi aproveitada, por subemenda aglutinativa; as nºs 27 e 28 foram prejudicadas e as outras oito receberam parecer contrário. Vale conferir o texto do substitutivo e decidir se mantém ou reapresenta as emendas rejeitadas em Plenário."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com emendas da CCJ",
+   "ref": "PL 2839/2020",
+   "autor": "Dep. Danniel Librelon (relatora: Dep. Dani Balbi)",
+   "ementa": "Institui a política estadual de conscientização e informação sobre a doença de Crohn, com programa de estímulo e financiamento de pesquisas. A Comissão de Ciência e Tecnologia aprovou, na 1ª Reunião Ordinária de 25/11/2026, o parecer favorável com as emendas da CCJ.",
+   "situacao": "Aprovado na Comissão de Ciência e Tecnologia",
+   "temas": [
+    "ct"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani é a relatora e também assina a conclusão como vice-presidenta da comissão. O parecer destaca o fomento à pesquisa científica em saúde."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com emenda da CCJ",
+   "ref": "PL 3249/2020",
+   "autor": "Dep. Danniel Librelon (relatora: Dep. Elika Takimoto)",
+   "ementa": "Obriga os sítios eletrônicos da administração estadual a divulgar fotografias e informações de pessoas desaparecidas, com dados encaminhados mensalmente pela Polícia Civil. Aprovado na Comissão de Ciência e Tecnologia em 25/11/2026.",
+   "situacao": "Aprovado na Comissão de Ciência e Tecnologia",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi assina a conclusão do parecer como vice-presidenta da Comissão de Ciência e Tecnologia."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão de Defesa do Meio Ambiente, 3ª Reunião Ordinária",
+   "autor": "Dep. Jorge Felippe Neto (Presidente)",
+   "ementa": "Reunião em 09/12/2026, às 12h, por meios remotos. Pauta com 20 pareceres a projetos de lei (relatores Renato Machado, Chico Machado, Carlos Minc e André Corrêa) e 18 diligências.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 1246/2023",
+   "autor": "Deps. Zeidan e Rodrigo Bacellar (relator: Dep. André Corrêa)",
+   "ementa": "Cria o programa HIDRO-RJ, de estudos e pesquisas para a transição energética, a descarbonização e a reindustrialização com uso de hidrogênio.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Programa de pesquisa em tecnologia de energia limpa; acompanhar a votação na comissão."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 4736/2025",
+   "autor": "Dep. Val Ceasa (relator: Dep. Chico Machado)",
+   "ementa": "Dispõe sobre a promoção da inovação e da modernização do setor agrícola no Estado.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Marcado por tratar de inovação no setor agrícola; o foco tecnológico é limitado."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 6331/2025",
+   "autor": "Dep. Professor Josemar (relator: Dep. André Corrêa)",
+   "ementa": "Inclui o Dia do Cientista Ambiental no Calendário Oficial do Estado.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Data comemorativa que valoriza a atividade científica; marcado na dúvida."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão de Educação, 4ª Reunião Ordinária",
+   "autor": "Dep. Alan Lopes (Presidente)",
+   "ementa": "Reunião em 10/12/2026, às 15h, por meios remotos. Pauta com 4 pareceres (relatores Alan Lopes, Vitor Junior, Márcio Gualberto e Fred Pacheco) e distribuição de proposições.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 3313/2024",
+   "autor": "Dep. Carlinhos BNH (relator: Dep. Márcio Gualberto)",
+   "ementa": "Dispõe sobre o uso de materiais didáticos exclusivamente digitais no ensino fundamental.",
+   "situacao": "Pauta da Comissão de Educação em 10/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Envolve tecnologia e inclusão digital na educação; marcado na dúvida razoável."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão da Pessoa com Deficiência, 4ª Reunião Ordinária",
+   "autor": "Dep. Fred Pacheco (Presidente)",
+   "ementa": "Reunião em 10/12/2026, às 13h30, por meios digitais. Pauta com 19 itens de pareceres (relatores Fred Pacheco, Júlio Rocha, Lilian Behring, Giselle Monteiro e Munir Neto), entre eles projetos sobre TEA, acessibilidade escolar e comunicação aumentativa.",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi foi convocada como membro suplente. Nenhum dos 19 itens tem tema direto do gabinete."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão de Assuntos Municipais e de Desenvolvimento Regional, 2ª Reunião Extraordinária",
+   "autor": "Dep. Renato Machado (Presidente)",
+   "ementa": "Reunião em 08/12/2026, às 13h, por meios remotos. Pauta com 51 projetos, relatados por Renato Machado, Carlos Macedo, Yuri Moura, Dr. Pedro Ricardo e Chico Machado.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 5395/2025",
+   "autor": "Dep. Tia Ju (relator: Dep. Dr. Pedro Ricardo)",
+   "ementa": "Institui o programa estadual de apoio e fomento à mulher empreendedora chefe de família.",
+   "situacao": "Pauta da Comissão de Assuntos Municipais em 08/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Política de apoio econômico a mulheres chefes de família; vale acompanhar a votação."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 5021/2021",
+   "autor": "Dep. Marcelo Dino (relator: Dep. Dr. Pedro Ricardo)",
+   "ementa": "Institui o programa \"Ônibus da Saúde da Mulher e do Homem\" no Estado.",
+   "situacao": "Pauta da Comissão de Assuntos Municipais em 08/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Programa de saúde da mulher; tema do gabinete."
+   }
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "nomeacao",
+   "nome": "ARICLENES DE SOUZA LIMA",
+   "cargo": "Assistente VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Secretaria-Geral da Mesa Diretora",
+   "vaga_de": "Anderson Machado da Costa",
+   "ato": "Ato E/MD 4656/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LEONARDO PESSANHA FERREIRA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Ana Flávia Barbosa Pereira",
+   "ato": "Ato E/MD 4659/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ADILSON AMARO DA SILVA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Arthur Monteiro",
+   "deputado": "Arthur Monteiro",
+   "vaga_de": "Gilsilene da Silva",
+   "ato": "Ato E/MD 4660/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "CAMILA CAROLINE PEREIRA NACTIVIDADE",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Subdiretoria-Geral de Finanças",
+   "vaga_de": "Vivian Campos da Costa",
+   "ato": "Ato E/MD 4661/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "IOLANDA COELHO DE OLIVEIRA",
+   "cargo": "Assistente III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Subdiretoria-Geral de Informática",
+   "vaga_de": "Carlos Alberto Silvestre dos Santos",
+   "ato": "Ato E/MD 4662/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DAYVISON VINICIUS RIBEIRO QUIRINO",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Victor Pires de Sousa dos Santos",
+   "ato": "Ato E/MD 4663/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JULIA BARROS RESENDE",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "vaga_de": "Janderson dos Santos Meireles",
+   "ato": "Ato E/MD 4664/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "FERNANDO HENRIQUE TEIXEIRA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Presidência",
+   "vaga_de": "Joyce Filgueiras Lima Souza",
+   "ato": "Ato E/MD 4665/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MATHEUS NUNES MOÇO",
+   "cargo": "Assistente VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Presidência",
+   "ato": "Ato E/MD 4666/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "CHARLES DA SILVA LOPES VIANA",
+   "cargo": "Assistente VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Presidência",
+   "vaga_de": "Matheus Nunes Moço",
+   "ato": "Ato E/MD 4667/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "JANDERSON DOS SANTOS MEIRELES",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "ato": "Ato E/MD 4668/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCELO GERVÁSIO DE MAGALHÃES",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Poubel",
+   "deputado": "Poubel",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4669/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ANDERSON CARLOS PINTO PESSANHA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Mateus da Silva Lopes",
+   "ato": "Ato E/MD 4670/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "JAIME LUCIANO DE SOUZA",
+   "cargo": "Auxiliar I",
+   "simbolo": "CAI-16",
+   "lotacao": "5ª Vice-Liderança do PL - Deputado Thiago Gagliasso",
+   "deputado": "Thiago Gagliasso",
+   "vaga_de": "Luiz Moreno Dias",
+   "ato": "Ato E/GS 307/2026"
+  }
+ ]
+}

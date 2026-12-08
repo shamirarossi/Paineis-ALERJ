@@ -1,6 +1,141 @@
 {
- "atualizado": "2026-12-07T11:14:14+00:00",
+ "atualizado": "2026-12-08T11:11:25+00:00",
  "itens": [
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer oral da CCJ às emendas de Plenário, com substitutivo",
+   "ref": "PL 54/2023",
+   "autor": "Dep. Rodrigo Amorim (relator: Dep. Luiz Paulo)",
+   "ementa": "Lei Geral do Concurso Público do Estado. O relator deu parecer favorável a várias emendas e subemendas, concluiu por um substitutivo e considerou prejudicadas as emendas 27, 28, 39 e 41. As emendas 20 a 30, de Dani Balbi: a nº 24 foi acolhida em subemenda aglutinativa com a nº 42 (eliminação por falsidade de autodeclaração em vagas reservadas), as nºs 27 e 28 ficaram prejudicadas e as demais receberam parecer contrário.",
+   "situacao": "Parecer republicado por incorreções; substitutivo segue para deliberação",
+   "gabinete": true,
+   "nota": "Das 11 emendas da deputada (nºs 20 a 30), só a nº 24 foi aproveitada, por subemenda aglutinativa; as nºs 27 e 28 foram prejudicadas e as outras oito receberam parecer contrário. Vale conferir o texto do substitutivo e decidir se mantém ou reapresenta as emendas rejeitadas em Plenário.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com emendas da CCJ",
+   "ref": "PL 2839/2020",
+   "autor": "Dep. Danniel Librelon (relatora: Dep. Dani Balbi)",
+   "ementa": "Institui a política estadual de conscientização e informação sobre a doença de Crohn, com programa de estímulo e financiamento de pesquisas. A Comissão de Ciência e Tecnologia aprovou, na 1ª Reunião Ordinária de 25/11/2026, o parecer favorável com as emendas da CCJ.",
+   "situacao": "Aprovado na Comissão de Ciência e Tecnologia",
+   "temas": [
+    "ct"
+   ],
+   "gabinete": true,
+   "nota": "Dani é a relatora e também assina a conclusão como vice-presidenta da comissão. O parecer destaca o fomento à pesquisa científica em saúde.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com emenda da CCJ",
+   "ref": "PL 3249/2020",
+   "autor": "Dep. Danniel Librelon (relatora: Dep. Elika Takimoto)",
+   "ementa": "Obriga os sítios eletrônicos da administração estadual a divulgar fotografias e informações de pessoas desaparecidas, com dados encaminhados mensalmente pela Polícia Civil. Aprovado na Comissão de Ciência e Tecnologia em 25/11/2026.",
+   "situacao": "Aprovado na Comissão de Ciência e Tecnologia",
+   "gabinete": true,
+   "nota": "Dani Balbi assina a conclusão do parecer como vice-presidenta da Comissão de Ciência e Tecnologia.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 1246/2023",
+   "autor": "Deps. Zeidan e Rodrigo Bacellar (relator: Dep. André Corrêa)",
+   "ementa": "Cria o programa HIDRO-RJ, de estudos e pesquisas para a transição energética, a descarbonização e a reindustrialização com uso de hidrogênio.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Programa de pesquisa em tecnologia de energia limpa; acompanhar a votação na comissão.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 4736/2025",
+   "autor": "Dep. Val Ceasa (relator: Dep. Chico Machado)",
+   "ementa": "Dispõe sobre a promoção da inovação e da modernização do setor agrícola no Estado.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Marcado por tratar de inovação no setor agrícola; o foco tecnológico é limitado.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 6331/2025",
+   "autor": "Dep. Professor Josemar (relator: Dep. André Corrêa)",
+   "ementa": "Inclui o Dia do Cientista Ambiental no Calendário Oficial do Estado.",
+   "situacao": "Pauta da Comissão de Defesa do Meio Ambiente em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Data comemorativa que valoriza a atividade científica; marcado na dúvida.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 3313/2024",
+   "autor": "Dep. Carlinhos BNH (relator: Dep. Márcio Gualberto)",
+   "ementa": "Dispõe sobre o uso de materiais didáticos exclusivamente digitais no ensino fundamental.",
+   "situacao": "Pauta da Comissão de Educação em 10/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Envolve tecnologia e inclusão digital na educação; marcado na dúvida razoável.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Reunião de comissão",
+   "ref": "Comissão da Pessoa com Deficiência, 4ª Reunião Ordinária",
+   "autor": "Dep. Fred Pacheco (Presidente)",
+   "ementa": "Reunião em 10/12/2026, às 13h30, por meios digitais. Pauta com 19 itens de pareceres (relatores Fred Pacheco, Júlio Rocha, Lilian Behring, Giselle Monteiro e Munir Neto), entre eles projetos sobre TEA, acessibilidade escolar e comunicação aumentativa.",
+   "situacao": "Convocada",
+   "gabinete": true,
+   "nota": "Dani Balbi foi convocada como membro suplente. Nenhum dos 19 itens tem tema direto do gabinete.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 5395/2025",
+   "autor": "Dep. Tia Ju (relator: Dep. Dr. Pedro Ricardo)",
+   "ementa": "Institui o programa estadual de apoio e fomento à mulher empreendedora chefe de família.",
+   "situacao": "Pauta da Comissão de Assuntos Municipais em 08/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Política de apoio econômico a mulheres chefes de família; vale acompanhar a votação.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pauta de comissão",
+   "ref": "PL 5021/2021",
+   "autor": "Dep. Marcelo Dino (relator: Dep. Dr. Pedro Ricardo)",
+   "ementa": "Institui o programa \"Ônibus da Saúde da Mulher e do Homem\" no Estado.",
+   "situacao": "Pauta da Comissão de Assuntos Municipais em 08/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Programa de saúde da mulher; tema do gabinete.",
+   "edicaoId": "2026-12-08",
+   "data": "2026-12-08"
+  },
   {
    "grupo": "Projetos de lei",
    "tipo": "Ordem do dia (1ª discussão)",
