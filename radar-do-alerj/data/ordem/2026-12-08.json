@@ -5,8 +5,8 @@
   "Sessão Extraordinária · 18h35"
  ],
  "atualizadaSite": "04/12/2026 às 16h22",
- "lidoEm": "2026-12-04T22:04:56+00:00",
- "hash": "b4cd6928ab47884c",
+ "lidoEm": "2026-12-08T00:01:11+00:00",
+ "hash": "c56c4871e53486fd",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/pauta/?op=D&data=2026;12;8",
  "itens": [
   {
@@ -15,15 +15,15 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8550/2026",
    "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
-   "ementa": "Altera a Lei nº 2.657/1996, exclusivamente quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária.",
-   "fase": "discussão única · regime de urgência",
+   "ementa": "Altera a Lei nº 2.657/1996 apenas quanto ao sistema sancionatório do ICMS, para harmonizar penalidades e incentivar a conformidade tributária.",
+   "fase": "discussão única · regime de urgência · em votação",
    "pareceres": "CCJ: constitucionalidade; Economia: favorável; Tributação: favorável",
    "pendente_de": [
     "Constituição e Justiça",
     "Economia, Indústria e Comércio",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
    ],
-   "nota": "Está em votação em regime de urgência, e o parecer da Comissão de Economia às emendas de plenário ainda está pendente. Acompanhar a votação e verificar o impacto das emendas.",
+   "nota": "Falta o parecer da Comissão de Economia às emendas de plenário. Acompanhar a votação em regime de urgência.",
    "categorias": [
     "comissoes"
    ],
@@ -38,15 +38,15 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8551/2026",
    "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
-   "ementa": "Altera a Lei nº 2.657/1996 para reintegrar e incluir mercadorias no regime de substituição tributária do ICMS (ICMS-ST), define critérios de base de cálculo, preserva benefícios fiscais e regimes especiais vigentes e institui regras de transição.",
-   "fase": "discussão única · regime de urgência",
+   "ementa": "Altera a Lei nº 2.657/1996 para reintegrar e incluir mercadorias no regime de substituição tributária do ICMS (ICMS-ST), define critérios da base de cálculo, preserva benefícios fiscais e regimes especiais e institui regras de transição.",
+   "fase": "discussão única · regime de urgência · em votação",
    "pareceres": "CCJ: constitucionalidade, com emendas; Economia: favorável, com as emendas da CCJ; Tributação: favorável",
    "pendente_de": [
     "Constituição e Justiça",
     "Economia, Indústria e Comércio",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais"
    ],
-   "nota": "Está em votação em regime de urgência, e o parecer da Comissão de Economia às emendas de plenário ainda está pendente. Acompanhar a votação e as emendas.",
+   "nota": "Falta o parecer da Comissão de Economia às emendas de plenário. Acompanhar a votação em regime de urgência.",
    "categorias": [
     "comissoes"
    ],
@@ -72,7 +72,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 494/2023",
    "autor": "Deputado Luiz Claudio Ribeiro",
-   "ementa": "Altera a Lei 5.547/2009 para obrigar os serviços telefônicos de atendimento ao cliente com prefixo 0300 a informar o tempo estimado de espera no Estado do Rio de Janeiro.",
+   "ementa": "Altera a Lei 5547/2009 para obrigar os serviços telefônicos de atendimento ao cliente com prefixo 0300 a informar o tempo estimado de espera no Estado do Rio de Janeiro.",
    "fase": "2ª discussão · tramitação ordinária",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNWZjMDcyNjk1NGNjMmU3NTAzMjU4OTc5MDA1YzM2MWY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNDk0&"
@@ -83,7 +83,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 4065/2024",
    "autor": "Deputados Danniel Librelon, Tia Ju e Carlos Macedo",
-   "ementa": "Altera o anexo da Lei nº 5.645/2010 para incluir no calendário oficial do Estado o \"Dia do Universal Socioeducativo\".",
+   "ementa": "Inclui o \"Dia do Universal Socioeducativo\" no calendário oficial do Estado do Rio de Janeiro, alterando o anexo da Lei nº 5.645/2010.",
    "fase": "2ª discussão · tramitação ordinária",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMjUwMTNiMjA5OGUwYzBjYTAzMjU4Yjg2MDA1ODJmY2Q/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0MDY1&"
@@ -106,8 +106,8 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 1059/2023",
    "autor": "Deputados Felipinho Ravis e Giselle Monteiro",
-   "ementa": "Dispõe sobre a gratuidade de ingressos esportivos para pessoa com Transtorno do Espectro Autista (TEA), na forma que menciona.",
-   "fase": "votação em 1ª discussão · tramitação ordinária",
+   "ementa": "Dispõe sobre a gratuidade de ingressos esportivos para pessoa com Transtorno do Espectro Autista (TEA).",
+   "fase": "1ª discussão · tramitação ordinária · em votação",
    "pareceres": "CCJ: constitucionalidade, com emendas, concluindo por substitutivo; Pessoa com Deficiência, Saúde, Esporte e Lazer e Cultura: favorável ao substitutivo da CCJ; Economia: favorável; Orçamento: favorável",
    "pendente_de": [
     "Constituição e Justiça",
@@ -118,7 +118,7 @@
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Faltam os pareceres às emendas de plenário, incluindo os das Comissões de Cultura e de Economia. Acompanhar a votação e verificar se o substitutivo preserva a gratuidade.",
+   "nota": "Faltam pareceres de Cultura e de Economia às emendas de plenário. Acompanhar a votação.",
    "categorias": [
     "comissoes"
    ],
@@ -145,7 +145,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 3226/2024",
    "autor": "Deputados India Armelau e Felipinho Ravis",
-   "ementa": "Altera a Lei nº 3.499/2000, que cria o programa \"Um Lar para Mim\", e institui o auxílio-adoção para o servidor público estadual que acolher criança ou adolescente órfão ou abandonado.",
+   "ementa": "Altera a Lei nº 3.499/2000 (programa \"Um Lar para Mim\") e institui o auxílio-adoção para o servidor público estadual que acolher criança ou adolescente órfão ou abandonado.",
    "fase": "2ª discussão · tramitação ordinária",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYWU5OGE2YjBiNDkzMTAwODAzMjU4YWU1MDA2YWNlNzA/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzAzMjI2&"
@@ -195,8 +195,8 @@
    "tipo": "Projeto de Resolução",
    "ref": "PR 2839/2026",
    "autor": "Deputada Lucinha",
-   "ementa": "Concede a Medalha Tiradentes ao 3º sargento da Polícia Militar Michael Jefferson Moraes Paiva.",
-   "fase": "discussão única",
+   "ementa": "Concede a Medalha Tiradentes ao 3º Sargento da Polícia Militar Michael Jefferson Moraes Paiva.",
+   "fase": "discussão única · incluído na Ordem do Dia conforme § 3º do art. 47 do Regimento Interno",
    "pareceres": "Normas Internas: favorável",
    "premio": true,
    "categorias": [],
@@ -208,9 +208,9 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 4361/2024",
    "autor": "Deputados Luiz Paulo, Claudio Caiado, India Armelau, Carla Machado, Marcelo Dino, Munir Neto, Lilian Behring, Elika Takimoto, Samuel Malafaia, Jari Oliveira, Dionisio Lins, Yuri Moura, Douglas Gomes e Sarah Poncio",
-   "ementa": "Altera o inciso V do art. 5º da Lei nº 2.877/1997, que dispõe sobre o IPVA.",
-   "fase": "votação em 1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 3º do art. 47 do Regimento Interno",
-   "pareceres": "CCJ: legalidade, com emendas, concluindo por substitutivo; Transportes: favorável ao substitutivo; Pessoa com Deficiência, Tributação e Orçamento: favorável; novos pareceres às emendas de plenário: CCJ contrária às emendas 1 e 2, favorável às 3 e 4, emendas 5, 6 e 7 prejudicadas, concluindo por substitutivo; Transportes: favorável ao substitutivo da CCJ",
+   "ementa": "Altera o inciso V do artigo 5º da Lei nº 2.877/1997, que trata do IPVA.",
+   "fase": "1ª discussão · tramitação ordinária · em votação",
+   "pareceres": "CCJ: legalidade, com emendas, concluindo por substitutivo; Transportes: favorável ao substitutivo; Pessoa com Deficiência, Tributação e Orçamento: favorável; novos pareceres às emendas de plenário: CCJ (contrário às emendas 01 e 02, favorável às 03 e 04, emendas 05, 06 e 07 prejudicadas, concluindo por substitutivo) e Transportes (favorável ao substitutivo da CCJ)",
    "pendente_de": [
     "Pessoa com Deficiência",
     "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais",
@@ -242,7 +242,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 4256/2024",
    "autor": "Deputada Célia Jordão",
-   "ementa": "Cria a Política Estadual de Incentivo à Descarbonização da Frota Marítima e Portos do Estado do Rio de Janeiro, no âmbito da economia do mar.",
+   "ementa": "Cria a Política Estadual de Incentivo à Descarbonização da Frota Marítima e Portos do Estado do Rio de Janeiro no âmbito da economia do mar.",
    "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
    "pendente_de": [
     "Constituição e Justiça",
@@ -253,7 +253,7 @@
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Faltam os pareceres das Comissões de Ciência e Tecnologia e de Economia. Acompanhar e verificar se haverá pedido de parecer em plenário.",
+   "nota": "Pendem pareceres das comissões de Ciência e Tecnologia e de Economia. Acompanhar a tramitação.",
    "categorias": [
     "comissoes"
    ],
@@ -269,7 +269,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 5962/2025",
    "autor": "Deputado Dionísio Lins",
-   "ementa": "Dispõe sobre a suspensão do direito de dirigir de motoristas que usarem veículos para abandonar ou praticar maus-tratos contra animais no Estado do Rio de Janeiro.",
+   "ementa": "Dispõe sobre a suspensão do direito de dirigir de motoristas que utilizarem veículos para abandonar ou praticar maus-tratos contra animais no Estado do Rio de Janeiro.",
    "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
    "pendente_de": [
     "Constituição e Justiça",
@@ -303,7 +303,7 @@
    "tipo": "Projeto de Lei",
    "ref": "PL 8080/2026",
    "autor": "Deputados Vitor Junior e Carla Machado",
-   "ementa": "Institui o Estatuto Estadual de Apoio e Proteção das Mães, Famílias Atípicas e Pessoas Neurodivergentes no Estado do Rio de Janeiro, na forma que menciona.",
+   "ementa": "Institui o Estatuto Estadual de Apoio e Proteção das Mães, Famílias Atípicas e Pessoas Neurodivergentes no Estado do Rio de Janeiro.",
    "fase": "1ª discussão · tramitação ordinária · incluído na Ordem do Dia conforme § 1º do art. 47 do Regimento Interno",
    "pendente_de": [
     "Constituição e Justiça",
@@ -320,7 +320,7 @@
    "temas": [
     "mulheres"
    ],
-   "nota": "Trata de mães atípicas e cuidadoras, tema do gabinete, e o parecer da Comissão de Trabalho, presidida pela deputada, está pendente. Preparar o parecer da comissão e avaliar o apoio da bancada.",
+   "nota": "Trata de mães atípicas e aguarda parecer da Comissão de Trabalho, presidida pela deputada Dani Balbi. Preparar o parecer e avaliar a posição da bancada.",
    "categorias": [
     "pautas",
     "comissoes"
