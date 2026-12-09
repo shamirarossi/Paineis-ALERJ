@@ -1,0 +1,646 @@
+{
+ "data": "2026-12-09",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMDk%3D",
+ "linkPdf": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=B70A2FC9-9B5PF-4BB4-B23A-ECAFAF85C3C3",
+ "lidoEm": "2026-12-09T11:10:10+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 225",
+ "resumos": {
+  "dani": "A edição de 09/12/2026 foi extensa, e vários atos tocam o gabinete da deputada Dani Balbi. Na CCJ, a pauta da 13ª Reunião Extraordinária (9/12, às 10h55) traz dois projetos de autoria dela: o PL 6231/2025, de abrigamento digno para pessoas trans e travestis, e o PL 7300/2026, de combate à misoginia. A mesma pauta inclui o PL 8261/2026, que restringe a abordagem de sexualidade nas escolas, e o PL 4689/2025, sobre o aplicativo Rede Mulher. Também foram publicadas as atas da Comissão de Ciência e Tecnologia, em que ela relatou 11 pareceres aprovados e atua como vice-presidenta, e da Comissão Especial das Favelas e Periferias, que aprovou o Relatório Final. O PL 2912/2024, do Selo Empresa Amiga da População Trans e Travesti, teve parecer favorável, e o discurso dela em plenário sobre saúde e o Colégio Prado Júnior foi registrado na ata. Há ainda o PL 4345/2024, sobre Dia das Mães e Dia dos Pais nas escolas, aprovado na CCJ, e três novos projetos de violência contra a mulher com deficiência e proteção de lactantes em concursos (PLs 8606, 8609 e Lei 11.379/2026)."
+ },
+ "pessoal": "Esta parte (páginas 1 a 24) não traz atos individuais de pessoal. Nesta parte: 5 nomeações, 1 exoneração, 0 designações e 0 dispensas de função gratificada.",
+ "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8606/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Institui o programa 'Cuidado Seguro' para mulheres com deficiência em violência doméstica. Garante continuidade do cuidado quando o cuidador agressor é afastado, acolhimento e comunicação acessíveis (Libras), protocolo de busca ativa e estatísticas por tipo de deficiência.",
+   "situacao": "A imprimir; às Comissões de CCJ, Direitos da Mulher, Pessoa com Deficiência, Segurança Pública e Orçamento",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Projeto na pauta de violência contra a mulher, com recorte de deficiência. Vale acompanhar na Comissão de Defesa dos Direitos da Mulher e avaliar coautoria ou emendas."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8609/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Institui o programa SOS Acessível, com dispositivo tecnológico de alerta e socorro de uso exclusivo de mulheres com deficiência em violência doméstica. O acionamento mobiliza a segurança pública, com meta de despacho em 3 minutos, comunicação em Libras e proteção de dados conforme a LGPD.",
+   "situacao": "A imprimir; às Comissões de CCJ, Direitos da Mulher, Pessoa com Deficiência, Segurança Pública e Orçamento",
+   "temas": [
+    "mulheres",
+    "ct"
+   ],
+   "notas": {
+    "dani": "Combina violência contra a mulher com tecnologia assistiva, geolocalização e LGPD, então toca as pautas de mulheres e de ciência e tecnologia. Convém acompanhar e avaliar contribuições sobre proteção de dados e acessibilidade."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8610/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Veda constranger ou coagir mulher ao uso de burca, niqab ou vestimenta equivalente. Remete às sanções já previstas no Código Penal e na Lei Maria da Penha, garante que o uso voluntário não é ilícito nem motivo de discriminação e prevê ações informativas.",
+   "situacao": "A imprimir; às Comissões de CCJ, Direitos da Mulher, Segurança Pública e Orçamento",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Trata de autonomia da mulher e coerção, com ressalva expressa à liberdade religiosa. Vale acompanhar na Comissão da Mulher, observando se a redação final evita estigmatizar mulheres que usam a vestimenta por escolha."
+   }
+  },
+  {
+   "grupo": "Leis e vetos",
+   "tipo": "Lei sancionada",
+   "ref": "Lei 11.379/2026",
+   "autor": "Dep. Rosenverg Reis (PL 5312-A/2022)",
+   "ementa": "Altera a Lei 8.355/2019, sobre o direito de amamentar durante a realização de concursos públicos estaduais.",
+   "situacao": "Sancionada em 27/11/2026 (Ofício GG/PL 326/2026), a imprimir",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Direito de lactantes em concursos públicos, ligado à maternidade e à igualdade de acesso ao serviço público. Pode servir de divulgação à base."
+   }
+  },
+  {
+   "grupo": "Leis e vetos",
+   "tipo": "Leis sancionadas (ofícios do Governador em exercício)",
+   "ref": "Leis 11.372 a 11.378, 11.380 a 11.382 e LC 234/2026",
+   "autor": "Poder Executivo e diversos deputados",
+   "ementa": "A LC 234/2026 institui programa de regularização de créditos de ICMS e remissão parcial no setor de petróleo e gás. A Lei 11.372 ratifica convênio de ICMS ligado à Copa do Mundo Feminina 2027. As demais incluem datas no calendário oficial, declaram utilidade pública ou patrimônio imaterial, criam prioridade de atendimento para pessoas com espondilite anquilosante, alteram o Programa Condomínio Seguro e criam diretrizes de articulação intersetorial para a EJA.",
+   "situacao": "Sancionadas entre 25 e 30/11/2026; ofícios despachados 'a imprimir' em 08/12/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Lei Geral do Concurso Público: emendas de redação e aprovação",
+   "ref": "PL 54-A/2023",
+   "autor": "Dep. Rodrigo Amorim e outros",
+   "ementa": "A Comissão de Redação propôs 13 emendas de redação, e o texto do vencido para a 2ª discussão foi republicado. O Plenário aprovou as emendas de redação e a redação do vencido na sessão extraordinária, e o projeto vai a autógrafo. Foram concedidas as coautorias de Carlos Macedo, Dionísio Lins e Delegado Carlos Augusto.",
+   "situacao": "Aprovado em 2ª discussão (08/12/2026); vai a autógrafo"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer oral da CCJ com substitutivo, aprovado",
+   "ref": "PL 8550/2026",
+   "autor": "Comissão de Orçamento (relator da CCJ: Dep. Rodrigo Amorim)",
+   "ementa": "Altera o sistema sancionatório do ICMS na Lei 2.657/1996. A CCJ acolheu as emendas 1, 2, 3, 5, 7, 11, 15, 17 e 42 e deu subemenda às emendas 6 e 10. O substitutivo trata de multas, reincidência, programas de conformidade e devedor contumaz.",
+   "situacao": "Substitutivo aprovado em discussão única, em regime de urgência; vai a autógrafo"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer oral da CCJ com substitutivo, aprovado",
+   "ref": "PL 8551/2026",
+   "autor": "Comissão de Orçamento (relatora da CCJ: Dep. Elika Takimoto)",
+   "ementa": "Reintegra e inclui mercadorias na substituição tributária do ICMS (ICMS-ST) e define a base de cálculo (PMPF e MVA). Mantém a suspensão do regime para água, cachaça, vinhos, sorvetes e outros itens, e preserva benefícios fiscais. Há regras de transição e de restituição.",
+   "situacao": "Substitutivo aprovado em discussão única, em regime de urgência; vai a autógrafo"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável (Comissão de Economia, Indústria e Comércio)",
+   "ref": "PL 4256/2024",
+   "autor": "Dep. Célia Jordão (relatora na Economia: Dep. Dani Balbi)",
+   "ementa": "Cria a política estadual de incentivo à descarbonização da frota marítima e dos portos, no âmbito da Economia do Mar. A CCJ aprovou 15 emendas que tornam as ações voluntárias e respeitam as competências da União. Dani Balbi acompanhou o parecer da CCJ.",
+   "situacao": "Aprovado em 1ª discussão com 5 emendas de plenário; retorna às comissões",
+   "temas": [
+    "ct"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada emitiu parecer pela Economia, acompanhando a CCJ. O projeto prevê fomento a pesquisa, inovação tecnológica e cooperação com universidades, e o foco principal é ambiental, por isso o tema ct fica na dúvida. Acompanhar os novos pareceres às emendas."
+   }
+  },
+  {
+   "grupo": "Indicações e requerimentos",
+   "tipo": "Requerimentos de urgência (deferidos)",
+   "ref": "PLs 8582 e 8583/2026; Indicação 713/2026; PRs 2888 e 2889/2026",
+   "autor": "Dep. Márcio Gualberto (PLs e Indicação) e Dep. Rosenverg Reis (PRs)",
+   "ementa": "Pedidos de urgência para os programas Território Seguro e Rio Soberano (segurança pública), para a Indicação 713/2026 e para duas Medalhas Tiradentes. Foram deferidos automaticamente (art. 127, §4º, RI) e despachados 'a imprimir'.",
+   "situacao": "Deferidos em 08/12/2026",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi consta entre os signatários de todos os cinco requerimentos. Não há tema do gabinete no conteúdo."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8604/2026",
+   "autor": "Dep. Chico Machado",
+   "ementa": "Isenta tarifas de estacionamento (público e privado de uso coletivo) para veículos que transportam pessoa com deficiência, incluindo TEA e deficiência oculta, com multa de 2.000 UFIR-RJ.",
+   "situacao": "A imprimir; às Comissões de CCJ, Pessoa com Deficiência, Economia e Orçamento"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8608/2026",
+   "autor": "Dep. Rosenverg Reis",
+   "ementa": "Altera a Lei 8.057/2018 para vedar a taxa de adoção de cães e gatos em qualquer forma, coibir a venda disfarçada de adoção, prever multa por animal e criar o selo 'Adoção Legal RJ'.",
+   "situacao": "A imprimir; às Comissões de CCJ, Proteção dos Animais, Defesa do Consumidor, Economia e Orçamento"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei (apresentação)",
+   "ref": "PL 8611/2026",
+   "autor": "Dep. Douglas Ruas",
+   "ementa": "Consolida o marco legal dos incentivos e benefícios fiscais e financeiro-fiscais de ICMS. Estabelece regras de concessão, acompanhamento anual, fruição, suspensão, repactuação e desenquadramento, e altera várias leis estaduais.",
+   "situacao": "A imprimir; às Comissões de CCJ, Economia, Tributação e Orçamento"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos de lei (apresentação)",
+   "ref": "PLs 8605, 8607, 8612, 8613 e 8614/2026",
+   "autor": "Deps. Felipinho Ravis, Rosenverg Reis e Márcio Gualberto",
+   "ementa": "O PL 8605 amplia a divulgação de licitações a microempresas, sem exigir cadastro prévio. O PL 8607 cria o Dia Estadual da Polícia Municipal (18/12). O PL 8612 veda capas de celular que imitem armas de fogo. O PL 8613 garante alimentação kosher a pacientes judeus em hospitais públicos. O PL 8614 cria o programa 'Cabo Sem Valor', de substituição progressiva de cobre nas redes estaduais.",
+   "situacao": "A imprimir, com despachos às comissões competentes"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos republicados por incorreções",
+   "ref": "PLs 54/2023, 4361/2024 e 5962/2025",
+   "autor": "Deps. Rodrigo Amorim; Luiz Paulo e outros; Dionísio Lins e Marcelo Dino",
+   "ementa": "Republicação dos despachos de projetos que saíram com incorreções no D.O. de 04/12/2026: Lei Geral do Concurso, IPVA e deficiência, e suspensão do direito de dirigir por abandono ou maus-tratos de animais.",
+   "situacao": "Republicados"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Projetos de resolução (apresentação)",
+   "ref": "PRs 2895 a 2911/2026",
+   "autor": "Deps. Samuel Malafaia, Jari Oliveira, Verônica Lima, Filipe Soares e Vinicius Cozzolino",
+   "ementa": "Doze Diplomas Russell Philip Shedd (PRs 2895 a 2906) a pastores e pastoras. Também há o Prêmio Chico Xavier (2907), o Prêmio Anna Nery da Saúde (2908), o Diploma Abdias do Nascimento ao DJ Diaz (2909) e Medalhas Tiradentes (2910 e 2911).",
+   "situacao": "A imprimir e à Comissão de Normas Internas e Proposições Externas"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Resoluções promulgadas",
+   "ref": "Resoluções 2594 a 2597/2026",
+   "autor": "Deps. Rosenverg Reis, Carlos Minc, Martha Rocha e Lucinha",
+   "ementa": "Medalha Tiradentes ao policial civil Luiz Eduardo Nunes de Oliveira (2594) e ao 3º Sgt PM Michael Jefferson Moraes Paiva (2597). Prêmio Baobá à Coalizão Negra por Direitos (2595) e Diploma José Alencar a Wilians Bittencourt Valente (2596).",
+   "situacao": "Promulgadas em 08/12/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Moções",
+   "ref": "Moções 3201 a 3218",
+   "autor": "Deps. Lilian Behring, Jari Oliveira, Munir Neto e Bruno Dauaire",
+   "ementa": "Moções honrosas, de aplausos e de congratulações a escoteiros, desbravadores, ao serviço Alô Alerj (25 anos), a profissionais de Educação Física e a policiais do 2º BPRv.",
+   "situacao": "Publicadas"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos aprovados em plenário",
+   "ref": "PLs 494/2023, 4065/2024, 4657-A/2025, 8434/2026 e 3226/2024",
+   "autor": "Diversos",
+   "ementa": "Foram aprovados o tempo estimado de espera no 0300 (494/2023), o Dia do Universal Socioeducativo (4065/2024), o programa de ensino de língua inglesa (4657-A/2025) e a utilidade pública do Instituto Fabio Ferreira Neto (8434/2026). Na sessão extraordinária foi aprovado o auxílio-adoção do programa 'Um Lar para Mim' (3226/2024). Todos vão a autógrafo.",
+   "situacao": "Aprovados em 08/12/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projetos aprovados em 1ª discussão",
+   "ref": "PLs 1059/2023 e 4361/2024",
+   "autor": "Deps. Felipinho Ravis e Giselle Monteiro (1059); Luiz Paulo, Claudio Caiado e outros (4361)",
+   "ementa": "O PL 1059/2023 trata de ingressos esportivos gratuitos para pessoas com TEA. O PL 4361/2024 atualiza o limite de isenção do IPVA para pessoas com deficiência. Ambos tiveram substitutivo da CCJ aprovado e vão à Redação do Vencido.",
+   "situacao": "Aprovados em 1ª discussão"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres e votações em 1ª discussão",
+   "ref": "PLs 500/2023, 5962/2025 e 6804/2025",
+   "autor": "Deps. Renato Machado, Dionísio Lins e Sarah Poncio",
+   "ementa": "O PL 500/2023 (material fresado de rodovias) recebeu 4 emendas e volta às comissões. O PL 5962/2025 (multa em dobro por abandono de animal com uso de veículo) foi aprovado com emendas da CCJ. O PL 6804/2025 (Carteira do Paciente Oncológico, com versão digital) foi aprovado com emendas. Os dois últimos vão à Redação do Vencido.",
+   "situacao": "Votados em 08/12/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto retirado de pauta (anexação)",
+   "ref": "PL 8080/2026",
+   "autor": "Deps. Vitor Junior e Carla Machado",
+   "ementa": "Estatuto Estadual de Apoio e Proteção das Mães, Famílias Atípicas e Pessoas Neurodivergentes. A CCJ deu parecer pela anexação ao PL 3362/2024 e a Presidência retirou o projeto de pauta.",
+   "situacao": "Retirado de pauta; será anexado ao PL 3362/2024",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de mães atípicas e cuidadoras. A tramitação passa a correr junto ao PL 3362/2024, que convém acompanhar."
+   }
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Discursos em plenário",
+   "ref": "Sessão ordinária de 08/12/2026",
+   "autor": "Dep. Dani Balbi e outros",
+   "ementa": "Dani Balbi denunciou a precarização na saúde (mudança do regime de contratação de médicos, OSS) e a situação do Colégio Estadual Prado Júnior (queda de muro e roubo de cabeamento). Elika Takimoto e outros pediram pauta para o PL 8522/2026 (vínculo regular de quem atende no SUS), e a Presidência prometeu ofícios à Fazenda e às secretarias.",
+   "situacao": "Registrado na ata",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Registra a fala da deputada em plenário. O PL 8522/2026, que a CCJ aprovou, deve entrar na pauta da próxima semana."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas de plenário",
+   "ref": "PL 4256/2024",
+   "autor": "Dep. Célia Jordão (emendas: Dep. Luiz Paulo)",
+   "ementa": "Emendas modificativas e aditivas ao projeto da Política Estadual de Incentivo à Descarbonização. Tratam de planos de descarbonização em portos e navegação, certificação voluntária, inovação tecnológica e eficiência energética com universidades e instituições de ciência e tecnologia, relatórios e indicadores.",
+   "situacao": "Emendas de plenário em 1ª discussão (tramitação ordinária)",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "As emendas preveem articulação com universidades e instituições de CT&I e pesquisa sobre combustíveis alternativos. Vale acompanhar a votação pelo foco em inovação."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas de plenário",
+   "ref": "PL 500/2023",
+   "autor": "Dep. Renato Machado (emendas: Dep. Luiz Paulo)",
+   "ementa": "Emendas ao projeto sobre o reaproveitamento do material fresado de recapeamento de rodovias estaduais, com oferta preferencial ao município de origem e registro e transparência das operações.",
+   "situacao": "Emendas de plenário em 1ª discussão (tramitação ordinária)"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer CCJ (contrário ao tema)",
+   "ref": "PL 4345/2024",
+   "autor": "Dep. Rodrigo Amorim (relator: Dep. Fred Pacheco)",
+   "ementa": "Proíbe a substituição das comemorações do Dia das Mães e do Dia dos Pais por Dia da Família nas escolas públicas e privadas. A CCJ aprovou parecer pela constitucionalidade, com voto divergente (inconstitucionalidade) de Elika Takimoto, acompanhada por Luiz Paulo.",
+   "situacao": "Aprovado na CCJ em 8/12/2026 (12ª Reunião Extraordinária)",
+   "temas": [
+    "lgbt"
+   ],
+   "notas": {
+    "dani": "O projeto tende a restringir o reconhecimento da diversidade de arranjos familiares, incluindo famílias LGBTQIA+, nas escolas. Vale acompanhar a tramitação nas comissões de mérito."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer CCJ (juridicidade)",
+   "ref": "PL 7829/2026",
+   "autor": "Dep. Vitor Junior (relatora: Dep. Sarah Poncio)",
+   "ementa": "Inclui a Cavalgada Feminina Fivela e Fofoca, de Santa Maria Madalena, no calendário oficial do estado (maio). O evento nasceu da mobilização de mulheres para fortalecer a participação feminina nas cavalgadas.",
+   "situacao": "Aprovado na CCJ em 8/12/2026, pela juridicidade",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Marcado por valorizar a participação feminina em tradição rural; o tema é periférico para a pauta de mulheres."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres CCJ (12ª Reunião Extraordinária)",
+   "ref": "PLs 5951/2022, 887/2023, 3210/2024, 3362/2024, 4069/2024, 4522/2024, 5743/2025, 7099/2026, 7481/2026, 7506/2026, 7596/2026, 7620/2026, 7625/2026, 7690/2026, 7755/2026, 8125/2026, 8157/2026, 8602/2026, 8603/2026",
+   "autor": "Vários",
+   "ementa": "A CCJ aprovou pareceres favoráveis à constitucionalidade, legalidade ou juridicidade. Entre eles: selo Amigo do Consumidor, meia-entrada e Lei de Inclusão da PCD, cadastro restritivo, escolas baseadas na natureza, Dia do Cão Bombeiro, Dia do Neurocirurgião, direitos dos animais, meia-entrada em corridas de rua e Atleta Fluminense em Destaque (voto divergente de Elika e Luiz Paulo). Houve ainda parecer contrário à emenda ao PL 887/2023 (Maracanãzinho).",
+   "situacao": "Aprovados em 8/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer CCJ (constitucionalidade)",
+   "ref": "PL 7802/2026",
+   "autor": "Dep. Alexandre Knoploch (relator: Dep. Rodrigo Amorim)",
+   "ementa": "Cria a Agência de Combate e Inteligência ao Narcoterrorismo (AGECINT), autarquia vinculada ao Gabinete do Governador. Aprovada a constitucionalidade, com voto divergente de Luiz Paulo, acompanhado por Elika Takimoto, pela transformação em indicação legislativa.",
+   "situacao": "Aprovado na CCJ em 8/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer CCJ com emendas e substitutivo",
+   "ref": "PL 8478/2026",
+   "autor": "Dep. Rodrigo Amorim (relator: Dep. Fred Pacheco)",
+   "ementa": "Dia Estadual do Vinho no calendário oficial. O parecer pela legalidade, com emendas, conclui por substitutivo que passa a se chamar Dia Estadual do Vinho da Serra do Rio, da Cadeia Produtiva da Uva e do Enoturismo (1º de junho).",
+   "situacao": "Aprovado na CCJ em 8/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer CCJ favorável com emendas",
+   "ref": "PL 8522/2026",
+   "autor": "Dep. Elika Takimoto (relator: Dep. Luiz Paulo)",
+   "ementa": "Dispõe sobre os vínculos dos profissionais de assistência em contratos e parcerias da SES e da Fundação Saúde e revoga a Lei 9.314/2021. O parecer pela legalidade traz 7 emendas, que admitem serviços técnicos autônomos e cooperativas e ajustam as sanções e a transição dos contratos.",
+   "situacao": "Aprovado na CCJ em 8/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 2912/2024",
+   "autor": "Dep. Dani Monteiro (relator: Dep. Professor Josemar)",
+   "ementa": "Cria o Selo Empresa Amiga da População Trans e Travesti, que reconhece empresas que contratam pessoas trans e apoiam ações em defesa dos direitos dessa população. A Comissão de Combate às Discriminações aprovou o parecer favorável.",
+   "situacao": "Aprovado em 24/11/2026 (1ª Reunião Ordinária)",
+   "temas": [
+    "lgbt"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Pauta LGBTQIA+ com parecer favorável; a deputada assina o parecer como suplente da comissão. Acompanhar o andamento para votação em plenário."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres favoráveis (Comissão de Combate às Discriminações)",
+   "ref": "PLs 5036/2021, 6204/2022, 599/2023, 745/2023, 1602/2023, 2000/2023, 2017/2023, 3223/2024, 3250/2024, 3723/2024, 4541/2024, 6017/2025, 7020/2026, 7089/2026, 7450/2026",
+   "autor": "Vários",
+   "ementa": "Pareceres aprovados em 24/11/2026. Favoráveis: Dia da Afrikerança, Fé que Acolhe, violência escolar, combate ao blackface, Lei Léa Garcia (com emenda de 30% de vagas para negros), Semana da Diversidade Religiosa, passinho, festa de Iemanjá, agenesia de membros, Juventude Negra Viva e Selo Gastronomia e Axé. Contrário às emendas 1 a 5 ao PL 6204/2022 (religiões de matriz africana).",
+   "situacao": "Aprovados na 1ª Reunião Ordinária",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi assina as conclusões como suplente da comissão."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Ata de reunião",
+   "ref": "Comissão de Ciência e Tecnologia, 1ª Reunião Ordinária",
+   "autor": "Dep. Elika Takimoto (presidenta); Dep. Dani Balbi (vice-presidenta)",
+   "ementa": "Em 25/11/2026, em formato digital, foram aprovados por unanimidade todos os pareceres em bloco e o tema de audiência pública. Dani Balbi relatou 5 pareceres favoráveis (incluindo emendas de plenário ao PL 1650/2019) e 6 favoráveis com emendas da CCJ.",
+   "situacao": "Ata publicada",
+   "temas": [
+    "ct"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada é relatora de 11 proposições aprovadas na comissão. O parecer sobre as emendas ao PL 1650/2019 segue para a pauta de plenário."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Outras relatorias de Dani Balbi",
+   "ref": "PLs 3770/2024, 2756/2023, 3114/2024, 1009/2023; emendas ao PL 1650/2019; PLs 2839/2020, 6524/2025, 4812/2025, 842/2023, 1227/2023, 4090/2024",
+   "autor": "Autores não informados na ata",
+   "ementa": "Pareceres de Dani Balbi aprovados na Comissão de Ciência e Tecnologia. Favoráveis: PLs 3770/2024, 2756/2023, 3114/2024, 1009/2023 e emendas ao PL 1650/2019. Favoráveis com emendas da CCJ: PLs 2839/2020, 6524/2025, 4812/2025, 842/2023, 1227/2023 e 4090/2024.",
+   "situacao": "Aprovados em 25/11/2026",
+   "temas": [
+    "ct"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Relatorias próprias da deputada, na área de CT&I."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Audiência pública aprovada",
+   "autor": "Comissão de Ciência e Tecnologia (Dep. Elika Takimoto)",
+   "ementa": "Aprovado o tema da audiência: O papel estratégico da Ciência, Tecnologia e Inovação no Estado do Rio de Janeiro: atualidades e desafios. Data, hora e local não informados.",
+   "situacao": "Tema aprovado por unanimidade em 25/11/2026",
+   "temas": [
+    "ct"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Como vice-presidenta da comissão, a deputada pode acompanhar a definição de data e convidados."
+   },
+   "audiencia_publica": true
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Ata de reunião",
+   "ref": "Comissão Especial das Favelas e Periferias, 5ª Reunião Ordinária",
+   "autor": "Dep. Renata Souza (presidenta); Dep. Dani Balbi (vice-presidenta)",
+   "ementa": "Em 1/12/2026, por meios digitais, foram aprovados o Relatório Final da comissão e a realização de reunião de encerramento com apresentação do relatório. O relator é o Dep. Flávio Serafini.",
+   "situacao": "Aprovados",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada integra a comissão como vice-presidenta. Acompanhar a reunião de encerramento."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião de comissão",
+   "ref": "CCJ, 13ª Reunião Extraordinária",
+   "autor": "Dep. Rodrigo Amorim (presidente)",
+   "ementa": "Dia 9/12/2026, às 10h55, sala 1809 do Edifício Lúcio Costa. Pauta com 49 pareceres, entre eles os PLs 6231/2025 e 7300/2026, de autoria da deputada Dani Balbi.",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dois projetos da deputada estão na pauta: PL 6231/2025 e PL 7300/2026. A pauta inclui também o PL 8261/2026, que restringe o debate sobre sexualidade nas escolas."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta CCJ (projeto de Dani Balbi)",
+   "ref": "PL 6231/2025",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Elika Takimoto)",
+   "ementa": "Institui a Política Estadual de Abrigamento Digno para Pessoas Trans e Travestis em situação de vulnerabilidade.",
+   "situacao": "Na pauta da CCJ de 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de autoria da deputada. Acompanhar o resultado da votação na CCJ."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta CCJ (projeto de Dani Balbi)",
+   "ref": "PL 7300/2026",
+   "autor": "Dep. Dani Balbi (relator: Dep. Marcelo Dino)",
+   "ementa": "Institui medidas de combate à misoginia no estado do Rio de Janeiro.",
+   "situacao": "Na pauta da CCJ de 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto de autoria da deputada. Acompanhar a votação do parecer na CCJ."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 8261/2026",
+   "autor": "Dep. Anderson Moraes (relator: Dep. Marcelo Dino)",
+   "ementa": "Dispõe sobre os limites da abordagem de temas relacionados à sexualidade nas instituições de ensino do sistema estadual e estabelece diretrizes de proteção da formação moral dos alunos.",
+   "situacao": "Na pauta da CCJ de 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "notas": {
+    "dani": "A proposta limita o conteúdo sobre sexualidade nas escolas, o que pode atingir educação sobre diversidade e identidade de gênero. Convém monitorar a votação na CCJ."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 4689/2025",
+   "autor": "Dep. Danniel Librelon (relator: Dep. Marcelo Dino)",
+   "ementa": "Torna obrigatória a divulgação do aplicativo Rede Mulher nas faturas e nos sites das concessionárias de energia, gás, telefonia e TV por assinatura.",
+   "situacao": "Na pauta da CCJ de 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Medida de enfrentamento à violência contra a mulher, de interesse do gabinete."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta CCJ",
+   "ref": "PL 4959/2025",
+   "autor": "Dep. Rosenverg Reis (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Obriga empresas de tecnologia, plataformas digitais e aplicativos a manterem sede física no estado.",
+   "situacao": "Na pauta da CCJ de 9/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Marcado por tratar de regulação de empresas de tecnologia e plataformas digitais."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião de comissão",
+   "ref": "Comissão de Segurança Pública, 5ª Reunião Extraordinária",
+   "autor": "Dep. Márcio Gualberto (presidente)",
+   "ementa": "Dia 11/12/2026 (sexta-feira), às 11h, por meios digitais. Pauta: distribuição de proposições e 12 itens para parecer, entre projetos e emendas de plenário.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Pauta Segurança Pública",
+   "ref": "PL 7219/2026",
+   "autor": "Dep. Vitor Junior (relator: Dep. Márcio Gualberto)",
+   "ementa": "Altera a Lei 9.014/2020 sobre a comunicação de ocorrências ou indícios de violência doméstica e familiar nas dependências de condomínios residenciais.",
+   "situacao": "Na pauta de 11/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Trata do enfrentamento à violência doméstica, tema da pauta de mulheres."
+   }
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Ato do Presidente",
+   "ref": "Ato E/GP 28/2026",
+   "autor": "Dep. Douglas Ruas",
+   "ementa": "Designa o Deputado Júlio Rocha como membro titular da Comissão de Turismo.",
+   "situacao": "Publicado em 8/12/2026"
+  },
+  {
+   "grupo": "Atos da Mesa",
+   "tipo": "Ato da Mesa",
+   "ref": "Ato E/MD 4673/2026",
+   "autor": "Mesa Diretora",
+   "ementa": "Torna sem efeito o Ato E/MD 4388/2026.",
+   "situacao": "Publicado em 8/12/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Portaria do Diretor-Geral",
+   "ref": "Portaria E/DG 472/2026",
+   "autor": "Diretor-Geral",
+   "ementa": "Cessa o efeito das Portarias E/DG 084/2024, 085/2024, 086/2024 e 222/2024, a pedido da Presidência.",
+   "situacao": "Publicada em 8/12/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Edital de concurso",
+   "ref": "Concurso Especialista Legislativo (Edital 01/2025)",
+   "autor": "FGV e Mesa Diretora",
+   "ementa": "Divulga o resultado preliminar da perícia médica de candidatos com deficiência (enquadrado ou ausente). Prazo de recurso de 2 dias úteis a partir da divulgação.",
+   "situacao": "Resultado preliminar"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Presença em sessão",
+   "ref": "30ª Sessão Extraordinária, 8/12/2026",
+   "autor": "Plenário",
+   "ementa": "Relação de parlamentares presentes na sessão, que inclui a Deputada Dani Balbi. Encerrada às 16h40.",
+   "situacao": "Registrada",
+   "gabinetes": [
+    "dani"
+   ]
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "nomeacao",
+   "nome": "ANNA CLARA DA SILVA GUIZI",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "João Paulo de Souza Soares",
+   "ato": "Ato E/MD 4672/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JUAN HENRIQUES DO NASCIMENTO BARBOSA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Jorge Luis de Souza Machado",
+   "ato": "Ato E/MD 4674/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LUANA CRISTINA BORSATO MONTEIRO",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Departamento de Assistência Médica",
+   "vaga_de": "Paulo César Fierro Felicio",
+   "ato": "Ato E/MD 4675/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "SARAH GUARNIER DE OLIVEIRA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Constituição e Justiça - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4676/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "EMANUELLE GOMES DE ALMEIDA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Constituição e Justiça - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "vaga_de": "Sarah Guarnier de Oliveira",
+   "ato": "Ato E/MD 4677/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LEONARDO PESSANHA FERREIRA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Ana Flávia Barbosa Pereira",
+   "ato": "Ato E/MD 4659/2026"
+  }
+ ]
+}

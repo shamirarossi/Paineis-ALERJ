@@ -1,6 +1,76 @@
 {
- "atualizado": "2026-12-08T11:11:25+00:00",
+ "atualizado": "2026-12-09T11:13:12+00:00",
  "atos": [
+  {
+   "acao": "nomeacao",
+   "nome": "ANNA CLARA DA SILVA GUIZI",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "João Paulo de Souza Soares",
+   "ato": "Ato E/MD 4672/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JUAN HENRIQUES DO NASCIMENTO BARBOSA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Jorge Luis de Souza Machado",
+   "ato": "Ato E/MD 4674/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LUANA CRISTINA BORSATO MONTEIRO",
+   "cargo": "Assistente VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Departamento de Assistência Médica",
+   "vaga_de": "Paulo César Fierro Felicio",
+   "ato": "Ato E/MD 4675/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "SARAH GUARNIER DE OLIVEIRA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Constituição e Justiça - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4676/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "EMANUELLE GOMES DE ALMEIDA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Constituição e Justiça - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "vaga_de": "Sarah Guarnier de Oliveira",
+   "ato": "Ato E/MD 4677/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "LEONARDO PESSANHA FERREIRA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Guilherme Schleder",
+   "deputado": "Guilherme Schleder",
+   "vaga_de": "Ana Flávia Barbosa Pereira",
+   "ato": "Ato E/MD 4659/2026",
+   "edicaoId": "2026-12-09",
+   "data": "2026-12-09"
+  },
   {
    "acao": "nomeacao",
    "nome": "ARICLENES DE SOUZA LIMA",
