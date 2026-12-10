@@ -4,47 +4,84 @@
   "Sessão Ordinária · 10h30",
   "Sessão Extraordinária · 14h05"
  ],
- "atualizadaSite": "04/12/2026 às 17h26",
- "lidoEm": "2026-12-04T22:06:15+00:00",
- "hash": "cb1c248ba938e173",
+ "atualizadaSite": "09/12/2026 às 15h00",
+ "lidoEm": "2026-12-10T01:10:16+00:00",
+ "hash": "599b9f744e681fe8",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/pauta/?op=D&data=2026;12;10",
  "itens": [
   {
    "ordem": "1º",
    "sessao": "Sessão Ordinária · 10h30",
    "tipo": "Projeto de Lei",
-   "ref": "PL 6430-A/2025",
-   "autor": "Deputado Alexandre Knoploch",
-   "ementa": "Obriga estabelecimentos comerciais a oferecer protetor adesivo anti-adulteração (tamper-evident) em bebidas servidas ao consumidor no estado do Rio de Janeiro.",
-   "fase": "2ª discussão · redação do vencido, assim emendada · tramitação ordinária",
-   "categorias": [],
-   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYzE0NDkzNTRkODNmODk5NzAzMjU4ZTI5MDA1ZTNkYjM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2NDMw&"
+   "ref": "PL 8571/2026 (Mensagem 26/2026)",
+   "autor": "Poder Executivo",
+   "ementa": "Altera a Lei estadual nº 7.174/2015 para adequá-la ao art. 16 da Emenda Constitucional nº 132/2023 e aos arts. 158 e 159 da Lei Complementar federal nº 227/2026.",
+   "fase": "discussão única · regime de urgência",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "executivo": true,
+   "nota": "Projeto do Executivo em urgência, ligado à reforma tributária, ainda sem nenhum parecer. A equipe deve ler o texto e definir a orientação de voto da bancada.",
+   "categorias": [
+    "executivo"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMjFhYzNkZjg3YzFkYWE3ODAzMjU4ZWJiMDA3NDdiNmM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTcx&"
   },
   {
    "ordem": "2º",
    "sessao": "Sessão Ordinária · 10h30",
    "tipo": "Projeto de Lei",
+   "ref": "PL 8507/2026",
+   "autor": "Deputado Douglas Ruas",
+   "ementa": "Isenta do IPVA motocicletas, motonetas e ciclomotores de até 180 cilindradas licenciados no Estado do Rio de Janeiro.",
+   "fase": "discussão única · regime de urgência",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Transportes",
+    "Tributação, Controle da Arrecadação Estadual e de Fiscalização dos Tributos Estaduais",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvOGZjY2ViOGUwMzE0ZGY3NTAzMjU4ZWIyMDA1ZTE5NjU/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTA3&"
+  },
+  {
+   "ordem": "3º",
+   "sessao": "Sessão Ordinária · 10h30",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 6430-A/2025",
+   "autor": "Deputado Alexandre Knoploch",
+   "ementa": "Obriga estabelecimentos comerciais a oferecer protetor adesivo anti-adulteração (tamper-evident) em bebidas servidas ao consumidor.",
+   "fase": "2ª discussão · redação do vencido, assim emendada · tramitação ordinária",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYzE0NDkzNTRkODNmODk5NzAzMjU4ZTI5MDA1ZTNkYjM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2NDMw&"
+  },
+  {
+   "ordem": "4º",
+   "sessao": "Sessão Ordinária · 10h30",
+   "tipo": "Projeto de Lei",
    "ref": "PL 7834/2026",
    "autor": "Deputada Giselle Monteiro",
-   "ementa": "Altera o anexo da Lei 5.645/2010 para incluir o Dia da Mãe Solo no calendário oficial do estado do Rio de Janeiro.",
+   "ementa": "Inclui o Dia da Mãe Solo no calendário oficial do Estado, alterando o anexo da Lei nº 5.645/2010.",
    "fase": "2ª discussão · tramitação ordinária",
    "temas": [
     "mulheres"
    ],
-   "nota": "Trata de maternidade e mães solo, tema do gabinete. Acompanhar a votação e avaliar orientar voto favorável da bancada.",
+   "nota": "Trata de maternidade e mães solo, tema do gabinete. Vale acompanhar e orientar voto favorável.",
    "categorias": [
     "pautas"
    ],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYTc3MmUzMjg2NzlmZjU2MTAzMjU4ZTEzMDA0ODhiNzQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA3ODM0&"
   },
   {
-   "ordem": "3º",
+   "ordem": "5º",
    "sessao": "Sessão Ordinária · 10h30",
    "tipo": "Projeto de Lei",
    "ref": "PL 293/2023",
    "autor": "Deputada Martha Rocha",
-   "ementa": "Garante prioridade de matrícula, na unidade de ensino onde o responsável legal está lotado, aos filhos ou menores sob guarda de professores e funcionários de escolas da rede pública estadual.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Garante prioridade de matrícula, na unidade onde o responsável está lotado, aos filhos ou menores sob guarda de professores e funcionários da rede pública estadual.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: constitucionalidade, com emenda; Educação: favorável, com a emenda da CCJ; Servidores Públicos: favorável",
    "pendente_de": [
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
@@ -53,13 +90,13 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNDk1YzdiYTcyZjJmNGNiMzAzMjU4OTY0MDA2NGM5YTk/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwMjkz&"
   },
   {
-   "ordem": "4º",
+   "ordem": "6º",
    "sessao": "Sessão Ordinária · 10h30",
    "tipo": "Projeto de Lei",
    "ref": "PL 6554/2025",
    "autor": "Deputados Tia Ju, Danniel Librelon e Carlos Macedo",
-   "ementa": "Altera a Lei 5.645/2010 para incluir a \"Semana Estadual do Mega Help\" no calendário oficial do estado do Rio de Janeiro.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Inclui a \"Semana Estadual do Mega Help\" no calendário oficial do Estado, alterando a Lei nº 5.645/2010.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pendente_de": [
     "Constituição e Justiça",
     "Assuntos da Criança, do Adolescente e do Idoso"
@@ -71,6 +108,41 @@
    "ordem": "1º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
+   "ref": "PL 8552/2026",
+   "autor": "Comissão de Orçamento, Finanças, Fiscalização Financeira e Controle",
+   "ementa": "Fixa, sem aumento de despesa, os subsídios do Governador, do Vice-Governador, dos Secretários e dos Subsecretários de Estado.",
+   "fase": "discussão única · regime de urgência",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMTI3YmJmNTU0NmJjYzhhYjAzMjU4ZWJhMDA1MTNmOTY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTUy&"
+  },
+  {
+   "ordem": "2º",
+   "sessao": "Sessão Extraordinária · 14h05",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 8576/2026",
+   "autor": "Deputado Gustavo Tutuca",
+   "ementa": "Autoriza a prorrogação excepcional da vigência do edital do Processo Seletivo Simplificado nº 001/2022 da Fundação Teatro Municipal do Rio de Janeiro e dos contratos temporários dele derivados.",
+   "fase": "discussão única · regime de urgência",
+   "pendente_de": [
+    "Constituição e Justiça",
+    "Cultura",
+    "Trabalho, Legislação Social e Seguridade Social",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "nota": "Está pendente de parecer da Comissão de Trabalho, presidida pela deputada, e trata de contratos temporários. Preparar parecer em plenário.",
+   "categorias": [
+    "comissoes"
+   ],
+   "comissoes_alvo": [
+    "Trabalho",
+    "Cultura"
+   ],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvN2I5N2E3N2I4NDA5OTRmMDAzMjU4ZWMwMDA1NzI0OGY/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4NTc2&"
+  },
+  {
+   "ordem": "3º",
+   "sessao": "Sessão Extraordinária · 14h05",
+   "tipo": "Projeto de Lei",
    "ref": "PL 1470-A/2023",
    "autor": "Deputado Yuri Moura",
    "ementa": "Dispõe sobre o Programa de Publicidade e Propaganda dos Polos de Moda e Gastronômicos do Município de Petrópolis.",
@@ -79,24 +151,36 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvM2JiNWMyZmU5NjlkNzM4ZjAzMjU4ZWMxMDA3MDg5NzE/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAxNDcw&"
   },
   {
-   "ordem": "2º",
+   "ordem": "4º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 549/2023",
    "autor": "Deputado Rodrigo Amorim",
-   "ementa": "Cria o programa \"Gestão Comunitária das Escolas\" na rede estadual de ensino do Rio de Janeiro.",
+   "ementa": "Cria o Programa \"Gestão Comunitária das Escolas\" na rede estadual de ensino.",
    "fase": "1ª discussão · tramitação ordinária",
-   "pareceres": "CCJ: constitucionalidade; Educação: favorável, com voto em separado favorável com emendas do Dep. Vitor Junior; Criança, Adolescente e Idoso, Esporte e Lazer, Cultura e Segurança Alimentar: favoráveis; Orçamento: favorável, com emenda; novo parecer da CCJ à emenda do Orçamento: favorável",
+   "pareceres": "CCJ: constitucionalidade (novo parecer favorável à emenda da Comissão de Orçamento); Educação: favorável, com voto em separado favorável com emendas do Dep. Vitor Junior; Criança, Esporte, Cultura e Segurança Alimentar: favoráveis; Orçamento: favorável, com emenda",
    "categorias": [],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZTA1NzllNDI3MmY3NTgyNzAzMjU4OTgwMDA0ZDExNDI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNTQ5&"
   },
   {
-   "ordem": "3º",
+   "ordem": "5º",
+   "sessao": "Sessão Extraordinária · 14h05",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 4319/2024",
+   "autor": "Deputada Verônica Lima",
+   "ementa": "Altera a Lei nº 7.035/2015 (Sistema Estadual de Cultura) para incluir o inciso IV no artigo 39.",
+   "fase": "1ª discussão · tramitação ordinária",
+   "pareceres": "CCJ: constitucionalidade, com emendas; Cultura: favorável, com as emendas da CCJ; Assuntos Municipais: favorável; Orçamento: favorável, com as emendas da CCJ",
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYzFkZmFkYzdjYWIzNmI3NjAzMjU4YmJlMDA0ZjJjYTA/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0MzE5&"
+  },
+  {
+   "ordem": "6º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Resolução",
    "ref": "PR 2808/2026",
    "autor": "Deputada Tia Ju",
-   "ementa": "Concede a Medalha Tiradentes e o respectivo diploma ao senhor Gleison de Figueiredo Dantas.",
+   "ementa": "Concede a Medalha Tiradentes e o respectivo diploma ao Sr. Gleison de Figueiredo Dantas.",
    "fase": "discussão única",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
@@ -104,7 +188,7 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZmZmN2FkYWM3NjQ3ZGQwYjAzMjU4ZThmMDA1NzUxMGQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODA4&"
   },
   {
-   "ordem": "4º",
+   "ordem": "7º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Resolução",
    "ref": "PR 2811/2026",
@@ -117,12 +201,12 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNWU4NjI4ZDE1MTkxOTg4NTAzMjU4ZThmMDA2MDY3YzQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODEx&"
   },
   {
-   "ordem": "5º",
+   "ordem": "8º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Resolução",
    "ref": "PR 2840/2026",
    "autor": "Deputada Lucinha",
-   "ementa": "Concede a Medalha Tiradentes ao 2º sargento da Polícia Militar Hugo Humberto Pinheiro.",
+   "ementa": "Concede a Medalha Tiradentes ao 2º Sargento da Polícia Militar Hugo Humberto Pinheiro.",
    "fase": "discussão única",
    "pareceres": "Normas Internas e Proposições Externas: favorável",
    "premio": true,
@@ -130,7 +214,7 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNzZhM2UyNGJiYjU4MTk5NjAzMjU4ZWE0MDA1N2I1OWM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODQw&"
   },
   {
-   "ordem": "6º",
+   "ordem": "9º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Resolução",
    "ref": "PR 2843/2026",
@@ -143,7 +227,7 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZDMwZjMwOTRmNWRlZjI2NDAzMjU4ZWE1MDA2Yzk0Mzg/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODQz&"
   },
   {
-   "ordem": "7º",
+   "ordem": "10º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Resolução",
    "ref": "PR 2853/2026",
@@ -156,21 +240,21 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZGIwNTIyMGRiOTAyNjY1ZDAzMjU4ZWFjMDA2ZWQxMmI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwNTAyODUz&"
   },
   {
-   "ordem": "8º",
+   "ordem": "11º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 213/2023",
    "autor": "Deputados Renata Souza e Vitor Junior",
-   "ementa": "Institui o Programa Cozinha Solidária, de distribuição de alimentação gratuita preferencialmente à população em vulnerabilidade e risco social, incluindo pessoas em situação de rua, com foco em segurança alimentar e nutricional e assistência social.",
-   "fase": "em votação · 1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 3º do art. 47 do Regimento",
-   "pareceres": "CCJ: constitucionalidade, com emenda; Direitos Humanos e Cidadania: favorável; Segurança Alimentar: favorável, com emendas; Saúde: favorável, com as emendas da CCJ; Agricultura: favorável, com as emendas da CCJ; Orçamento: favorável; novo parecer da CCJ às emendas da Segurança Alimentar: favorável",
+   "ementa": "Institui o Programa Cozinha Solidária, de distribuição gratuita de alimentação a pessoas em vulnerabilidade e risco social, incluindo a população em situação de rua, com foco em segurança alimentar e dignidade humana.",
+   "fase": "em votação · 1ª discussão · tramitação ordinária · incluído conforme § 3º do art. 47 do Regimento",
+   "pareceres": "CCJ: constitucionalidade, com emenda (novo parecer favorável às emendas da Segurança Alimentar); Direitos Humanos: favorável; Segurança Alimentar: favorável, com emendas; Saúde e Agricultura: favoráveis, com as emendas da CCJ; Orçamento: favorável",
    "pendente_de": [
     "Constituição e Justiça",
     "Defesa dos Direitos Humanos e Cidadania",
     "Saúde",
     "Segurança Alimentar",
     "Agricultura, Pecuária e Políticas Rural, Agrária e Pesqueira",
-    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+    "Orçamento, Finanças, Fiscalização Financeira e Controle (às emendas de plenário)"
    ],
    "categorias": [
     "comissoes"
@@ -181,13 +265,13 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMmJiY2Q5NjI3MzQ3MTM2ZDAzMjU4OTU2MDA2N2IyZjM/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwMjEz&"
   },
   {
-   "ordem": "9º",
+   "ordem": "12º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 737/2023",
    "autor": "Deputada Elika Takimoto",
-   "ementa": "Modifica a Lei estadual 5.402/2009 para ampliar a possibilidade de retirar o acesso à posse ou porte de armas de agressores de mulheres.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Modifica a Lei estadual nº 5.402/2009 para ampliar a possibilidade de retirar o acesso à posse ou porte de armas de agressores de mulheres.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: legalidade; Direitos da Mulher: favorável; Servidores Públicos: favorável",
    "pendente_de": [
     "Segurança Pública e Assuntos de Polícia"
@@ -195,26 +279,26 @@
    "temas": [
     "mulheres"
    ],
-   "nota": "Projeto de enfrentamento à violência contra a mulher, tema prioritário do gabinete. Acompanhar a votação e orientar voto favorável da bancada.",
+   "nota": "Projeto de proteção às mulheres contra a violência, tema central do gabinete. Pendente só da Segurança Pública; acompanhar e orientar voto favorável.",
    "categorias": [
     "pautas"
    ],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvM2RjMTUzMjA3NjFmZmMwODAzMjU4OTkwMDA1ZjQ3Nzc/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAwNzM3&"
   },
   {
-   "ordem": "10º",
+   "ordem": "13º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 1701/2023",
    "autor": "Deputado Renato Machado",
-   "ementa": "Obriga a instalação de placas informativas sobre o abandono de animais em rodovias estaduais.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
-   "pareceres": "CCJ: constitucionalidade, com emendas; Defesa e Proteção dos Animais: favorável, com as emendas da CCJ; Transportes: favorável, com as emendas da CCJ",
+   "ementa": "Obriga a instalação de placas informativas sobre o abandono de animais nas rodovias estaduais.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
+   "pareceres": "CCJ: constitucionalidade, com emendas; Defesa e Proteção dos Animais e Transportes: favoráveis, com as emendas da CCJ",
    "pendente_de": [
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Falta parecer da Comissão de Economia, Indústria e Comércio. Verificar se haverá parecer em plenário.",
+   "nota": "Pendente de parecer da Comissão de Economia. Acompanhar a tramitação.",
    "categorias": [
     "comissoes"
    ],
@@ -224,20 +308,20 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvY2VlMTgyN2JlYmI2ZDhhMjAzMjU4YTA2MDA1MGVkNTE/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjMwMzAxNzAx&"
   },
   {
-   "ordem": "11º",
+   "ordem": "14º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 4290/2024",
    "autor": "Deputada Carla Machado",
-   "ementa": "Obriga a transparência nas informações fornecidas aos consumidores pelos planos de saúde no estado do Rio de Janeiro.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Obriga transparência nas informações fornecidas aos consumidores pelos planos de saúde no Estado do Rio de Janeiro.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: constitucionalidade; Saúde: favorável",
    "pendente_de": [
     "Defesa do Consumidor",
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Falta parecer da Comissão de Economia, Indústria e Comércio. Verificar se haverá parecer em plenário.",
+   "nota": "Pendente de parecer da Comissão de Economia. Acompanhar a tramitação.",
    "categorias": [
     "comissoes"
    ],
@@ -247,13 +331,13 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZTgxODIzYjJiYzkyMTRhNjAzMjU4YmI4MDA2MGVhN2Q/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjQwMzA0Mjkw&"
   },
   {
-   "ordem": "12º",
+   "ordem": "15º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 6776/2025",
    "autor": "Deputada Sarah Poncio",
    "ementa": "Institui o Estatuto da Mulher Fluminense, consolidando normas de promoção, proteção e garantia dos direitos das mulheres.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: constitucionalidade, com emendas",
    "pendente_de": [
     "Defesa dos Direitos da Mulher",
@@ -272,7 +356,7 @@
    "temas": [
     "mulheres"
    ],
-   "nota": "Estatuto amplo sobre direitos das mulheres, com parecer pendente na Comissão de Trabalho, presidida pela deputada, e na de Cultura. Preparar parecer em plenário e analisar o conteúdo do texto e das emendas da CCJ.",
+   "nota": "Estatuto amplo sobre direitos das mulheres, com parecer pendente da Comissão de Trabalho e de outras comissões. Preparar parecer em plenário e analisar o texto e as emendas da CCJ.",
    "categorias": [
     "pautas",
     "comissoes"
@@ -284,13 +368,29 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYjlmYTVjZWNiYTg4ZjgxYjAzMjU4ZDQ3MDA1ZDM4YWU/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2Nzc2&"
   },
   {
-   "ordem": "13º",
+   "ordem": "16º",
+   "sessao": "Sessão Extraordinária · 14h05",
+   "tipo": "Projeto de Lei",
+   "ref": "PL 6790/2025",
+   "autor": "Deputada Sarah Poncio",
+   "ementa": "Institui o símbolo estadual de identificação da pessoa com doença autoimune e o uso de cordão de identificação.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
+   "pareceres": "CCJ: constitucionalidade, com emenda",
+   "pendente_de": [
+    "Saúde",
+    "Orçamento, Finanças, Fiscalização Financeira e Controle"
+   ],
+   "categorias": [],
+   "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvMzE2OTkxNWM3MGVkN2ZmZTAzMjU4ZDRjMDA1YzY1ZWI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjUwMzA2Nzkw&"
+  },
+  {
+   "ordem": "17º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 8036/2026",
    "autor": "Deputada Marina do MST",
-   "ementa": "Institui a Política Estadual de Estoques Reguladores de Alimentos da Agricultura Familiar e da Economia Popular no estado do Rio de Janeiro.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Institui a Política Estadual de Estoques Reguladores de Alimentos da Agricultura Familiar e da Economia Popular.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: constitucionalidade, com emendas",
    "pendente_de": [
     "Agricultura, Pecuária e Políticas Rural, Agrária e Pesqueira",
@@ -298,7 +398,7 @@
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Falta parecer da Comissão de Economia, Indústria e Comércio. Verificar se haverá parecer em plenário.",
+   "nota": "Pendente de parecer da Comissão de Economia. Acompanhar a tramitação.",
    "categorias": [
     "comissoes"
    ],
@@ -309,13 +409,13 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvZmJjNmUwNGRiZDdmNThkMDAzMjU4ZTQ5MDA1MGEyZTI/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4MDM2&"
   },
   {
-   "ordem": "14º",
+   "ordem": "18º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 8087/2026",
    "autor": "Deputada Zeidan",
-   "ementa": "Institui a campanha de conscientização para combate da violência vicária e do vicaricídio no estado do Rio de Janeiro.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "ementa": "Institui a campanha de conscientização para combate da violência vicária e do vicaricídio no Estado do Rio de Janeiro.",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pendente_de": [
     "Constituição e Justiça",
     "Defesa dos Direitos da Mulher",
@@ -325,27 +425,27 @@
    "temas": [
     "mulheres"
    ],
-   "nota": "Trata de violência contra a mulher e seus filhos, tema do gabinete. Nenhum parecer foi dado até agora; acompanhar e orientar voto favorável da bancada.",
+   "nota": "Trata de violência de gênero (violência vicária), tema do gabinete. Ainda sem nenhum parecer; acompanhar e orientar voto favorável.",
    "categorias": [
     "pautas"
    ],
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvYzI1MGFhYTlmOThmOTZmMTAzMjU4ZTUwMDA1ZGM0MmQ/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4MDg3&"
   },
   {
-   "ordem": "15º",
+   "ordem": "19º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 8089/2026",
    "autor": "Deputado Alexandre Knoploch",
    "ementa": "Institui a Política Estadual de Incentivo à Fungicultura.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pareceres": "CCJ: constitucionalidade",
    "pendente_de": [
     "Agricultura, Pecuária e Políticas Rural, Agrária e Pesqueira",
     "Economia, Indústria e Comércio",
     "Orçamento, Finanças, Fiscalização Financeira e Controle"
    ],
-   "nota": "Falta parecer da Comissão de Economia, Indústria e Comércio. Verificar se haverá parecer em plenário.",
+   "nota": "Pendente de parecer da Comissão de Economia. Acompanhar a tramitação.",
    "categorias": [
     "comissoes"
    ],
@@ -356,13 +456,13 @@
    "link": "http://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=161&URL=L3NjcHJvMjMyNy5uc2YvMGM1YmY1Y2RlOTU2MDFmOTAzMjU2Y2FhMDAyMzEzMWIvNGY3NmMyN2NmNTBiYzA3ODAzMjU4ZTUwMDA1ZDg1M2Y/T3BlbkRvY3VtZW50JkhpZ2hsaWdodD0wLDIwMjYwMzA4MDg5&"
   },
   {
-   "ordem": "16º",
+   "ordem": "20º",
    "sessao": "Sessão Extraordinária · 14h05",
    "tipo": "Projeto de Lei",
    "ref": "PL 8225/2026",
    "autor": "Deputado André Corrêa",
    "ementa": "Considera de utilidade pública a Associação Arco-Íris de Luz.",
-   "fase": "1ª discussão · tramitação ordinária · incluído na ordem do dia conforme § 1º do art. 47 do Regimento",
+   "fase": "1ª discussão · tramitação ordinária · incluído conforme § 1º do art. 47 do Regimento",
    "pendente_de": [
     "Constituição e Justiça",
     "Normas Internas e Proposições Externas"
