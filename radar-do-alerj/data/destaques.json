@@ -1,6 +1,258 @@
 {
- "atualizado": "2026-12-10T01:08:33+00:00",
+ "atualizado": "2026-12-10T11:12:37+00:00",
  "itens": [
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei apresentado",
+   "ref": "PL 8616/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Acrescenta o art. 2º-A à Lei 9.173/2021 para que o Selo Empresa Amiga da Mulher possa reconhecer iniciativas de inclusão, manutenção do vínculo e reinserção profissional de mulheres com câncer de mama. A medida é voluntária e não cria obrigação trabalhista.",
+   "situacao": "Despachado à CCJ, Defesa dos Direitos da Mulher, Economia e Orçamento",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Tema de políticas para mulheres e trabalho: vale acompanhar a tramitação na Comissão de Defesa dos Direitos da Mulher.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas de plenário – PL 8554/2026",
+   "ref": "PL 8554/2026",
+   "autor": "Comissão de Orçamento (emendas: Luiz Paulo, Lucinha, Martha Rocha)",
+   "ementa": "Altera o art. 15 da Lei 10.163/2023 sobre eficiência alocativa de fundos especiais. As três emendas limitam a vigência e excluem da desvinculação os recursos da FAPERJ.",
+   "situacao": "Retorna às comissões técnicas",
+   "temas": [
+    "ct"
+   ],
+   "nota": "A emenda que exclui a FAPERJ da desvinculação interessa à agenda de ciência e tecnologia; acompanhar o retorno às comissões.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão",
+   "ref": "PL 5331/2025",
+   "autor": "Dep. Lilian Behring",
+   "ementa": "Altera a Lei 8.626/2019 sobre equipamentos e vestimentas de proteção individual dos profissionais de saúde. Pareceres favoráveis da CCJ (com emenda), de Saúde e de Trabalho.",
+   "situacao": "Aprovado em 1ª discussão; vai à Redação do Vencido",
+   "gabinete": true,
+   "nota": "Dani Balbi foi relatora do parecer favorável na Comissão de Trabalho e a autora é a vice-líder do PCdoB, Lilian Behring. O gabinete pode divulgar o avanço.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 2ª discussão",
+   "ref": "PL 61-A/2023",
+   "autor": "Dep. Martha Rocha (coautoria Tia Ju)",
+   "ementa": "Autoriza o Executivo a criar campos nos registros de ocorrência da Polícia Civil sobre o tipo de transporte em crimes de violência contra a mulher. A autora abriu a coautoria a todos os deputados.",
+   "situacao": "Aprovado; vai a Autógrafo",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "A coautoria foi aberta a quem quiser, então o gabinete pode avaliar aderir. O projeto gera dados para políticas de combate à violência contra a mulher.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 2ª discussão",
+   "ref": "PL 6149-A/2022",
+   "autor": "Dep. Carlos Minc, Renata Souza e Dionisio Lins",
+   "ementa": "Cria o Programa Estadual de Incentivo à Pesquisa da Ancestralidade Africana e Indígena. O exame de DNA seria gratuito para quem ganha até R$ 3 mil.",
+   "situacao": "Aprovado com emenda de redação; vai a Autógrafo",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Tem componente de pesquisa científica e genética; marcado por dúvida razoável no eixo de ciência e tecnologia.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão com substitutivo",
+   "ref": "PL 7872/2026",
+   "autor": "Dep. Alexandre Knoploch",
+   "ementa": "Responsabiliza plataformas de comércio eletrônico por produtos falsificados, cria o Programa de Combate à Pirataria Digital e o cadastro de plataformas irregulares. A CCJ apontou invasão de competência da União e propôs substitutivo, incorporando emendas de Luiz Paulo.",
+   "situacao": "Aprovado em 1ª discussão; vai à Redação do Vencido",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Trata de plataformas digitais e comércio eletrônico; marcado por dúvida razoável no eixo de tecnologia e internet.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas à PEC 35/2026",
+   "ref": "PEC 35/2026",
+   "autor": "Vários deputados, incluindo Dani Balbi",
+   "ementa": "Emendas à PEC que prorroga desvinculações de fundos e transfere superávits ao Tesouro. Trazem exceções para FUNCIERJ, FATEC, Fundo de Enfrentamento à Violência contra as Mulheres, FEHIS e outros, além de regras de transparência e vínculo ao PROPAG.",
+   "situacao": "Emendas apresentadas (Mod. 03, 14, 16, 18; Adit. 04, 06, 11; Supr. 07, 15, 17, entre outras)",
+   "temas": [
+    "ct",
+    "mulheres"
+   ],
+   "gabinete": true,
+   "nota": "Dani Balbi assina várias dessas emendas, entre elas as que protegem fundos de ciência, de enfrentamento à violência contra as mulheres e os passivos da FAPERJ. Acompanhar a votação na Comissão de Emendas Constitucionais.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com substitutivo",
+   "ref": "PL 4689/2025",
+   "autor": "Dep. Danniel Librelon (relator: Dep. Marcelo Dino)",
+   "ementa": "A CCJ aprovou a constitucionalidade com emendas e substitutivo. Concessionárias e prestadoras devem divulgar canais oficiais de proteção à mulher nas faturas e meios digitais, sem citar um aplicativo específico e sem multa própria.",
+   "situacao": "Aprovado na 13ª Reunião Extraordinária da CCJ, em 09/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Amplia a divulgação de canais de denúncia de violência doméstica. Vale acompanhar a tramitação nas demais comissões.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer pela inconstitucionalidade",
+   "ref": "PL 4959/2025",
+   "autor": "Dep. Rosenverg Reis (relator: Dep. Alexandre Knoploch)",
+   "ementa": "A CCJ considerou inconstitucional exigir sede física no Estado para empresas de tecnologia, plataformas e aplicativos, por invadir competência da União e restringir a livre iniciativa.",
+   "situacao": "Aprovado na CCJ em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "nota": "Envolve regulação de plataformas digitais e aplicativos, no eixo de tecnologia.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade com emendas",
+   "ref": "PL 6231/2025",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Elika Takimoto)",
+   "ementa": "Institui a Política Estadual de Abrigamento Digno para Pessoas Trans e Travestis em situação de vulnerabilidade. A relatora propõe 5 emendas: suprime o §1º do art. 5º e os arts. 6º, 7º e 8º, e modifica o §3º do art. 5º para que os abrigos possam integrar planos de contingência e adaptação climática.",
+   "situacao": "Aprovado pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "gabinete": true,
+   "nota": "Projeto da deputada avançou na CCJ, mas com emendas que suprimem artigos (arts. 6º a 8º e §1º do art. 5º). Vale conferir o conteúdo cortado e preparar a posição para as próximas comissões.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7300/2026",
+   "autor": "Dep. Dani Balbi (relator: Dep. Marcelo Dino)",
+   "ementa": "Institui medidas de combate à misoginia no Estado. O relator entendeu que o tema já está coberto pelas Leis 7.041/2015, 7.835/2018, 8.780/2020, 9.235/2021, 9.658/2022 e 11.231/2026 e sugeriu aperfeiçoar pontualmente as leis vigentes.",
+   "situacao": "Prejudicabilidade aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "gabinete": true,
+   "nota": "Projeto da deputada tende ao arquivamento por sobreposição normativa. Avaliar recurso ou a apresentação de emendas pontuais às leis vigentes, como sugere o parecer.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: anexação",
+   "ref": "PL 8261/2026",
+   "autor": "Dep. Anderson Moraes (relator: Dep. Marcelo Dino)",
+   "ementa": "Limita a abordagem de temas ligados à sexualidade nas escolas estaduais e prevê a faculdade de os pais vedarem a participação dos alunos. O parecer propõe anexá-lo ao PL 1235/2023, que já tem o PL 1341/2023 anexado, e aponta que o STF declarou inconstitucionais leis estaduais com veto dos responsáveis (ADIs 7.883/MA e 7.847/ES).",
+   "situacao": "Anexação aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "nota": "A proposta restringe a abordagem de sexualidade e gênero nas escolas e é contrária à pauta LGBTQIA+. O parecer da CCJ cita a jurisprudência do STF contra o veto dos pais, argumento útil para o debate nas comissões de mérito.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade com emendas e substitutivo",
+   "ref": "PL 8213/2026",
+   "autor": "Dep. Dr. Pedro Ricardo (relator: Dep. Marcelo Dino)",
+   "ementa": "Integração de sistemas municipais de videomonitoramento com a segurança pública estadual. O substitutivo acrescenta o art. 3º-A à Lei 9.421/2021 e prioriza o compartilhamento de imagens em casos de pessoas desaparecidas e de violência doméstica e familiar.",
+   "situacao": "Aprovado pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "O texto prevê prioridade para o atendimento a ocorrências de violência doméstica e familiar, o que se liga ao enfrentamento da violência contra mulheres.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7720/2026",
+   "autor": "Dep. India Armelau (relatora: Dep. Elika Takimoto)",
+   "ementa": "Cria o selo Empresa Parceira da Inclusão Produtiva e da Pessoa com Deficiência, voltado também a mães atípicas. Foi considerado prejudicado pela Lei 4.263/2003, que já criou o selo Empresa Inclusiva.",
+   "situacao": "Prejudicabilidade aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "O projeto previa ações para mães atípicas, tema da pauta de maternidade e cuidado, e foi barrado por lei anterior. Sem providência imediata.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5952/2025",
+   "autor": "Dep. Carlos Minc (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Assegura o direito de atribuir nome próprio em declarações e certidões de natimorto, conforme a Lei Federal 15.139/2025. Parecer favorável, com as emendas da CCJ.",
+   "situacao": "Aprovado pela CDDH na 4ª Reunião Extraordinária, em 8/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Toca no luto gestacional e perinatal, ligado à saúde da mulher e à maternidade. Acompanhar a tramitação.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 4993/2025",
+   "autor": "Dep. Renato Miranda (relator: Dep. Poubel)",
+   "ementa": "Institui a campanha permanente de orientação, predição e prevenção à pré-eclâmpsia e à eclâmpsia, com triagem desde o primeiro trimestre e capacitação de equipes.",
+   "situacao": "Aprovado pela Comissão de Saúde em 12/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "Tema de saúde materna e prevenção de mortalidade materna, de interesse da pauta de mulheres.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5116/2025",
+   "autor": "Dep. Munir Neto (relator: Dep. Marcelo Dino)",
+   "ementa": "Amplia a Lei 7.332/2016 para regulamentar a atividade de cuidador de crianças, pessoas com deficiência e pessoas com doenças raras, além de idosos.",
+   "situacao": "Aprovado pela Comissão de Saúde em 12/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "nota": "O parecer destaca a economia do cuidado e a sobrecarga das mulheres cuidadoras. Pode servir de argumento em debates sobre cuidado e maternidade.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião de encerramento",
+   "ref": "Comissão Especial das Favelas e Periferias (Req. 70/2025)",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Reunião de encerramento em 14/12/2026 (segunda-feira), às 10h, no Auditório da ELERJ (Edifício Lúcio Costa, 2º andar, sala 204). Convocados Dani Balbi (vice-presidenta), Flávio Serafini (relator), Zeidan e Carlos Minc, e Marina do MST (suplente).",
+   "situacao": "Convocada",
+   "gabinete": true,
+   "nota": "A deputada é vice-presidenta da comissão e está convocada. Confirmar presença e preparar contribuições ao relatório final.",
+   "edicaoId": "2026-12-10",
+   "data": "2026-12-10"
+  },
   {
    "grupo": "Projetos de lei",
    "tipo": "Projeto de lei (apresentação)",

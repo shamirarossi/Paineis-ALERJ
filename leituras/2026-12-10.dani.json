@@ -1,0 +1,741 @@
+{
+ "data": "2026-12-10",
+ "extra": false,
+ "link": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMTA%3D",
+ "linkPdf": "https://www.ioerj.com.br/portal/modules/conteudoonline/mostra_edicao.php?k=21C1F059-1A5P1-47A1-A3E0-0B35F8F964A9",
+ "lidoEm": "2026-12-10T11:09:30+00:00",
+ "gabinetes": [
+  "dani"
+ ],
+ "edicao": "Ano LII · Nº 226",
+ "resumos": {
+  "dani": "A edição de 10/12/2026 foi extensa. Para o gabinete da deputada Dani Balbi, o principal é que a CCJ aprovou, com 5 emendas que suprimem o §1º do art. 5º e os arts. 6º, 7º e 8º, o PL 6231/2025 (abrigamento digno para pessoas trans e travestis), e deu prejudicabilidade ao PL 7300/2026 (combate à misoginia), por sobreposição com leis vigentes. Vale conferir o conteúdo cortado, preparar a posição para as próximas comissões e avaliar recurso ou emendas pontuais às leis vigentes. A deputada também assina emendas à PEC 35/2026, que protegem fundos de ciência, de enfrentamento à violência contra as mulheres e os passivos da FAPERJ; a Comissão de Emendas Constitucionais e Vetos se reúne em 11/12, às 11h, para o parecer. A deputada está convocada, como vice-presidenta, para a reunião de encerramento da Comissão Especial das Favelas e Periferias em 14/12, às 10h. Também avançou em 1ª discussão o PL 5331/2025, da vice-líder do PCdoB Lilian Behring, com parecer favorável relatado por Dani na Comissão de Trabalho, e o PL 61-A/2023, sobre violência contra a mulher, está com coautoria aberta."
+ },
+ "pessoal": "Nenhum ato de pessoal nesta parte. Nesta parte: 13 nomeações, 12 exonerações, 1 designação e 1 dispensa de função gratificada.",
+ "itens": [
+  {
+   "grupo": "Outros",
+   "tipo": "Resoluções promulgadas",
+   "ref": "Resoluções 2598 a 2602/2026",
+   "autor": "Vários deputados",
+   "ementa": "Promulgadas cinco resoluções: Medalha Tiradentes a Eduardo Britto Tchao, Roberto de Almeida Gil, Anderson da Silva Campinho e Dep. Filipe Soares; título de Empresa Cidadã à State Grid Brazil Holding S.A.",
+   "situacao": "Promulgadas em 09/12/2026"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Mensagem do governador – PLC",
+   "ref": "PLC 68/2026 (Mensagem 27/2026)",
+   "autor": "Poder Executivo",
+   "ementa": "Fixa normas de gestão e destinação de royalties e participações especiais do petróleo e gás, com ordem de prioridade, aportes ao Rioprevidência, transparência quadrimestral e revogação da Lei 11.010/2025 a partir de 31/12/2026. O governador pede urgência.",
+   "situacao": "Despachado a diversas comissões (CCJ, Orçamento e outras)"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Mensagem do governador – PL",
+   "ref": "PL 8617/2026 (Mensagem 28/2026)",
+   "autor": "Poder Executivo",
+   "ementa": "Considera patrimônio cultural imaterial do Estado a voz do locutor esportivo José Carlos Araújo, o \"Garotinho\".",
+   "situacao": "Despachado à CCJ, Cultura e Assuntos Municipais"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei apresentado",
+   "ref": "PL 8616/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Acrescenta o art. 2º-A à Lei 9.173/2021 para que o Selo Empresa Amiga da Mulher possa reconhecer iniciativas de inclusão, manutenção do vínculo e reinserção profissional de mulheres com câncer de mama. A medida é voluntária e não cria obrigação trabalhista.",
+   "situacao": "Despachado à CCJ, Defesa dos Direitos da Mulher, Economia e Orçamento",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de políticas para mulheres e trabalho: vale acompanhar a tramitação na Comissão de Defesa dos Direitos da Mulher."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Projeto de lei apresentado",
+   "ref": "PL 8615/2026",
+   "autor": "Dep. Índia Armelau",
+   "ementa": "Veda a cobrança discriminatória de pessoas com deficiência ou mobilidade reduzida em transporte por aplicativo, exige transparência de preços e proíbe cobrança extra por cão-guia e equipamentos de assistência.",
+   "situacao": "Despachado à CCJ, Pessoa com Deficiência, Transportes, Economia e Orçamento"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Redações do vencido e emendas de redação",
+   "ref": "PLs 1059-A/2023, 4361-A/2024, 5962-A/2025 e 6804-A/2025",
+   "autor": "Comissão de Redação (Dep. Carlos Macedo)",
+   "ementa": "Textos para 2ª discussão: gratuidade a PcD e pessoas com TEA em estádios; limite de UFIRs no IPVA (Lei 2.877/1997); multa em dobro por abandono de animal com veículo; Carteira do Paciente Oncológico.",
+   "situacao": "Redação do vencido para 2ª discussão"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Republicações",
+   "ref": "PLs 3594/2024, 3867/2024, 4995/2025 e 8507/2026",
+   "autor": "Vários",
+   "ementa": "Republicados por incorreção: desconto na tarifa de água por falta de fornecimento, teleatendimento para pessoas com TEA, Lei Mia (hospedagem de animais) e isenção de IPVA para motos de até 180 cm³.",
+   "situacao": "Republicados"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Projetos de resolução apresentados",
+   "ref": "PRs 2912 a 2919/2026",
+   "autor": "Dep. Filipe Soares e Dep. Samuel Malafaia",
+   "ementa": "Concedem Medalha Tiradentes a Cristiano de Freitas Neves, Diploma Patrimônio Histórico ao Museu do Exército/Forte de Copacabana e Diploma Russell Philip Shedd a diversos pastores.",
+   "situacao": "À Comissão de Normas Internas"
+  },
+  {
+   "grupo": "Indicações e requerimentos",
+   "tipo": "Requerimentos de urgência",
+   "ref": "PLs 8507/2026, 8522/2026 e 8611/2026",
+   "autor": "Dep. Douglas Ruas e Dep. Elika Takimoto",
+   "ementa": "Pedidos de urgência deferidos automaticamente: IPVA de motos, PL 8522/2026 e PL 8611/2026 (incentivos e benefícios fiscais).",
+   "situacao": "Deferidos (art. 127, § 4º, do Regimento Interno)"
+  },
+  {
+   "grupo": "Indicações e requerimentos",
+   "tipo": "Ofícios e requerimento de plenário",
+   "ref": "Ofício 70/2026; Ofício CCALERJ 19/2026; Req. Sarah Poncio",
+   "autor": "Dep. Luiz Paulo; Comissão de Cultura; Dep. Sarah Poncio",
+   "ementa": "Luiz Paulo retirou cinco emendas ao PL 4256/2024. A Comissão de Cultura devolveu projetos de reconhecimento de patrimônio cultural em diligência. Plenário aprovou incluir o PL 6790/2025 na Ordem do Dia.",
+   "situacao": "Despachados"
+  },
+  {
+   "grupo": "Indicações e requerimentos",
+   "tipo": "Moções",
+   "ref": "Moções 3219 a 3232",
+   "autor": "Dep. Chico Machado, Fabio Silva, Munir Neto e Flavio Serafini",
+   "ementa": "Moções de aplausos a profissionais de Educação Física, a um escritor de Macaé, a um prefeito catarinense, aos lutadores ambientais e a um fisioterapeuta.",
+   "situacao": "Publicadas"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas de plenário – PL 8549/2026",
+   "ref": "PL 8549/2026",
+   "autor": "Comissão de Orçamento (emendas: Luiz Paulo, Lucinha, Martha Rocha)",
+   "ementa": "Prorroga a desvinculação de fundos especiais durante o PROPAG, com efeitos até o fim da adesão ao PROPAG ou a implementação da reforma tributária. Recebeu seis emendas, que incluem transparência dos fundos Funespom e Funesbom e limites de despesa de pessoal.",
+   "situacao": "Retorna às comissões técnicas após a discussão"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas de plenário – PL 8554/2026",
+   "ref": "PL 8554/2026",
+   "autor": "Comissão de Orçamento (emendas: Luiz Paulo, Lucinha, Martha Rocha)",
+   "ementa": "Altera o art. 15 da Lei 10.163/2023 sobre eficiência alocativa de fundos especiais. As três emendas limitam a vigência e excluem da desvinculação os recursos da FAPERJ.",
+   "situacao": "Retorna às comissões técnicas",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "A emenda que exclui a FAPERJ da desvinculação interessa à agenda de ciência e tecnologia; acompanhar o retorno às comissões."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão",
+   "ref": "PL 5331/2025",
+   "autor": "Dep. Lilian Behring",
+   "ementa": "Altera a Lei 8.626/2019 sobre equipamentos e vestimentas de proteção individual dos profissionais de saúde. Pareceres favoráveis da CCJ (com emenda), de Saúde e de Trabalho.",
+   "situacao": "Aprovado em 1ª discussão; vai à Redação do Vencido",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi foi relatora do parecer favorável na Comissão de Trabalho e a autora é a vice-líder do PCdoB, Lilian Behring. O gabinete pode divulgar o avanço."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 2ª discussão",
+   "ref": "PL 61-A/2023",
+   "autor": "Dep. Martha Rocha (coautoria Tia Ju)",
+   "ementa": "Autoriza o Executivo a criar campos nos registros de ocorrência da Polícia Civil sobre o tipo de transporte em crimes de violência contra a mulher. A autora abriu a coautoria a todos os deputados.",
+   "situacao": "Aprovado; vai a Autógrafo",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "A coautoria foi aberta a quem quiser, então o gabinete pode avaliar aderir. O projeto gera dados para políticas de combate à violência contra a mulher."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 2ª discussão",
+   "ref": "PL 6149-A/2022",
+   "autor": "Dep. Carlos Minc, Renata Souza e Dionisio Lins",
+   "ementa": "Cria o Programa Estadual de Incentivo à Pesquisa da Ancestralidade Africana e Indígena. O exame de DNA seria gratuito para quem ganha até R$ 3 mil.",
+   "situacao": "Aprovado com emenda de redação; vai a Autógrafo",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Tem componente de pesquisa científica e genética; marcado por dúvida razoável no eixo de ciência e tecnologia."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovados em plenário",
+   "ref": "PL 4537/2024 e PL 4193-A/2024",
+   "autor": "Dep. Elika Takimoto; Dep. Fred Pacheco e Rodrigo Amorim",
+   "ementa": "Inclui o Dia de Prevenção e Combate à Poliomielite e à Síndrome Pós-Poliomielite; dispõe sobre a cinoterapia (terapia assistida por cães).",
+   "situacao": "Aprovados em 2ª discussão; vão a Autógrafo"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovados em 1ª discussão",
+   "ref": "PLs 8191/2026, 3528/2024, 3867/2024 e 3594/2024",
+   "autor": "Dep. Luiz Paulo; Felipinho Ravis e Fred Pacheco; Giselle Monteiro; Vinicius Cozzolino e Célia Jordão",
+   "ementa": "Prorrogação automática de concursos com cadastro de reserva (com subemenda sobre o CHOE/2026 da PM); política para pessoas com TEA (emenda do Orçamento rejeitada); teleatendimento para TEA; desconto na conta de água por dia sem fornecimento.",
+   "situacao": "Aprovados em 1ª discussão; seguem para 2ª discussão ou Redação do Vencido"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovados em 1ª discussão",
+   "ref": "PLs 4995/2025, 7279/2026 e 7953/2026",
+   "autor": "Prof. Josemar; Sarah Poncio; Yuri Moura",
+   "ementa": "Lei Mia (regulamenta hospedagens de animais, com substitutivo da CCJ); Três Rios como capital da integração do Centro-Sul Fluminense; \"Gualín do TTK\" como patrimônio cultural imaterial. A bancada do PL registrou voto contrário ao último.",
+   "situacao": "Aprovados em 1ª discussão"
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Aprovado em 1ª discussão com substitutivo",
+   "ref": "PL 7872/2026",
+   "autor": "Dep. Alexandre Knoploch",
+   "ementa": "Responsabiliza plataformas de comércio eletrônico por produtos falsificados, cria o Programa de Combate à Pirataria Digital e o cadastro de plataformas irregulares. A CCJ apontou invasão de competência da União e propôs substitutivo, incorporando emendas de Luiz Paulo.",
+   "situacao": "Aprovado em 1ª discussão; vai à Redação do Vencido",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Trata de plataformas digitais e comércio eletrônico; marcado por dúvida razoável no eixo de tecnologia e internet."
+   }
+  },
+  {
+   "grupo": "Projetos de lei",
+   "tipo": "Emendas à PEC 35/2026",
+   "ref": "PEC 35/2026",
+   "autor": "Vários deputados, incluindo Dani Balbi",
+   "ementa": "Emendas à PEC que prorroga desvinculações de fundos e transfere superávits ao Tesouro. Trazem exceções para FUNCIERJ, FATEC, Fundo de Enfrentamento à Violência contra as Mulheres, FEHIS e outros, além de regras de transparência e vínculo ao PROPAG.",
+   "situacao": "Emendas apresentadas (Mod. 03, 14, 16, 18; Adit. 04, 06, 11; Supr. 07, 15, 17, entre outras)",
+   "temas": [
+    "ct",
+    "mulheres"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Dani Balbi assina várias dessas emendas, entre elas as que protegem fundos de ciência, de enfrentamento à violência contra as mulheres e os passivos da FAPERJ. Acompanhar a votação na Comissão de Emendas Constitucionais."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável com substitutivo",
+   "ref": "PL 4689/2025",
+   "autor": "Dep. Danniel Librelon (relator: Dep. Marcelo Dino)",
+   "ementa": "A CCJ aprovou a constitucionalidade com emendas e substitutivo. Concessionárias e prestadoras devem divulgar canais oficiais de proteção à mulher nas faturas e meios digitais, sem citar um aplicativo específico e sem multa própria.",
+   "situacao": "Aprovado na 13ª Reunião Extraordinária da CCJ, em 09/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Amplia a divulgação de canais de denúncia de violência doméstica. Vale acompanhar a tramitação nas demais comissões."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer pela inconstitucionalidade",
+   "ref": "PL 4959/2025",
+   "autor": "Dep. Rosenverg Reis (relator: Dep. Alexandre Knoploch)",
+   "ementa": "A CCJ considerou inconstitucional exigir sede física no Estado para empresas de tecnologia, plataformas e aplicativos, por invadir competência da União e restringir a livre iniciativa.",
+   "situacao": "Aprovado na CCJ em 09/12/2026",
+   "temas": [
+    "ct"
+   ],
+   "notas": {
+    "dani": "Envolve regulação de plataformas digitais e aplicativos, no eixo de tecnologia."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres da CCJ",
+   "ref": "PLs 1225/2015, 2566/2017, 1341/2019, 3091/2020, 6344/2022, 6505/2022, 1385/2023, 2990/2024, 3048/2024, 3061/2024, 3251/2024, 3445/2024, 3456/2024, 4753/2025, 5405/2025, 5415/2025, 5482/2025, 5485/2025 e 5882/2025",
+   "autor": "Vários",
+   "ementa": "Pareceres aprovados em 09/12/2026. Prejudicabilidade (trajes religiosos), ilegalidade, inconstitucionalidade (Bíblia, apostas, jornada com benefício fiscal e transmissão de crenças a crianças), anexação, constitucionalidade com emendas ou substitutivo (cabos metálicos, cuidador de idosos, ingressos para PCD, cicloturismo, Selo Mão Solidária, mapas táteis, clima e trabalho).",
+   "situacao": "Aprovados pela CCJ; seguem às demais comissões ou ao arquivo, conforme o caso"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Atos da CCJ – Diploma de Mérito Constitucional",
+   "ref": "Atos CCJ 2 a 37/2026",
+   "autor": "Comissão de Constituição e Justiça",
+   "ementa": "Reconhece a Galeria dos Membros da CCJ como patrimônio da Comissão e concede o Diploma de Mérito Constitucional a deputados, ao presidente Douglas Ruas e a diversos juristas.",
+   "situacao": "Publicados"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade com emendas",
+   "ref": "PL 6231/2025",
+   "autor": "Dep. Dani Balbi (relatora: Dep. Elika Takimoto)",
+   "ementa": "Institui a Política Estadual de Abrigamento Digno para Pessoas Trans e Travestis em situação de vulnerabilidade. A relatora propõe 5 emendas: suprime o §1º do art. 5º e os arts. 6º, 7º e 8º, e modifica o §3º do art. 5º para que os abrigos possam integrar planos de contingência e adaptação climática.",
+   "situacao": "Aprovado pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto da deputada avançou na CCJ, mas com emendas que suprimem artigos (arts. 6º a 8º e §1º do art. 5º). Vale conferir o conteúdo cortado e preparar a posição para as próximas comissões."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7300/2026",
+   "autor": "Dep. Dani Balbi (relator: Dep. Marcelo Dino)",
+   "ementa": "Institui medidas de combate à misoginia no Estado. O relator entendeu que o tema já está coberto pelas Leis 7.041/2015, 7.835/2018, 8.780/2020, 9.235/2021, 9.658/2022 e 11.231/2026 e sugeriu aperfeiçoar pontualmente as leis vigentes.",
+   "situacao": "Prejudicabilidade aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "Projeto da deputada tende ao arquivamento por sobreposição normativa. Avaliar recurso ou a apresentação de emendas pontuais às leis vigentes, como sugere o parecer."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: anexação",
+   "ref": "PL 8261/2026",
+   "autor": "Dep. Anderson Moraes (relator: Dep. Marcelo Dino)",
+   "ementa": "Limita a abordagem de temas ligados à sexualidade nas escolas estaduais e prevê a faculdade de os pais vedarem a participação dos alunos. O parecer propõe anexá-lo ao PL 1235/2023, que já tem o PL 1341/2023 anexado, e aponta que o STF declarou inconstitucionais leis estaduais com veto dos responsáveis (ADIs 7.883/MA e 7.847/ES).",
+   "situacao": "Anexação aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "lgbt"
+   ],
+   "notas": {
+    "dani": "A proposta restringe a abordagem de sexualidade e gênero nas escolas e é contrária à pauta LGBTQIA+. O parecer da CCJ cita a jurisprudência do STF contra o veto dos pais, argumento útil para o debate nas comissões de mérito."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: constitucionalidade com emendas e substitutivo",
+   "ref": "PL 8213/2026",
+   "autor": "Dep. Dr. Pedro Ricardo (relator: Dep. Marcelo Dino)",
+   "ementa": "Integração de sistemas municipais de videomonitoramento com a segurança pública estadual. O substitutivo acrescenta o art. 3º-A à Lei 9.421/2021 e prioriza o compartilhamento de imagens em casos de pessoas desaparecidas e de violência doméstica e familiar.",
+   "situacao": "Aprovado pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "O texto prevê prioridade para o atendimento a ocorrências de violência doméstica e familiar, o que se liga ao enfrentamento da violência contra mulheres."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade",
+   "ref": "PL 7720/2026",
+   "autor": "Dep. India Armelau (relatora: Dep. Elika Takimoto)",
+   "ementa": "Cria o selo Empresa Parceira da Inclusão Produtiva e da Pessoa com Deficiência, voltado também a mães atípicas. Foi considerado prejudicado pela Lei 4.263/2003, que já criou o selo Empresa Inclusiva.",
+   "situacao": "Prejudicabilidade aprovada pela CCJ na 13ª Reunião Extraordinária, em 9/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "O projeto previa ações para mães atípicas, tema da pauta de maternidade e cuidado, e foi barrado por lei anterior. Sem providência imediata."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: aprovação com emendas, substitutivos e inconstitucionalidade",
+   "ref": "PLs 5882/2025, 7717/2026, 7761/2026, 7763/2026, 7764/2026, 8022/2026, 8071/2026, 8106/2026, 8221/2026, 8325/2026",
+   "autor": "CCJ (relatores: Deps. Rodrigo Amorim, Elika Takimoto, Sarah Poncio e Marcelo Dino)",
+   "ementa": "A CCJ aprovou vários pareceres na 13ª Reunião Extraordinária. O PL 7763/2026 (convênio ICMS) foi considerado inconstitucional e transformado em indicação simples. Substitutivos: 7761 (altera a Lei 4.510/2005, gratuidade intermunicipal por meio remoto), 8071 (transparência do incentivo fiscal, Lei 8.266/2018), 8221 (assistência religiosa em presídios, revoga a Lei 49/1976) e 8325 (pesca fantasma, altera a Lei 9.466/2021). Os demais têm emendas pontuais.",
+   "situacao": "Aprovados em 9/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer: prejudicabilidade e anexação",
+   "ref": "PLs 5986/2025, 5991/2025, 7512/2026, 7709/2026, 7779/2026, 8015/2026",
+   "autor": "CCJ (relatores: Deps. Fred Pacheco, Rodrigo Amorim, Sarah Poncio e Elika Takimoto)",
+   "ementa": "Prejudicados por leis vigentes: 5986 (refeições para alunos com TEA), 7512 (hanseníase) e 7779 (vestígios em atendimentos de saúde). Anexações: 5991 ao PL 5943/2025, 7709 ao PL 3305/2024 e 8015 ao PL 7174/2026.",
+   "situacao": "Aprovados pela CCJ em 9/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5952/2025",
+   "autor": "Dep. Carlos Minc (relator: Dep. Alexandre Knoploch)",
+   "ementa": "Assegura o direito de atribuir nome próprio em declarações e certidões de natimorto, conforme a Lei Federal 15.139/2025. Parecer favorável, com as emendas da CCJ.",
+   "situacao": "Aprovado pela CDDH na 4ª Reunião Extraordinária, em 8/12/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Toca no luto gestacional e perinatal, ligado à saúde da mulher e à maternidade. Acompanhar a tramitação."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres favoráveis (CDDH)",
+   "ref": "PLs 2266/2023, 3280/2024, 3894/2024, 7058/2026",
+   "autor": "Dep. Alexandre Knoploch (relator)",
+   "ementa": "Cultura Viva (2266), Semana Estadual pela Humanização (3280, com emendas e o substitutivo da CCJ), erradicação do subregistro civil (3894) e proteção social a trabalhadores informais em grandes eventos populares (7058, com as emendas da CCJ).",
+   "situacao": "Aprovados por unanimidade pela CDDH em 8/12/2026"
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 4993/2025",
+   "autor": "Dep. Renato Miranda (relator: Dep. Poubel)",
+   "ementa": "Institui a campanha permanente de orientação, predição e prevenção à pré-eclâmpsia e à eclâmpsia, com triagem desde o primeiro trimestre e capacitação de equipes.",
+   "situacao": "Aprovado pela Comissão de Saúde em 12/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "Tema de saúde materna e prevenção de mortalidade materna, de interesse da pauta de mulheres."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Parecer favorável",
+   "ref": "PL 5116/2025",
+   "autor": "Dep. Munir Neto (relator: Dep. Marcelo Dino)",
+   "ementa": "Amplia a Lei 7.332/2016 para regulamentar a atividade de cuidador de crianças, pessoas com deficiência e pessoas com doenças raras, além de idosos.",
+   "situacao": "Aprovado pela Comissão de Saúde em 12/11/2026",
+   "temas": [
+    "mulheres"
+   ],
+   "notas": {
+    "dani": "O parecer destaca a economia do cuidado e a sobrecarga das mulheres cuidadoras. Pode servir de argumento em debates sobre cuidado e maternidade."
+   }
+  },
+  {
+   "grupo": "Pareceres de comissão",
+   "tipo": "Pareceres favoráveis (Saúde)",
+   "ref": "PLs 420/2019 (emendas), 1479/2023, 2861/2024, 4109/2024, 5454/2025, 6193/2025, 6285/2025",
+   "autor": "Relatores: Deps. Poubel, Vitor Junior e Marcelo Dino",
+   "ementa": "Leishmaniose visceral em animais, canabinoides em internações, canetas de adrenalina nas escolas, FOP, doação de órgãos infantil, Oftomóvel e centro de sangue animal. Todos com parecer favorável.",
+   "situacao": "Aprovados pela Comissão de Saúde em 12/11/2026"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Pareceres favoráveis (Normas Internas)",
+   "ref": "PRs 2864, 2866, 2867, 2883, 2884, 2885, 2890, 2891, 2892, 2893, 2894/2026; PLs 7960/2026 e 8501/2026",
+   "autor": "Deps. Poubel e Rodrigo Amorim (relatores)",
+   "ementa": "Honrarias: Prêmio Dorinha de Mello Pacheco, Medalha Tiradentes, Prêmio Chico Xavier e Prêmio Barbosa Lima Sobrinho (os de Diane Sun e Gustavo de Almeida com emendas de nome). Também utilidade pública para a ILPI Toca de Assis Irmãs e a ADHS SC.",
+   "situacao": "Aprovados em 8/12/2026"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião de encerramento",
+   "ref": "Comissão Especial das Favelas e Periferias (Req. 70/2025)",
+   "autor": "Dep. Renata Souza (presidenta)",
+   "ementa": "Reunião de encerramento em 14/12/2026 (segunda-feira), às 10h, no Auditório da ELERJ (Edifício Lúcio Costa, 2º andar, sala 204). Convocados Dani Balbi (vice-presidenta), Flávio Serafini (relator), Zeidan e Carlos Minc, e Marina do MST (suplente).",
+   "situacao": "Convocada",
+   "gabinetes": [
+    "dani"
+   ],
+   "notas": {
+    "dani": "A deputada é vice-presidenta da comissão e está convocada. Confirmar presença e preparar contribuições ao relatório final."
+   }
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião",
+   "ref": "Comissão de Emendas Constitucionais e Vetos",
+   "autor": "Dep. Chico Machado (presidente)",
+   "ementa": "6ª Reunião Extraordinária em 11/12/2026, às 11h, por meios digitais. Pauta: parecer do Dep. Chico Machado sobre a PEC 35/2026, que estende a desvinculação de recursos financeiros e a transferência de superávits ao Tesouro, vinculada ao Propag.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Reuniões e audiências",
+   "tipo": "Edital de reunião",
+   "ref": "Comissão de Transportes",
+   "autor": "Dep. Dionísio Lins",
+   "ementa": "8ª Reunião Extraordinária em 11/12/2026, às 13h30, virtual. Pauta: ofícios de encaminhamento da vistoria no Terminal Américo Fontenelle.",
+   "situacao": "Convocada"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Errata",
+   "ref": "PL 4256/2024",
+   "ementa": "Corrige a votação publicada em 9/12/2026: foram votadas as emendas da CCJ, aprovadas, e o projeto vai à Redação do Vencido para 2ª discussão.",
+   "situacao": "Errata publicada"
+  },
+  {
+   "grupo": "Outros",
+   "tipo": "Aviso de remarcação de licitação",
+   "ref": "Concorrência 001/2026",
+   "ementa": "A licitação para agência de publicidade institucional da Alerj, adiada sine die em 25/6/2026, será retomada em 11/2/2027, às 11h.",
+   "situacao": "Remarcada"
+  }
+ ],
+ "atos_pessoal": [
+  {
+   "acao": "nomeacao",
+   "nome": "EMANUELLE GOMES DE ALMEIDA",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Comissão de Constituição e Justiça - Deputado Rodrigo Amorim",
+   "deputado": "Rodrigo Amorim",
+   "vaga_de": "Sarah Guarnier de Oliveira",
+   "ato": "Ato E/MD 4677/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "DEMETRIO ABDENNUR FARAH NETO",
+   "cargo": "Assessor Parlamentar III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Comissão de Educação - Deputado Alan Lopes",
+   "deputado": "Alan Lopes",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4678/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RAFAEL VINICIUS SOARES NOGUEIRA",
+   "cargo": "Assessor Parlamentar I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Gabinete do Deputado Alan Lopes",
+   "deputado": "Alan Lopes",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4679/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "DEMETRIO ABDENNUR FARAH NETO",
+   "cargo": "Assessor Parlamentar I",
+   "simbolo": "CCDAL-1",
+   "lotacao": "Gabinete do Deputado Alan Lopes",
+   "deputado": "Alan Lopes",
+   "vaga_de": "Rafael Vinicius Soares Nogueira",
+   "ato": "Ato E/MD 4680/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RAFAEL VINICIUS SOARES NOGUEIRA",
+   "cargo": "Assessor Parlamentar III",
+   "simbolo": "CCDAL-3",
+   "lotacao": "Comissão de Educação - Deputado Alan Lopes",
+   "deputado": "Alan Lopes",
+   "vaga_de": "Demetrio Abdennur Farah Neto",
+   "ato": "Ato E/MD 4681/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "ELAINE OLIVEIRA DE SOUZA",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Val Ceasa",
+   "deputado": "Val Ceasa",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4682/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "ISABELLE SANCHEZ MARTINS",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Val Ceasa",
+   "deputado": "Val Ceasa",
+   "vaga_de": "Elaine de Oliveira de Souza",
+   "ato": "Ato E/MD 4683/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCELO FEITAL DO NASCIMENTO",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Wellington José",
+   "deputado": "Wellington José",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4684/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "BRENDO VALÉRIO DANTAS",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Wellington José",
+   "deputado": "Wellington José",
+   "vaga_de": "Marcelo Feital do Nascimento",
+   "ato": "Ato E/MD 4685/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "MARCIO ALVES DO CARMO",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Mariana Sobrinho de Jesus",
+   "ato": "Ato E/MD 4686/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "IGOR GOMES BORGES",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Marcio Alves do Carmo",
+   "ato": "Ato E/MD 4687/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "MARIANA SOBRINHO DE JESUS",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Igor Gomes Borges",
+   "ato": "Ato E/MD 4688/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "IGOR GOMES BORGES",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4689/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARIANA SOBRINHO DE JESUS",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4690/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCIO ALVES DO CARMO",
+   "cargo": "Assessor Parlamentar IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4691/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "DIOGO SILVA E SILVA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria Especial de Plenário",
+   "ato": "Ato E/MD 4692/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RODRIGO GONÇALVES BOETA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Assessoria Especial de Plenário",
+   "vaga_de": "Diogo Silva e Silva",
+   "ato": "Ato E/MD 4693/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARTA DO AMARAL RODRIGUES TORRES",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Estudos Orçamentários e Financeiros",
+   "ato": "Ato E/MD 4694/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "BEATRIZ MENDES FONSECA",
+   "cargo": "Assistente IX",
+   "simbolo": "CCDAL-9",
+   "lotacao": "Departamento de Estudos Orçamentários e Financeiros",
+   "vaga_de": "Marta do Amaral Rodrigues Torres",
+   "ato": "Ato E/MD 4695/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "RODRIGO GONÇALVES BOETA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4697/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "JEFFERSON COSTA MAGALHÃES",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Marcelo Vieira e Silva",
+   "ato": "Ato E/MD 4698/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "JEFFERSON COSTA MAGALHÃES",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4699/2026"
+  },
+  {
+   "acao": "exoneracao",
+   "nome": "MARCELO VIEIRA E SILVA",
+   "cargo": "Assessor Parlamentar VI",
+   "simbolo": "CCDAL-6",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "a_pedido": true,
+   "ato": "Ato E/MD 4700/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "WENDEL OLIVEIRA PORTO",
+   "cargo": "Assessor Parlamentar VIII",
+   "simbolo": "CCDAL-8",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Jefferson Costa Magalhães",
+   "ato": "Ato E/MD 4701/2026"
+  },
+  {
+   "acao": "nomeacao",
+   "nome": "RAFAELA DA CONCEIÇÃO COELHO DA COSTA",
+   "cargo": "Assessor Parlamentar VII",
+   "simbolo": "CCDAL-7",
+   "lotacao": "Gabinete do Deputado Renan Jordy",
+   "deputado": "Renan Jordy",
+   "vaga_de": "Rodrigo Gonçalves Boeta",
+   "ato": "Ato E/MD 4702/2026"
+  },
+  {
+   "acao": "dispensa",
+   "nome": "JOSÉ RICARDO FERREIRA",
+   "cargo": "Auxiliar III",
+   "simbolo": "CAI-18",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "a_pedido": true,
+   "ato": "Ato E/GS 308/2026"
+  },
+  {
+   "acao": "designacao",
+   "nome": "MARIA RAQUEL REIS LEAL",
+   "cargo": "Auxiliar III",
+   "simbolo": "CAI-18",
+   "lotacao": "Departamento de Legislação de Pessoal",
+   "vaga_de": "José Ricardo Ferreira",
+   "ato": "Ato E/GS 309/2026"
+  }
+ ]
+}
