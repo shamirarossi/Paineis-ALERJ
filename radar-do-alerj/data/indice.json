@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-15T07:55:00+00:00",
+ "atualizado": "2026-12-15T11:09:47+00:00",
  "status": {
-  "ok": true,
-  "ultimaExecucao": "2026-12-14T13:10:11+00:00",
+  "ok": false,
+  "ultimaExecucao": "2026-12-15T11:09:37+00:00",
   "edicaoLida": "2026-12-10",
-  "mensagem": null
+  "mensagem": "A leitura de 15/12/2026 falhou (AuthenticationError: 401 invalid x-api-key (request_id: req_011Ci3QdBPK6bbUnd1CVV3f2, path: /v1/messages, type: authentication_error)). Ela roda de novo no próximo agendamento."
  },
  "edicoes": [
   {
