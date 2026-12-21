@@ -1,10 +1,10 @@
 {
- "atualizado": "2026-12-21T20:28:04+00:00",
+ "atualizado": "2026-12-21T21:19:59+00:00",
  "status": {
   "ok": false,
-  "ultimaExecucao": "2026-12-21T20:27:58+00:00",
+  "ultimaExecucao": "2026-12-21T21:19:51+00:00",
   "edicaoLida": "2026-12-10",
-  "mensagem": "A leitura de 21/12/2026 falhou (AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFW3tUtBgSD7Fi9w1V37, path: /v1/messages, type: authentication_error)). Ela roda de novo no próximo agendamento."
+  "mensagem": "A leitura de 21/12/2026 falhou (AuthenticationError: 401 invalid x-api-key (request_id: req_011CiFa1XVEnEGR18YQk8cNA, path: /v1/messages, type: authentication_error)). Ela roda de novo no próximo agendamento."
  },
  "edicoes": [
   {
