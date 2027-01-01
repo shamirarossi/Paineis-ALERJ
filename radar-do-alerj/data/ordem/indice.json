@@ -1,22 +1,5 @@
 {
- "atualizado": "2026-12-31T11:12:15+00:00",
+ "atualizado": "2027-01-01T11:10:03+00:00",
  "fonte": "https://www2.alerj.rj.gov.br/ordemdodia/",
- "pautas": [
-  {
-   "data": "2026-12-10",
-   "sessoes": [
-    "Sessão Ordinária · 10h30",
-    "Sessão Extraordinária · 14h05"
-   ],
-   "atualizadaSite": "09/12/2026 às 15h00",
-   "contagem": {
-    "total": 26,
-    "executivo": 1,
-    "pautas": 4,
-    "comissoes": 7,
-    "premio": 0,
-    "gabinete": 0
-   }
-  }
- ]
+ "pautas": []
 }
